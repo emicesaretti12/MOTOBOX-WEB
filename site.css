@@ -367,12 +367,12 @@ body.s :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
   background: var(--grey); transform-origin: bottom;
   transition: transform 420ms var(--ease-out), background-color 260ms ease;
 }
-.s-card-media img {
+.s-card-media img:not(.s-card-logo) {
   position: absolute; left: 3%; top: 13%; width: 94%; height: 80%;
   object-fit: contain; mix-blend-mode: multiply;
   transition: transform 520ms var(--ease-out);
 }
-.s-card-logo { position: absolute; top: 8%; right: 18%; z-index: 2; margin: 12px 12px 0 0; height: 18px; width: auto; max-width: 70px; object-fit: contain; filter: grayscale(1); opacity: 0.55; mix-blend-mode: multiply; }
+.s-card-media .s-card-logo { position: absolute; top: 8%; right: 18%; left: auto; z-index: 2; margin: 12px 12px 0 0; height: 20px; width: auto; max-width: 74px; object-fit: contain; object-position: right center; opacity: 0.7; mix-blend-mode: multiply; }
 .s-card-badge { position: absolute; top: 8%; left: 18%; z-index: 2; margin: 12px 0 0 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); }
 .s-card-label {
   margin-top: 22px; display: inline-block; padding: 7px 15px; max-width: 100%;
@@ -779,7 +779,7 @@ body.s[data-page="usados"] { background: #fff; }
   .s-card-label { font-size: 13px; padding: 6px 10px; margin-top: 14px; }
   .s-card-meta { font-size: 12.5px; }
   .s-card-badge { font-size: 9.5px; margin: 8px 0 0 8px; }
-  .s-card-logo { height: 13px; margin: 8px 8px 0 0; }
+  .s-card-media .s-card-logo { height: 14px; margin: 8px 8px 0 0; }
   .s-hl { grid-template-columns: 1fr 1fr; gap: 18px 14px; }
   .s-spec-row { grid-template-columns: 42% 1fr; gap: 14px; font-size: 14.5px; }
   .s-form { grid-template-columns: 1fr; }

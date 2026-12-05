@@ -22,8 +22,8 @@
   // ---------- Marcas oficiales (orden pedido por MotoBox) ----------
   // modo: cómo se pinta el logo sobre fondo claro (normal | invert = logo blanco o con fondo oscuro)
   const MARCAS = [
-    { id: "honda", nombre: "Honda", logo: STORAGE + "honda.svg" },
-    { id: "cfmoto", nombre: "CFMoto", logo: STORAGE + "cfmoto.webp" },
+    { id: "honda", nombre: "Honda", logo: STORAGE + "honda.svg", modo: "invert" },
+    { id: "cfmoto", nombre: "CFMoto", logo: STORAGE + "cfmoto.webp", modo: "invert" },
     { id: "kove", nombre: "KOVE", logo: STORAGE + "kove.svg" },
     { id: "kawasaki", nombre: "Kawasaki", logo: STORAGE + "kawasaki.jpg" },
     { id: "royal-enfield", nombre: "Royal Enfield", logo: "https://www.royalenfield.com/content/dam/royal-enfield/argentina/logos/logo.svg" },
