@@ -27,12 +27,12 @@
     { id: "kove", nombre: "KOVE", logo: STORAGE + "kove.svg" },
     { id: "kawasaki", nombre: "Kawasaki", logo: STORAGE + "kawasaki.jpg" },
     { id: "royal-enfield", nombre: "Royal Enfield", logo: "https://www.royalenfield.com/content/dam/royal-enfield/argentina/logos/logo.svg" },
-    { id: "bajaj", nombre: "Bajaj", logo: STORAGE + "bajaj.svg" },
+    { id: "bajaj", nombre: "Bajaj", logo: STORAGE + "bajaj-mark.svg" },
     { id: "benelli", nombre: "Benelli", logo: STORAGE + "benelli.svg", modo: "invert" },
     { id: "motomel", nombre: "Motomel", logo: STORAGE + "motomel.png" },
     { id: "keller", nombre: "Keller", logo: STORAGE + "keller.png" },
     { id: "gilera", nombre: "Gilera", logo: STORAGE + "gilera.png" },
-    { id: "corven", nombre: "Corven", logo: STORAGE + "corven.jpg", modo: "invert" },
+    { id: "corven", nombre: "Corven", logo: STORAGE + "corven-logo.png" },
     { id: "kymco", nombre: "Kymco", logo: STORAGE + "kymco.png" },
   ];
   const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "");
