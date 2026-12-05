@@ -866,27 +866,13 @@
   // --- Inicio ---
   function init() {
     document.body.appendChild(root);
-    document.body.appendChild(pill);
     state.inscripcion = loadInscripcion();
     if (!state.inscripcion) loadDraft();
     bindTilt($("[data-rf-tilt-hit]"), $("[data-rf-tilt]"));
 
-    if (window.location.hash === "#sorteo") {
-      writeKey("sessionStorage", KEY + "_visto", "1");
-      later(open, 300);
-    } else if (document.body.dataset.page === "sorteo" || document.body.dataset.page === "mis-numeros") {
-      // En las bases y en "Mis números" no se abre solo: se abre con el botón "Participar" / "Inscribite acá".
-    } else if (readKey("sessionStorage", KEY + "_visto") !== "1" && !state.inscripcion) {
-      writeKey("sessionStorage", KEY + "_visto", "1");
-      // Si está corriendo la intro de la portada, el popup espera a que termine.
-      if (document.documentElement.classList.contains("mx-intro-on")) {
-        document.addEventListener("motobox:intro-done", () => later(open, 700), { once: true });
-      } else {
-        later(open, 900);
-      }
-    } else if (readKey("sessionStorage", KEY + "_pill") !== "1") {
-      pill.hidden = false;
-    }
+    // El sorteo ya no se abre solo ni muestra la pastilla flotante:
+    // se abre únicamente desde el link "Sorteo" del menú o con #sorteo en la URL.
+    if (window.location.hash === "#sorteo") later(open, 300);
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
