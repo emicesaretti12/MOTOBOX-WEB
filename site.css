@@ -804,3 +804,15 @@ body.s[data-page="usados"] { background: #fff; }
 @media (max-width: 420px) {
   .s-tab { padding: 9px 11px; font-size: 12.5px; letter-spacing: 0.02em; }
 }
+
+/* Isotipos casi cuadrados (Bajaj, Gilera, Corven): más altos para igualar el peso óptico de los logotipos anchos */
+.s-brand img[data-sq] { max-height: 54px; }
+.s-logos img[data-sq] { max-height: 62px; }
+.s-mega-brands img[data-sq] { max-height: 32px; }
+.s-card-media .s-card-logo[data-sq] { height: 28px; }
+.s-mhero-logo[data-sq] { height: 52px; }
+@media (max-width: 760px) {
+  .s-brand img[data-sq] { max-height: 42px; }
+  .s-logos img[data-sq] { max-height: 50px; }
+  .s-card-media .s-card-logo[data-sq] { height: 20px; }
+}
