@@ -213,8 +213,7 @@ body.s :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 .s-card { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; }
 .s-card-link { position: absolute; inset: 0; z-index: 3; }
 .s-card-media {
-  position: relative; width: 100%; aspect-ratio: 4 / 3.1;
-  display: grid; place-items: center; isolation: isolate;
+  position: relative; width: 100%; aspect-ratio: 4 / 3.1; isolation: isolate;
 }
 .s-card-media::before {
   content: ""; position: absolute; z-index: -1; left: 50%; top: 9%; bottom: 0;
@@ -222,7 +221,8 @@ body.s :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
   transition: background-color 260ms ease, transform 320ms var(--ease-out);
 }
 .s-card-media img {
-  width: 92%; height: 82%; object-fit: contain; mix-blend-mode: multiply;
+  position: absolute; left: 4%; top: 14%; width: 92%; height: 80%;
+  object-fit: contain; mix-blend-mode: multiply;
   transition: transform 420ms var(--ease-out);
 }
 .s-card-badge {
