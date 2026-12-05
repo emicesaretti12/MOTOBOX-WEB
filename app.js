@@ -537,6 +537,13 @@
     // Initial render
     renderCatalogCards();
 
+    // Desde el inicio se puede llegar con ?moto=<id>: se abre directo la ficha de esa moto.
+    const motoParam = urlParams.get("moto");
+    if (motoParam) {
+      const target = motos.find((m) => String(m.id) === motoParam);
+      if (target) openMotoDetail(target.id);
+    }
+
     // Listen to Realtime updates from CRM
     document.addEventListener("motobox:motos-updated", () => {
       console.log("[MotoBox Realtime] 🔄 Re-renderizando catálogo en vivo...");
