@@ -235,7 +235,13 @@
     const section = box.closest("section");
     if (PROMO_CRM.activo === false) { section.hidden = true; return; }
     section.hidden = false;
-    if (PROMO_CRM.imagen) $("#h-promo-img").src = PROMO_CRM.imagen;
+    // Solo usamos la imagen del CRM si tiene resolución para un banner ancho;
+    // si es chica (ej. un poster miniatura) queda la foto por defecto.
+    if (PROMO_CRM.imagen) {
+      const prueba = new Image();
+      prueba.onload = () => { if (prueba.naturalWidth >= 900) $("#h-promo-img").src = PROMO_CRM.imagen; };
+      prueba.src = PROMO_CRM.imagen;
+    }
     if (PROMO_CRM.badge) $("#h-promo-badge").textContent = PROMO_CRM.badge;
     if (PROMO_CRM.titulo) $("#h-promo-title").textContent = PROMO_CRM.titulo;
     if (PROMO_CRM.subtitulo) $("#h-promo-desc").textContent = PROMO_CRM.subtitulo;
