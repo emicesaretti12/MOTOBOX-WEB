@@ -350,7 +350,7 @@ body.s :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 .s-mhero-name {
   position: absolute; left: 50%; top: clamp(30px, 5vw, 70px); transform: translateX(-50%);
   width: 100%; text-align: center; white-space: nowrap; pointer-events: none; user-select: none;
-  font-size: clamp(76px, 15vw, 230px); font-weight: 900; line-height: 0.9; letter-spacing: -0.04em;
+  font-size: min(230px, calc(160vw / var(--len, 8))); font-weight: 900; line-height: 0.9; letter-spacing: -0.04em;
   text-transform: uppercase; color: #fff; opacity: 0.95;
 }
 .s-mhero-img { position: relative; margin: clamp(40px, 6vw, 90px) auto 0; width: min(880px, 92%); aspect-ratio: 16 / 9; object-fit: contain; mix-blend-mode: multiply; }
@@ -502,6 +502,8 @@ body.s[data-page="usados"] { background: #fff; }
 }
 @media (max-width: 600px) {
   body.s { font-size: 15.5px; }
+  .s-tab { padding: 16px 9px; font-size: 14px; }
+  .s-tab::after { left: 9px; right: 9px; }
   .s-hero { height: min(78svh, 640px); }
   .s-section-head { margin-bottom: 30px; }
   .s-btn { font-size: 16px; }

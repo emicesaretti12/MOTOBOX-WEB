@@ -35,6 +35,7 @@
     return n > 0 ? "$" + n.toLocaleString("es-AR", { maximumFractionDigits: 0 }) : "";
   };
   const nombre = (m) => (m.marca + " " + m.modelo).trim();
+  const pot = (v) => String(v || "").trim().replace(/[,;.]+$/, "").replace(/\bhp\b/gi, "HP").replace(/\brpm\b/gi, "rpm");
   const fichaUrl = (m) => "moto.html?id=" + encodeURIComponent(m.id);
 
   // ---------- Header ----------
@@ -135,7 +136,7 @@
     const b = document.createElement("b");
     b.textContent = m.marca;
     meta.appendChild(b);
-    const datos = [m.cilindrada, m.potencia].filter(Boolean).join(" · ");
+    const datos = [m.cilindrada, pot(m.potencia)].filter(Boolean).join(" · ");
     if (datos) meta.appendChild(document.createTextNode(" · " + datos));
 
     card.append(link, media, label, meta);
@@ -359,7 +360,9 @@
     const meta = $('meta[name="description"]');
     if (meta) meta.setAttribute("content", n + " 0km disponible en MotoBox Córdoba. " + [m.cilindrada, m.potencia].filter(Boolean).join(", ") + ". Consultá precio y financiación por WhatsApp.");
 
-    $("[data-m-name]").textContent = m.modelo;
+    const nm = $("[data-m-name]");
+    nm.textContent = m.modelo;
+    nm.style.setProperty("--len", String(Math.max(5, m.modelo.length)));
     const img = $("[data-m-img]");
     img.src = m.imagen;
     img.alt = n;
@@ -385,7 +388,7 @@
     // Datos destacados (borde rojo, como en Kove).
     const hl = [
       ["Cilindrada", m.cilindrada],
-      ["Potencia", m.potencia],
+      ["Potencia", pot(m.potencia)],
       ["Tanque", conUnidad(m.tanque, "L")],
       ["Consumo", m.consumo],
     ].filter((x) => x[1]);
@@ -415,7 +418,7 @@
     // Ficha técnica.
     const ficha = [
       ["Marca", m.marca], ["Modelo", m.modelo], ["Año", m.anio], ["Estilo", cat.uno],
-      ["Cilindrada", m.cilindrada], ["Potencia", m.potencia], ["Consumo", m.consumo], ["Tanque", conUnidad(m.tanque, "litros")],
+      ["Cilindrada", m.cilindrada], ["Potencia", pot(m.potencia)], ["Consumo", m.consumo], ["Tanque", conUnidad(m.tanque, "litros")],
       ["Frenos", oracion(m.frenos)], ["Arranque", oracion(m.arranque)], ["Color", oracion(m.color)], ["Condición", "0 km, con garantía oficial"],
     ].filter((x) => x[1]);
     const mitad = Math.ceil(ficha.length / 2);
