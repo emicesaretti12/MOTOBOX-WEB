@@ -167,6 +167,7 @@
   // ENTRADAS AL HACER SCROLL (una vez)
   // =========================================================================
   let revealObs = null;
+  const revealMap = new Map();
   function reveal(scope) {
     const items = $$("[data-reveal]:not(.is-in), [data-reveal-group]:not(.is-in)", scope);
     if (!items.length) return;
@@ -175,13 +176,22 @@
       revealObs = new IntersectionObserver((entries) => {
         entries.forEach((en) => {
           if (!en.isIntersecting) return;
-          en.target.classList.add("is-in");
           revealObs.unobserve(en.target);
-          if (en.target.hasAttribute("data-count")) contar(en.target);
+          (revealMap.get(en.target) || []).forEach((el) => {
+            el.classList.add("is-in");
+            if (el.hasAttribute("data-count")) contar(el);
+          });
+          revealMap.delete(en.target);
         });
-      }, { rootMargin: "0px 0px -10% 0px", threshold: 0.1 });
+      }, { rootMargin: "0px 0px -10% 0px", threshold: 0.01 });
     }
-    items.forEach((el) => revealObs.observe(el));
+    // Chrome aplica el clip-path del propio elemento al IntersectionObserver:
+    // un [data-reveal="clip"] (inset 100%) nunca "intersecta". Observamos al padre.
+    items.forEach((el) => {
+      const t = el.getAttribute("data-reveal") === "clip" && el.parentElement ? el.parentElement : el;
+      const arr = revealMap.get(t);
+      if (arr) arr.push(el); else { revealMap.set(t, [el]); revealObs.observe(t); }
+    });
   }
 
   // Contadores (marketing, una vez): 0 → valor en 900 ms con ease-out

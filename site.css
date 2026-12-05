@@ -569,7 +569,7 @@ body.s :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
   font-size: min(240px, calc(160vw / var(--len, 8))); font-weight: 900; line-height: 0.9; letter-spacing: -0.04em;
   text-transform: uppercase; color: #fff;
 }
-.s-mhero-logo { position: absolute; left: var(--gutter); top: 22px; height: 34px; width: auto; max-width: 140px; object-fit: contain; mix-blend-mode: multiply; z-index: 1; }
+.s-mhero-logo { position: absolute; left: max(var(--gutter), calc((100% - var(--wrap)) / 2)); top: 24px; height: 38px; width: auto; max-width: 140px; object-fit: contain; mix-blend-mode: multiply; z-index: 1; }
 .s-mhero-img { position: relative; margin: clamp(46px, 6vw, 96px) auto 0; width: min(900px, 94%); aspect-ratio: 16 / 9; object-fit: contain; mix-blend-mode: multiply; opacity: 0; }
 .s-mhero.is-ready .s-mhero-img { opacity: 1; }
 .s-mhero.is-ready .s-mhero-name { animation: s-name 900ms var(--ease-out) both; }
