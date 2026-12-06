@@ -1,0 +1,17 @@
+{
+ "todas": true,
+ "extra": {
+  "corven-hunter-150-rt": ["https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-rt-roja.jpg","https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-rt-gris.jpg","https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-rt-blanca.jpg","https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-rt-azul.jpg"],
+  "corven-hunter-150-ad": ["https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-ad-roja.jpg","https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-ad-gris.jpg","https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-ad-blanca.jpg","https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-ad-azul.jpg"],
+  "corven-triax-150-max": ["https://corvenmotos.com.ar/wp-content/uploads/2026/06/Triax-150-Max-Negra.jpg","https://corvenmotos.com.ar/wp-content/uploads/2026/06/Triax-150-Max-Blanca.jpg","https://corvenmotos.com.ar/wp-content/uploads/2026/06/Triax-150-Max-Roja.jpg","https://corvenmotos.com.ar/wp-content/uploads/2026/06/Triax-150-Max-Gris.jpg"],
+  "corven-expert-150": ["https://corvenmotos.com.ar/wp-content/uploads/2026/06/expert-150-Dorada.jpg","https://corvenmotos.com.ar/wp-content/uploads/2026/06/expert-150-Blanca.jpg","https://corvenmotos.com.ar/wp-content/uploads/2026/06/expert-150-gris.jpg","https://corvenmotos.com.ar/wp-content/uploads/2026/06/EXPERT150_OVI_6.png"],
+  "corven-expert-80": ["https://corvenmotos.com.ar/wp-content/uploads/2026/06/Expert-80-gris.jpg","https://corvenmotos.com.ar/wp-content/uploads/2026/06/Expert-80-blanca.jpg","https://corvenmotos.com.ar/wp-content/uploads/2026/06/Expert-80-roja.jpg","https://corvenmotos.com.ar/wp-content/uploads/2026/06/Expert-80-azul.jpg"]
+ },
+ "pages": {
+  "kawasaki-z900rs": "https://kawasaki.ar/z-900rs/",
+  "kawasaki-z650": "https://kawasaki.ar/z-650/",
+  "kawasaki-z1100-se": "https://kawasaki.ar/z-1100-se/",
+  "kawasaki-home": "https://kawasaki.ar/",
+  "corven-hunter-150-rt": "https://corvenmotos.com.ar/project/hunter-150-rt/"
+ }
+}
