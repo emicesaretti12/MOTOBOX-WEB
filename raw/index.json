@@ -1,14 +1,2636 @@
 {
- "raw/k2-2145fa04/alt0": {
-  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26ZR1100H_40TGY1DRF3CG_A.jpg",
-  "file": "raw/k2-2145fa04/alt0.jpg",
-  "bytes": 659612,
+ "raw/g-8b0a8e70-8cf5-4ae5-9d1e-7708d3f2d12a/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/04/klx-1536x1024.png",
+  "file": "raw/g-8b0a8e70-8cf5-4ae5-9d1e-7708d3f2d12a/0.png",
+  "bytes": 1113434,
+  "ct": "image/png"
+ },
+ "raw/g-8b0a8e70-8cf5-4ae5-9d1e-7708d3f2d12a/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/04/klx2-1536x1024.png",
+  "file": "raw/g-8b0a8e70-8cf5-4ae5-9d1e-7708d3f2d12a/1.png",
+  "bytes": 774714,
+  "ct": "image/png"
+ },
+ "raw/g-d2d7c13a-c9b5-4be2-a6f6-0780e2c6b971/0": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Crono_Classic_Plus_img_2.png",
+  "file": "raw/g-d2d7c13a-c9b5-4be2-a6f6-0780e2c6b971/0.png",
+  "bytes": 1036671,
+  "ct": "image/png"
+ },
+ "raw/g-d2d7c13a-c9b5-4be2-a6f6-0780e2c6b971/1": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Crono_Classic_Plus_img_3.png",
+  "file": "raw/g-d2d7c13a-c9b5-4be2-a6f6-0780e2c6b971/1.png",
+  "bytes": 1550639,
+  "ct": "image/png"
+ },
+ "raw/g-d2d7c13a-c9b5-4be2-a6f6-0780e2c6b971/2": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Crono_Classic_Plus_img_4.png",
+  "file": "raw/g-d2d7c13a-c9b5-4be2-a6f6-0780e2c6b971/2.png",
+  "bytes": 2164628,
+  "ct": "image/png"
+ },
+ "raw/g-d2d7c13a-c9b5-4be2-a6f6-0780e2c6b971/3": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Crono_Classic_Plus_img_5.png",
+  "file": "raw/g-d2d7c13a-c9b5-4be2-a6f6-0780e2c6b971/3.png",
+  "bytes": 2460233,
+  "ct": "image/png"
+ },
+ "raw/g-d2d7c13a-c9b5-4be2-a6f6-0780e2c6b971/4": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Crono_Classic_Plus_img_6.png",
+  "file": "raw/g-d2d7c13a-c9b5-4be2-a6f6-0780e2c6b971/4.png",
+  "bytes": 2658025,
+  "ct": "image/png"
+ },
+ "raw/g-4c516c04-b7e1-4f35-86d2-61d90c064b17/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/21MY_Ninja_ZX-10R_GN1_action_2-1-1536x1074.jpeg",
+  "file": "raw/g-4c516c04-b7e1-4f35-86d2-61d90c064b17/0.jpg",
+  "bytes": 243002,
   "ct": "image/jpeg"
  },
- "raw/k2-cd30bab9/alt0": {
-  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/24ER500E_44SBK1SRF3CG_A-scaled.jpg",
-  "file": "raw/k2-cd30bab9/alt0.jpg",
-  "bytes": 313451,
+ "raw/g-4c516c04-b7e1-4f35-86d2-61d90c064b17/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/21MY-Ninja-ZX-10R_studio-lifestyle-2.003-1536x1075.jpg",
+  "file": "raw/g-4c516c04-b7e1-4f35-86d2-61d90c064b17/1.jpg",
+  "bytes": 189340,
+  "ct": "image/jpeg"
+ },
+ "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/Triax-150-Max-Negra.jpg",
+  "file": "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/0.jpg",
+  "bytes": 216911,
+  "ct": "image/jpeg"
+ },
+ "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/Triax-150-Max-Blanca.jpg",
+  "file": "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/1.jpg",
+  "bytes": 219933,
+  "ct": "image/jpeg"
+ },
+ "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/Triax-150-Max-Roja.jpg",
+  "file": "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/2.jpg",
+  "bytes": 230395,
+  "ct": "image/jpeg"
+ },
+ "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/Triax-150-Max-Gris.jpg",
+  "file": "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/3.jpg",
+  "bytes": 218796,
+  "ct": "image/jpeg"
+ },
+ "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/TRIAXMAX_OVI_1.jpg",
+  "file": "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/4.jpg",
+  "bytes": 399538,
+  "ct": "image/jpeg"
+ },
+ "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/5": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/TRIAXMAX_OVI_4.jpg",
+  "file": "raw/g-f0848239-59d3-485b-a334-322c371a7b6e/5.jpg",
+  "bytes": 393826,
+  "ct": "image/jpeg"
+ },
+ "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-ad-roja.jpg",
+  "file": "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/0.jpg",
+  "bytes": 188300,
+  "ct": "image/jpeg"
+ },
+ "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-ad-gris.jpg",
+  "file": "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/1.jpg",
+  "bytes": 246069,
+  "ct": "image/jpeg"
+ },
+ "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-ad-blanca.jpg",
+  "file": "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/2.jpg",
+  "bytes": 196803,
+  "ct": "image/jpeg"
+ },
+ "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-ad-azul.jpg",
+  "file": "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/3.jpg",
+  "bytes": 227606,
+  "ct": "image/jpeg"
+ },
+ "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/02/4-min.jpg",
+  "file": "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/4.jpg",
+  "bytes": 164497,
+  "ct": "image/jpeg"
+ },
+ "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/5": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/02/3-min.jpg",
+  "file": "raw/g-2b86e009-8436-453a-b34a-2e109c2258a9/5.jpg",
+  "bytes": 128493,
+  "ct": "image/jpeg"
+ },
+ "raw/g-ae87fe26-7f6a-41d4-9aec-4210cfe2b754/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2024/12/GILERA_SMX200_END_180_NEGRA.png",
+  "file": "raw/g-ae87fe26-7f6a-41d4-9aec-4210cfe2b754/0.png",
+  "bytes": 119824,
+  "ct": "image/png"
+ },
+ "raw/g-ae87fe26-7f6a-41d4-9aec-4210cfe2b754/1": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2024/12/GILERA_SMX200_END_180_BLANCA.png",
+  "file": "raw/g-ae87fe26-7f6a-41d4-9aec-4210cfe2b754/1.png",
+  "bytes": 119140,
+  "ct": "image/png"
+ },
+ "raw/g-73e19ce8-6af7-4d4e-8e17-cc21ad400287/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/07/Energy-Tuning-DarkMate.png",
+  "file": "raw/g-73e19ce8-6af7-4d4e-8e17-cc21ad400287/0.png",
+  "bytes": 27952442,
+  "ct": "image/png"
+ },
+ "raw/g-73e19ce8-6af7-4d4e-8e17-cc21ad400287/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/IMG_0675.png",
+  "file": "raw/g-73e19ce8-6af7-4d4e-8e17-cc21ad400287/1.png",
+  "bytes": 24137255,
+  "ct": "image/png"
+ },
+ "raw/g-73e19ce8-6af7-4d4e-8e17-cc21ad400287/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/IMG_0690.png",
+  "file": "raw/g-73e19ce8-6af7-4d4e-8e17-cc21ad400287/2.png",
+  "bytes": 17313446,
+  "ct": "image/png"
+ },
+ "raw/g-73e19ce8-6af7-4d4e-8e17-cc21ad400287/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/IMG_0697.png",
+  "file": "raw/g-73e19ce8-6af7-4d4e-8e17-cc21ad400287/3.png",
+  "bytes": 26608920,
+  "ct": "image/png"
+ },
+ "raw/g-73e19ce8-6af7-4d4e-8e17-cc21ad400287/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/IMG_9364.png",
+  "file": "raw/g-73e19ce8-6af7-4d4e-8e17-cc21ad400287/4.png",
+  "bytes": 28878126,
+  "ct": "image/png"
+ },
+ "raw/g-19b0cfaf-a587-4be7-8a56-3b16ba9951bd/0": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/04/Stratus_Full-scaled.jpg",
+  "file": "raw/g-19b0cfaf-a587-4be7-8a56-3b16ba9951bd/0.jpg",
+  "bytes": 311886,
+  "ct": "image/jpeg"
+ },
+ "raw/g-b1a24ea8-49f2-42b7-9d02-cf7256fd470d/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/energy110-rt-negra.jpg",
+  "file": "raw/g-b1a24ea8-49f2-42b7-9d02-cf7256fd470d/0.jpg",
+  "bytes": 201692,
+  "ct": "image/jpeg"
+ },
+ "raw/g-b1a24ea8-49f2-42b7-9d02-cf7256fd470d/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/energy110-rt-blanca.jpg",
+  "file": "raw/g-b1a24ea8-49f2-42b7-9d02-cf7256fd470d/1.jpg",
+  "bytes": 177860,
+  "ct": "image/jpeg"
+ },
+ "raw/g-b1a24ea8-49f2-42b7-9d02-cf7256fd470d/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/energy110-rt-azul.jpg",
+  "file": "raw/g-b1a24ea8-49f2-42b7-9d02-cf7256fd470d/2.jpg",
+  "bytes": 262377,
+  "ct": "image/jpeg"
+ },
+ "raw/g-b1a24ea8-49f2-42b7-9d02-cf7256fd470d/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/Corven_27.09-101-scaled.jpg",
+  "file": "raw/g-b1a24ea8-49f2-42b7-9d02-cf7256fd470d/3.jpg",
+  "bytes": 548985,
+  "ct": "image/jpeg"
+ },
+ "raw/g-b1a24ea8-49f2-42b7-9d02-cf7256fd470d/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/Corven_27.09-26-scaled.jpg",
+  "file": "raw/g-b1a24ea8-49f2-42b7-9d02-cf7256fd470d/4.jpg",
+  "bytes": 651006,
+  "ct": "image/jpeg"
+ },
+ "raw/g-773d21a7-53ce-415b-ab51-adaaa77f79de/0": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/09/Nueva-Bajaj-Boxer-150-Disco-Lateral-blanco.png",
+  "file": "raw/g-773d21a7-53ce-415b-ab51-adaaa77f79de/0.png",
+  "bytes": 1545797,
+  "ct": "image/png"
+ },
+ "raw/g-773d21a7-53ce-415b-ab51-adaaa77f79de/1": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/09/Nueva-Bajaj-Boxer-150-Disco-Lateral-Nrgro-azul.png",
+  "file": "raw/g-773d21a7-53ce-415b-ab51-adaaa77f79de/1.png",
+  "bytes": 2127712,
+  "ct": "image/png"
+ },
+ "raw/g-773d21a7-53ce-415b-ab51-adaaa77f79de/2": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/09/Nueva-Bajaj-Boxer-150-Disco-Lateral-Rojo.png",
+  "file": "raw/g-773d21a7-53ce-415b-ab51-adaaa77f79de/2.png",
+  "bytes": 1708967,
+  "ct": "image/png"
+ },
+ "raw/g-366b2a39-21f6-4c11-a04e-e289d9da1286/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/07/Expert-Milano-Lateral-Verde-scaled.jpg",
+  "file": "raw/g-366b2a39-21f6-4c11-a04e-e289d9da1286/0.jpg",
+  "bytes": 358541,
+  "ct": "image/jpeg"
+ },
+ "raw/g-366b2a39-21f6-4c11-a04e-e289d9da1286/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/Corven_04.10_Mural-114.jpg",
+  "file": "raw/g-366b2a39-21f6-4c11-a04e-e289d9da1286/1.jpg",
+  "bytes": 1016439,
+  "ct": "image/jpeg"
+ },
+ "raw/g-366b2a39-21f6-4c11-a04e-e289d9da1286/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/Corven_04.10_Mural-122.jpg",
+  "file": "raw/g-366b2a39-21f6-4c11-a04e-e289d9da1286/2.jpg",
+  "bytes": 712704,
+  "ct": "image/jpeg"
+ },
+ "raw/g-366b2a39-21f6-4c11-a04e-e289d9da1286/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/Corven_04.10_Mural-130.jpg",
+  "file": "raw/g-366b2a39-21f6-4c11-a04e-e289d9da1286/3.jpg",
+  "bytes": 1089207,
+  "ct": "image/jpeg"
+ },
+ "raw/g-366b2a39-21f6-4c11-a04e-e289d9da1286/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/Corven_04.10_Mural-131.jpg",
+  "file": "raw/g-366b2a39-21f6-4c11-a04e-e289d9da1286/4.jpg",
+  "bytes": 1187525,
+  "ct": "image/jpeg"
+ },
+ "raw/g-577f4585-dbd8-46c5-960e-252f1a903ec3/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_VC150_180_NEGRA.png",
+  "file": "raw/g-577f4585-dbd8-46c5-960e-252f1a903ec3/0.png",
+  "bytes": 551727,
+  "ct": "image/png"
+ },
+ "raw/g-577f4585-dbd8-46c5-960e-252f1a903ec3/1": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_VC150_180_BLANCA.png",
+  "file": "raw/g-577f4585-dbd8-46c5-960e-252f1a903ec3/1.png",
+  "bytes": 552985,
+  "ct": "image/png"
+ },
+ "raw/g-ccf7dae6-d2fd-47c7-93a2-a72c7cda2b07/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2024/12/piccola_verde_26.png",
+  "file": "raw/g-ccf7dae6-d2fd-47c7-93a2-a72c7cda2b07/0.png",
+  "bytes": 410394,
+  "ct": "image/png"
+ },
+ "raw/g-ccf7dae6-d2fd-47c7-93a2-a72c7cda2b07/1": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2024/12/piccola_gris_26.png",
+  "file": "raw/g-ccf7dae6-d2fd-47c7-93a2-a72c7cda2b07/1.png",
+  "bytes": 387199,
+  "ct": "image/png"
+ },
+ "raw/g-32933a0f-1841-4e7d-972a-22852ec4f19e/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX450_GN1_ACT__4_-1536x1074.jpeg",
+  "file": "raw/g-32933a0f-1841-4e7d-972a-22852ec4f19e/0.jpg",
+  "bytes": 251300,
+  "ct": "image/jpeg"
+ },
+ "raw/g-32933a0f-1841-4e7d-972a-22852ec4f19e/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX450_GN1_ACT__1_-1536x1074.jpeg",
+  "file": "raw/g-32933a0f-1841-4e7d-972a-22852ec4f19e/1.jpg",
+  "bytes": 177765,
+  "ct": "image/jpeg"
+ },
+ "raw/g-32933a0f-1841-4e7d-972a-22852ec4f19e/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX450_GN1_ACT__3_-1536x1074.jpeg",
+  "file": "raw/g-32933a0f-1841-4e7d-972a-22852ec4f19e/2.jpg",
+  "bytes": 314538,
+  "ct": "image/jpeg"
+ },
+ "raw/g-f0d16774-0bb8-4a82-9fc3-36a51a1996d0/0": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/06/NS200-Negro-perfil.png",
+  "file": "raw/g-f0d16774-0bb8-4a82-9fc3-36a51a1996d0/0.png",
+  "bytes": 829093,
+  "ct": "image/png"
+ },
+ "raw/g-f0d16774-0bb8-4a82-9fc3-36a51a1996d0/1": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/06/NS200-Blanca-perfil.png",
+  "file": "raw/g-f0d16774-0bb8-4a82-9fc3-36a51a1996d0/1.png",
+  "bytes": 865820,
+  "ct": "image/png"
+ },
+ "raw/g-f0d16774-0bb8-4a82-9fc3-36a51a1996d0/2": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/06/NS200-Gris-perfil.png",
+  "file": "raw/g-f0d16774-0bb8-4a82-9fc3-36a51a1996d0/2.png",
+  "bytes": 944581,
+  "ct": "image/png"
+ },
+ "raw/g-e1d39c1a-c37b-4a04-bdc1-8a924c526da9/0": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2025/07/800X_slider_color-1.png",
+  "file": "raw/g-e1d39c1a-c37b-4a04-bdc1-8a924c526da9/0.png",
+  "bytes": 494351,
+  "ct": "image/png"
+ },
+ "raw/g-e1d39c1a-c37b-4a04-bdc1-8a924c526da9/1": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2026/02/800X_slider_color-negro.png",
+  "file": "raw/g-e1d39c1a-c37b-4a04-bdc1-8a924c526da9/1.png",
+  "bytes": 396210,
+  "ct": "image/png"
+ },
+ "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/06/250NK_%E5%B7%A645%E5%BA%A6.webp",
+  "file": "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/0.webp",
+  "bytes": 123808,
+  "ct": "image/webp"
+ },
+ "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/06/300nk_02.webp",
+  "file": "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/1.webp",
+  "bytes": 356644,
+  "ct": "image/webp"
+ },
+ "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/06/250nk_02.webp",
+  "file": "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/2.webp",
+  "bytes": 88968,
+  "ct": "image/webp"
+ },
+ "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/06/250nk_03.webp",
+  "file": "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/3.webp",
+  "bytes": 72402,
+  "ct": "image/webp"
+ },
+ "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/06/250NK-3.webp",
+  "file": "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/4.webp",
+  "bytes": 61054,
+  "ct": "image/webp"
+ },
+ "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/06/300nk_05.webp",
+  "file": "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/5.webp",
+  "bytes": 347808,
+  "ct": "image/webp"
+ },
+ "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/06/300nk_06.webp",
+  "file": "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/6.webp",
+  "bytes": 175898,
+  "ct": "image/webp"
+ },
+ "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/JML09667-scaled.jpg",
+  "file": "raw/g-52639990-7f43-49b1-82b6-8b9fb2439794/7.webp",
+  "bytes": 109230,
+  "ct": "image/webp"
+ },
+ "raw/g-9cd07767-5236-49f0-a6a1-6266d06e6e4a/0": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/09/D250_13-copy_PNG-with-Shadow-1.png",
+  "file": "raw/g-9cd07767-5236-49f0-a6a1-6266d06e6e4a/0.png",
+  "bytes": 733232,
+  "ct": "image/png"
+ },
+ "raw/g-9cd07767-5236-49f0-a6a1-6266d06e6e4a/1": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/10/D250_UG-2-2500px.png",
+  "file": "raw/g-9cd07767-5236-49f0-a6a1-6266d06e6e4a/1.png",
+  "bytes": 1069755,
+  "ct": "image/png"
+ },
+ "raw/g-9cd07767-5236-49f0-a6a1-6266d06e6e4a/2": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/10/DOMINAR250_OVI_9.png",
+  "file": "raw/g-9cd07767-5236-49f0-a6a1-6266d06e6e4a/2.png",
+  "bytes": 2705380,
+  "ct": "image/png"
+ },
+ "raw/g-9cd07767-5236-49f0-a6a1-6266d06e6e4a/3": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/10/DOMINAR250_OVI_17.png",
+  "file": "raw/g-9cd07767-5236-49f0-a6a1-6266d06e6e4a/3.png",
+  "bytes": 3519742,
+  "ct": "image/png"
+ },
+ "raw/g-61eef630-68f4-4b3f-8305-975b1b030061/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/2021_KX85_GN1_ACT-5.001-1-1536x1074.jpg",
+  "file": "raw/g-61eef630-68f4-4b3f-8305-975b1b030061/0.jpg",
+  "bytes": 363137,
+  "ct": "image/jpeg"
+ },
+ "raw/g-61eef630-68f4-4b3f-8305-975b1b030061/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/1-1536x1074.jpg",
+  "file": "raw/g-61eef630-68f4-4b3f-8305-975b1b030061/1.jpg",
+  "bytes": 354714,
+  "ct": "image/jpeg"
+ },
+ "raw/g-61eef630-68f4-4b3f-8305-975b1b030061/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/3-1536x1074.jpg",
+  "file": "raw/g-61eef630-68f4-4b3f-8305-975b1b030061/2.jpg",
+  "bytes": 484609,
+  "ct": "image/jpeg"
+ },
+ "raw/g-2f327dba-be98-4955-a508-a394767a954a/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/2263/conversions/2560x2180-(44)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-2f327dba-be98-4955-a508-a394767a954a/0.webp",
+  "bytes": 40076,
+  "ct": "image/webp"
+ },
+ "raw/g-2f327dba-be98-4955-a508-a394767a954a/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/2272/conversions/2560x2180-(47)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-2f327dba-be98-4955-a508-a394767a954a/1.webp",
+  "bytes": 39844,
+  "ct": "image/webp"
+ },
+ "raw/g-2f327dba-be98-4955-a508-a394767a954a/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/2266/conversions/2560x2180-(45)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-2f327dba-be98-4955-a508-a394767a954a/2.webp",
+  "bytes": 40406,
+  "ct": "image/webp"
+ },
+ "raw/g-aa2b292e-3b2d-45ef-8e75-bafc56f554ac/0": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2025/09/MX450_slider_verde.png",
+  "file": "raw/g-aa2b292e-3b2d-45ef-8e75-bafc56f554ac/0.png",
+  "bytes": 398300,
+  "ct": "image/png"
+ },
+ "raw/g-b903d878-3884-456f-81c6-438852a41ceb/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/07/GILERA_NAVIGLIO_180_VERDE.png",
+  "file": "raw/g-b903d878-3884-456f-81c6-438852a41ceb/0.png",
+  "bytes": 435416,
+  "ct": "image/png"
+ },
+ "raw/g-b903d878-3884-456f-81c6-438852a41ceb/1": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/07/GILERA_NAVIGLIO_180_PLATA-1.png",
+  "file": "raw/g-b903d878-3884-456f-81c6-438852a41ceb/1.png",
+  "bytes": 448596,
+  "ct": "image/png"
+ },
+ "raw/g-e1568d42-df9e-47cb-9c2d-d60bab51650d/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/459/conversions/2560x2180-(5)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-e1568d42-df9e-47cb-9c2d-d60bab51650d/0.webp",
+  "bytes": 41850,
+  "ct": "image/webp"
+ },
+ "raw/g-e1568d42-df9e-47cb-9c2d-d60bab51650d/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/461/conversions/2560x2180-(7)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-e1568d42-df9e-47cb-9c2d-d60bab51650d/1.webp",
+  "bytes": 42306,
+  "ct": "image/webp"
+ },
+ "raw/g-e1568d42-df9e-47cb-9c2d-d60bab51650d/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/464/conversions/TRK-502-[2020]-Blue-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-e1568d42-df9e-47cb-9c2d-d60bab51650d/2.webp",
+  "bytes": 42168,
+  "ct": "image/webp"
+ },
+ "raw/g-e1568d42-df9e-47cb-9c2d-d60bab51650d/3": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/460/conversions/2560x2180-(6)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-e1568d42-df9e-47cb-9c2d-d60bab51650d/3.webp",
+  "bytes": 40550,
+  "ct": "image/webp"
+ },
+ "raw/g-969534e5-0f76-4acf-9168-cd330c45e7e6/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2024/12/GILERA_SMX200_ADV_180_GRIS.png",
+  "file": "raw/g-969534e5-0f76-4acf-9168-cd330c45e7e6/0.png",
+  "bytes": 112731,
+  "ct": "image/png"
+ },
+ "raw/g-39be4d46-1446-447b-88dc-fd3841789746/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/07/GILERA_SMASH_VS_180_GRIS.png",
+  "file": "raw/g-39be4d46-1446-447b-88dc-fd3841789746/0.png",
+  "bytes": 466409,
+  "ct": "image/png"
+ },
+ "raw/g-39be4d46-1446-447b-88dc-fd3841789746/1": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/07/GILERA_SMASH_VS_180_AZUL.png",
+  "file": "raw/g-39be4d46-1446-447b-88dc-fd3841789746/1.png",
+  "bytes": 468749,
+  "ct": "image/png"
+ },
+ "raw/g-4f83c723-dabf-446e-bfa8-f184e1f48f3e/0": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2026/08/625X_slider_negro-1-1.png",
+  "file": "raw/g-4f83c723-dabf-446e-bfa8-f184e1f48f3e/0.png",
+  "bytes": 533856,
+  "ct": "image/png"
+ },
+ "raw/g-4f83c723-dabf-446e-bfa8-f184e1f48f3e/1": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2026/08/625X_slider_azul-1-1.png",
+  "file": "raw/g-4f83c723-dabf-446e-bfa8-f184e1f48f3e/1.png",
+  "bytes": 554990,
+  "ct": "image/png"
+ },
+ "raw/g-da0d406d-0825-476f-8a5f-50a2a6025e62/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/1589/conversions/2560x2180-(2)-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-da0d406d-0825-476f-8a5f-50a2a6025e62/0.webp",
+  "bytes": 43438,
+  "ct": "image/webp"
+ },
+ "raw/g-da0d406d-0825-476f-8a5f-50a2a6025e62/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/1598/conversions/2560x2180-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-da0d406d-0825-476f-8a5f-50a2a6025e62/1.webp",
+  "bytes": 41638,
+  "ct": "image/webp"
+ },
+ "raw/g-da0d406d-0825-476f-8a5f-50a2a6025e62/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/11068/conversions/2560x2180-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-da0d406d-0825-476f-8a5f-50a2a6025e62/2.webp",
+  "bytes": 41360,
+  "ct": "image/webp"
+ },
+ "raw/g-dec893a8-66d1-4b0d-840e-97062177ee7b/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/472/conversions/2560x2180-(3)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-dec893a8-66d1-4b0d-840e-97062177ee7b/0.webp",
+  "bytes": 50370,
+  "ct": "image/webp"
+ },
+ "raw/g-dec893a8-66d1-4b0d-840e-97062177ee7b/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/478/conversions/2560x2180-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-dec893a8-66d1-4b0d-840e-97062177ee7b/1.webp",
+  "bytes": 50282,
+  "ct": "image/webp"
+ },
+ "raw/g-dec893a8-66d1-4b0d-840e-97062177ee7b/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/475/conversions/2560x2180-(4)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-dec893a8-66d1-4b0d-840e-97062177ee7b/2.webp",
+  "bytes": 49160,
+  "ct": "image/webp"
+ },
+ "raw/g-dec893a8-66d1-4b0d-840e-97062177ee7b/3": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/481/conversions/TRK-502X-[2020]-45-Blue-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-dec893a8-66d1-4b0d-840e-97062177ee7b/3.webp",
+  "bytes": 52370,
+  "ct": "image/webp"
+ },
+ "raw/g-dec893a8-66d1-4b0d-840e-97062177ee7b/4": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/467/conversions/2560x2180-(1)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-dec893a8-66d1-4b0d-840e-97062177ee7b/4.webp",
+  "bytes": 52718,
+  "ct": "image/webp"
+ },
+ "raw/g-0b3a4fbd-6dc0-4a3d-9522-afdb837f9652/0": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/70-1-scaled-e1716843958566.jpg",
+  "file": "raw/g-0b3a4fbd-6dc0-4a3d-9522-afdb837f9652/0.jpg",
+  "bytes": 190475,
+  "ct": "image/jpeg"
+ },
+ "raw/g-0b3a4fbd-6dc0-4a3d-9522-afdb837f9652/1": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/70-cronotuning-frente-scaled.jpg",
+  "file": "raw/g-0b3a4fbd-6dc0-4a3d-9522-afdb837f9652/1.jpg",
+  "bytes": 366252,
+  "ct": "image/jpeg"
+ },
+ "raw/g-0b3a4fbd-6dc0-4a3d-9522-afdb837f9652/2": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/70-de-contrafrente-scaled.jpg",
+  "file": "raw/g-0b3a4fbd-6dc0-4a3d-9522-afdb837f9652/2.jpg",
+  "bytes": 202097,
+  "ct": "image/jpeg"
+ },
+ "raw/g-0b3a4fbd-6dc0-4a3d-9522-afdb837f9652/3": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/70de-detalle-1-scaled.jpg",
+  "file": "raw/g-0b3a4fbd-6dc0-4a3d-9522-afdb837f9652/3.jpg",
+  "bytes": 555275,
+  "ct": "image/jpeg"
+ },
+ "raw/g-46496388-2072-42d6-a64c-552e55148847/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/MY2024_450SR_Zircon_Black_right-removebg-preview.png",
+  "file": "raw/g-46496388-2072-42d6-a64c-552e55148847/0.webp",
+  "bytes": 29820,
+  "ct": "image/webp"
+ },
+ "raw/g-46496388-2072-42d6-a64c-552e55148847/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/450SR_Detail_01-scaled.jpg",
+  "file": "raw/g-46496388-2072-42d6-a64c-552e55148847/1.webp",
+  "bytes": 167922,
+  "ct": "image/webp"
+ },
+ "raw/g-46496388-2072-42d6-a64c-552e55148847/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/450SR-S3-scaled.jpg",
+  "file": "raw/g-46496388-2072-42d6-a64c-552e55148847/2.webp",
+  "bytes": 205174,
+  "ct": "image/webp"
+ },
+ "raw/g-46496388-2072-42d6-a64c-552e55148847/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/450SR_Detail_02-scaled.jpg",
+  "file": "raw/g-46496388-2072-42d6-a64c-552e55148847/3.webp",
+  "bytes": 241646,
+  "ct": "image/webp"
+ },
+ "raw/g-46496388-2072-42d6-a64c-552e55148847/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/450SR_Detail_03-scaled.jpg",
+  "file": "raw/g-46496388-2072-42d6-a64c-552e55148847/4.webp",
+  "bytes": 211342,
+  "ct": "image/webp"
+ },
+ "raw/g-46496388-2072-42d6-a64c-552e55148847/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/450SR_Detail_04-scaled.jpg",
+  "file": "raw/g-46496388-2072-42d6-a64c-552e55148847/5.webp",
+  "bytes": 97988,
+  "ct": "image/webp"
+ },
+ "raw/g-46496388-2072-42d6-a64c-552e55148847/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/450SR_Detail_05-scaled.jpg",
+  "file": "raw/g-46496388-2072-42d6-a64c-552e55148847/6.webp",
+  "bytes": 239360,
+  "ct": "image/webp"
+ },
+ "raw/g-46496388-2072-42d6-a64c-552e55148847/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/08/MY2023_450SR_Nebula_Black_Left_45-removebg.png",
+  "file": "raw/g-46496388-2072-42d6-a64c-552e55148847/7.webp",
+  "bytes": 361258,
+  "ct": "image/webp"
+ },
+ "raw/g-47bf32ba-2ba0-43d4-bf56-b5ca57b8b16d/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/509/conversions/2560x2180-(9)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-47bf32ba-2ba0-43d4-bf56-b5ca57b8b16d/0.webp",
+  "bytes": 44472,
+  "ct": "image/webp"
+ },
+ "raw/g-47bf32ba-2ba0-43d4-bf56-b5ca57b8b16d/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/513/conversions/2560x2180-(11)-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-47bf32ba-2ba0-43d4-bf56-b5ca57b8b16d/1.webp",
+  "bytes": 44024,
+  "ct": "image/webp"
+ },
+ "raw/g-47bf32ba-2ba0-43d4-bf56-b5ca57b8b16d/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/510/conversions/2560x2180-(10)-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-47bf32ba-2ba0-43d4-bf56-b5ca57b8b16d/2.webp",
+  "bytes": 43514,
+  "ct": "image/webp"
+ },
+ "raw/g-3af9f022-a8c4-47d7-9ef4-a861e5b374af/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-rt-roja.jpg",
+  "file": "raw/g-3af9f022-a8c4-47d7-9ef4-a861e5b374af/0.jpg",
+  "bytes": 247721,
+  "ct": "image/jpeg"
+ },
+ "raw/g-3af9f022-a8c4-47d7-9ef4-a861e5b374af/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-rt-gris.jpg",
+  "file": "raw/g-3af9f022-a8c4-47d7-9ef4-a861e5b374af/1.jpg",
+  "bytes": 239815,
+  "ct": "image/jpeg"
+ },
+ "raw/g-3af9f022-a8c4-47d7-9ef4-a861e5b374af/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-rt-blanca.jpg",
+  "file": "raw/g-3af9f022-a8c4-47d7-9ef4-a861e5b374af/2.jpg",
+  "bytes": 208640,
+  "ct": "image/jpeg"
+ },
+ "raw/g-3af9f022-a8c4-47d7-9ef4-a861e5b374af/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/hunter-150-rt-azul.jpg",
+  "file": "raw/g-3af9f022-a8c4-47d7-9ef4-a861e5b374af/3.jpg",
+  "bytes": 205704,
+  "ct": "image/jpeg"
+ },
+ "raw/g-a437803c-8cb3-477f-8b47-89617ec03d39/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/07/Dx-70-007-Azul-scaled.png",
+  "file": "raw/g-a437803c-8cb3-477f-8b47-89617ec03d39/0.png",
+  "bytes": 913600,
+  "ct": "image/png"
+ },
+ "raw/g-a437803c-8cb3-477f-8b47-89617ec03d39/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/07/Dx-70-001-Negro-scaled.png",
+  "file": "raw/g-a437803c-8cb3-477f-8b47-89617ec03d39/1.png",
+  "bytes": 810231,
+  "ct": "image/png"
+ },
+ "raw/g-a437803c-8cb3-477f-8b47-89617ec03d39/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/07/dx_blanca_2-scaled.png",
+  "file": "raw/g-a437803c-8cb3-477f-8b47-89617ec03d39/2.png",
+  "bytes": 768300,
+  "ct": "image/png"
+ },
+ "raw/g-a437803c-8cb3-477f-8b47-89617ec03d39/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/02/dx_blanca_7-1-min.png",
+  "file": "raw/g-a437803c-8cb3-477f-8b47-89617ec03d39/3.png",
+  "bytes": 2966295,
+  "ct": "image/png"
+ },
+ "raw/g-a437803c-8cb3-477f-8b47-89617ec03d39/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/02/dx_blanca_6-1-min.png",
+  "file": "raw/g-a437803c-8cb3-477f-8b47-89617ec03d39/4.png",
+  "bytes": 3926061,
+  "ct": "image/png"
+ },
+ "raw/g-43787072-1a02-42c1-8010-5066214bbbaf/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/2020_Ninja_ZX-6R_GN1_ACT__1_-1536x1075.jpeg",
+  "file": "raw/g-43787072-1a02-42c1-8010-5066214bbbaf/0.jpg",
+  "bytes": 208904,
+  "ct": "image/jpeg"
+ },
+ "raw/g-43787072-1a02-42c1-8010-5066214bbbaf/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/2020_Ninja-ZX-6R_GN1_ACT-5.001-1536x1075.jpg",
+  "file": "raw/g-43787072-1a02-42c1-8010-5066214bbbaf/1.jpg",
+  "bytes": 228772,
+  "ct": "image/jpeg"
+ },
+ "raw/g-43787072-1a02-42c1-8010-5066214bbbaf/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/2020_Ninja_ZX-6R_GN1_ACT__9_-1536x1075.jpeg",
+  "file": "raw/g-43787072-1a02-42c1-8010-5066214bbbaf/2.jpg",
+  "bytes": 201769,
+  "ct": "image/jpeg"
+ },
+ "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/06/450SRS_Nebula-White_right_-WEB-480x320.jpg",
+  "file": "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/0.webp",
+  "bytes": 15072,
+  "ct": "image/webp"
+ },
+ "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/06/450SRS_Nebula-White_Left-45-copia-480x482.jpg",
+  "file": "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/1.webp",
+  "bytes": 26112,
+  "ct": "image/webp"
+ },
+ "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/06/Diseno-sin-titulo-38.webp",
+  "file": "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/2.webp",
+  "bytes": 70064,
+  "ct": "image/webp"
+ },
+ "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/06/2304446934-300x225.webp",
+  "file": "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/3.webp",
+  "bytes": 11548,
+  "ct": "image/webp"
+ },
+ "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/06/2304446958-300x225.webp",
+  "file": "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/4.webp",
+  "bytes": 10578,
+  "ct": "image/webp"
+ },
+ "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/06/2304446954-300x225.webp",
+  "file": "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/5.webp",
+  "bytes": 13690,
+  "ct": "image/webp"
+ },
+ "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/06/2304446962-1-300x225.webp",
+  "file": "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/6.webp",
+  "bytes": 6636,
+  "ct": "image/webp"
+ },
+ "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/06/2304446960-300x225.webp",
+  "file": "raw/g-a8f7f585-f3f1-40a2-98f9-dca9f27e6dd9/7.webp",
+  "bytes": 10458,
+  "ct": "image/webp"
+ },
+ "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/adv1-scaled.jpg",
+  "file": "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/0.webp",
+  "bytes": 561618,
+  "ct": "image/webp"
+ },
+ "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-ADVENTURE_Action-33-scaled.jpg",
+  "file": "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/1.webp",
+  "bytes": 613216,
+  "ct": "image/webp"
+ },
+ "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-ADVENTURE_Action-40-scaled.jpg",
+  "file": "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/2.webp",
+  "bytes": 652092,
+  "ct": "image/webp"
+ },
+ "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-ADVENTURE_Action-43-scaled.jpg",
+  "file": "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/3.webp",
+  "bytes": 741596,
+  "ct": "image/webp"
+ },
+ "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-ADVENTURE_Action-29-scaled.jpg",
+  "file": "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/4.webp",
+  "bytes": 424410,
+  "ct": "image/webp"
+ },
+ "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-ADVENTURE_Action-32-scaled.jpg",
+  "file": "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/5.webp",
+  "bytes": 406642,
+  "ct": "image/webp"
+ },
+ "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-ADVENTURE_Action-41-scaled.jpg",
+  "file": "raw/g-9da18321-2cc6-4c75-a9a4-cbe5f4753499/6.webp",
+  "bytes": 559536,
+  "ct": "image/webp"
+ },
+ "raw/g-531c4b5b-5ab0-4f24-8a38-220b81058124/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_Vulcan_S__GY1_ACT__12_-1536x1074.jpeg",
+  "file": "raw/g-531c4b5b-5ab0-4f24-8a38-220b81058124/0.jpg",
+  "bytes": 279114,
+  "ct": "image/jpeg"
+ },
+ "raw/g-531c4b5b-5ab0-4f24-8a38-220b81058124/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_Vulcan-S_-GY1_ACT-4.001-1536x1075.jpg",
+  "file": "raw/g-531c4b5b-5ab0-4f24-8a38-220b81058124/1.jpg",
+  "bytes": 227758,
+  "ct": "image/jpeg"
+ },
+ "raw/g-531c4b5b-5ab0-4f24-8a38-220b81058124/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_Vulcan_S__GY1_ACT__10_-1536x1075.jpeg",
+  "file": "raw/g-531c4b5b-5ab0-4f24-8a38-220b81058124/2.jpg",
+  "bytes": 201205,
+  "ct": "image/jpeg"
+ },
+ "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800MT-EXPLORE-EDITION_Gem-Black_Right-1.png",
+  "file": "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/0.webp",
+  "bytes": 115216,
+  "ct": "image/webp"
+ },
+ "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800MT-EX_01.png",
+  "file": "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/1.webp",
+  "bytes": 26956,
+  "ct": "image/webp"
+ },
+ "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800MT-EX_02.png",
+  "file": "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/2.webp",
+  "bytes": 23912,
+  "ct": "image/webp"
+ },
+ "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800MT-EX_03.png",
+  "file": "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/3.webp",
+  "bytes": 77848,
+  "ct": "image/webp"
+ },
+ "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800MT-EXPLORE_Action-17-scaled.jpg",
+  "file": "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/4.webp",
+  "bytes": 412656,
+  "ct": "image/webp"
+ },
+ "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800MT-EX_11_.png",
+  "file": "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/5.webp",
+  "bytes": 39976,
+  "ct": "image/webp"
+ },
+ "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800MT-EXPLORE_Action-3-1-scaled.jpg",
+  "file": "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/6.webp",
+  "bytes": 329304,
+  "ct": "image/webp"
+ },
+ "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800MT-EXPLORE_Static-1-2-scaled.jpg",
+  "file": "raw/g-0877e496-7a13-4ce7-b796-2e40a373eef9/7.webp",
+  "bytes": 586296,
+  "ct": "image/webp"
+ },
+ "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650MT_Athens-Blue.png",
+  "file": "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/0.webp",
+  "bytes": 110718,
+  "ct": "image/webp"
+ },
+ "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/MY2020_650-MT_Static-5-scaled.jpg",
+  "file": "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/1.webp",
+  "bytes": 781374,
+  "ct": "image/webp"
+ },
+ "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/MY2020_650-MT_Static_Detail-7-scaled.jpg",
+  "file": "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/2.webp",
+  "bytes": 328872,
+  "ct": "image/webp"
+ },
+ "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/MY2020_650-MT_Static-1-scaled.jpg",
+  "file": "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/3.webp",
+  "bytes": 563308,
+  "ct": "image/webp"
+ },
+ "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/Z62_5292-1-scaled.jpg",
+  "file": "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/4.webp",
+  "bytes": 293580,
+  "ct": "image/webp"
+ },
+ "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650MT_04.png",
+  "file": "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/5.webp",
+  "bytes": 56844,
+  "ct": "image/webp"
+ },
+ "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/Z62_5294-1-scaled.jpg",
+  "file": "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/6.webp",
+  "bytes": 384720,
+  "ct": "image/webp"
+ },
+ "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650MT_061.png",
+  "file": "raw/g-d675c884-a158-4606-8eb3-0e1af92e5511/7.webp",
+  "bytes": 35330,
+  "ct": "image/webp"
+ },
+ "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/MY2023_300SR_Lava_Orange_Right-removebg-preview.png",
+  "file": "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/0.webp",
+  "bytes": 36486,
+  "ct": "image/webp"
+ },
+ "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/300SR_Lava-Orange-3-scaled.jpg",
+  "file": "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/1.webp",
+  "bytes": 240092,
+  "ct": "image/webp"
+ },
+ "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/300SR_Lava-Orange-2-1-scaled.jpg",
+  "file": "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/2.webp",
+  "bytes": 350652,
+  "ct": "image/webp"
+ },
+ "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/300SR_Lava-Orange-24-scaled.jpg",
+  "file": "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/3.webp",
+  "bytes": 341032,
+  "ct": "image/webp"
+ },
+ "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/300SR_Lava-Orange-25-scaled.jpg",
+  "file": "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/4.webp",
+  "bytes": 206360,
+  "ct": "image/webp"
+ },
+ "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/300SR_Lava-Orange-12-scaled.jpg",
+  "file": "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/5.webp",
+  "bytes": 217188,
+  "ct": "image/webp"
+ },
+ "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/300SR_Lava-Orange-27-scaled.jpg",
+  "file": "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/6.webp",
+  "bytes": 461204,
+  "ct": "image/webp"
+ },
+ "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/300SR_Lava-Orange-26-scaled.jpg",
+  "file": "raw/g-f9e5b2c0-034f-4ba3-a6f6-a9635e833a90/7.webp",
+  "bytes": 292360,
+  "ct": "image/webp"
+ },
+ "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/450NK_Nebula_Black_Right-removebg-preview.png",
+  "file": "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/0.webp",
+  "bytes": 32884,
+  "ct": "image/webp"
+ },
+ "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/AP3_7070-1-scaled.jpg",
+  "file": "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/1.webp",
+  "bytes": 203498,
+  "ct": "image/webp"
+ },
+ "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/AP3_1526-scaled.jpg",
+  "file": "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/2.webp",
+  "bytes": 294730,
+  "ct": "image/webp"
+ },
+ "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/AP5_2887-scaled.jpg",
+  "file": "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/3.webp",
+  "bytes": 238818,
+  "ct": "image/webp"
+ },
+ "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/AP5_3232-scaled.jpg",
+  "file": "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/4.webp",
+  "bytes": 239940,
+  "ct": "image/webp"
+ },
+ "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/AP3_8274-scaled.jpg",
+  "file": "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/5.webp",
+  "bytes": 240510,
+  "ct": "image/webp"
+ },
+ "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/AP5_7206-scaled.jpg",
+  "file": "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/6.webp",
+  "bytes": 224130,
+  "ct": "image/webp"
+ },
+ "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/AP5_2437-scaled.jpg",
+  "file": "raw/g-8c71c536-f35b-4af2-8ccb-8bdb4e49303c/7.webp",
+  "bytes": 185430,
+  "ct": "image/webp"
+ },
+ "raw/g-9af90726-02d3-4733-b62a-c47992c40ba5/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/20MY_Ninja-1000SX_Angle-9d-2048x1365.jpg",
+  "file": "raw/g-9af90726-02d3-4733-b62a-c47992c40ba5/0.jpg",
+  "bytes": 546449,
+  "ct": "image/jpeg"
+ },
+ "raw/g-9af90726-02d3-4733-b62a-c47992c40ba5/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/20MY_Ninja-1000SX_Angle-13a-2048x1365.jpg",
+  "file": "raw/g-9af90726-02d3-4733-b62a-c47992c40ba5/1.jpg",
+  "bytes": 247037,
+  "ct": "image/jpeg"
+ },
+ "raw/g-9af90726-02d3-4733-b62a-c47992c40ba5/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/25ZX1100H-4-1536x1074.jpg",
+  "file": "raw/g-9af90726-02d3-4733-b62a-c47992c40ba5/2.jpg",
+  "bytes": 210499,
+  "ct": "image/jpeg"
+ },
+ "raw/g-cd30bab9-1a89-473e-8bee-5ca4aff2830d/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/24ER500E_44SBK1ARSB00C_F-1-2048x1365.jpg",
+  "file": "raw/g-cd30bab9-1a89-473e-8bee-5ca4aff2830d/0.jpg",
+  "bytes": 484645,
+  "ct": "image/jpeg"
+ },
+ "raw/g-cd30bab9-1a89-473e-8bee-5ca4aff2830d/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/24ER500E_44SBK1SRF3CG_A-2048x1537.jpg",
+  "file": "raw/g-cd30bab9-1a89-473e-8bee-5ca4aff2830d/1.jpg",
+  "bytes": 226333,
+  "ct": "image/jpeg"
+ },
+ "raw/g-cd30bab9-1a89-473e-8bee-5ca4aff2830d/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/U24ER500E_44SBK1ALFA00C_F-1-2048x1945.jpg",
+  "file": "raw/g-cd30bab9-1a89-473e-8bee-5ca4aff2830d/2.jpg",
+  "bytes": 388149,
+  "ct": "image/jpeg"
+ },
+ "raw/g-cd30bab9-1a89-473e-8bee-5ca4aff2830d/3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/U24ER500F_44SRD1ARSB00C_F-2048x1365.jpg",
+  "file": "raw/g-cd30bab9-1a89-473e-8bee-5ca4aff2830d/3.jpg",
+  "bytes": 414140,
+  "ct": "image/jpeg"
+ },
+ "raw/g-dc71efa2-b50d-4023-99ea-eca7167c38db/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/167/conversions/2560x2180-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-dc71efa2-b50d-4023-99ea-eca7167c38db/0.webp",
+  "bytes": 45066,
+  "ct": "image/webp"
+ },
+ "raw/g-dc71efa2-b50d-4023-99ea-eca7167c38db/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/161/conversions/2560x2180-(1)-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-dc71efa2-b50d-4023-99ea-eca7167c38db/1.webp",
+  "bytes": 44970,
+  "ct": "image/webp"
+ },
+ "raw/g-f7848afa-51e8-475a-b8e1-99657947f357/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/539/conversions/2560x2180-(1)-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-f7848afa-51e8-475a-b8e1-99657947f357/0.webp",
+  "bytes": 40282,
+  "ct": "image/webp"
+ },
+ "raw/g-f7848afa-51e8-475a-b8e1-99657947f357/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/542/conversions/2560x2180-(2)-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-f7848afa-51e8-475a-b8e1-99657947f357/1.webp",
+  "bytes": 40098,
+  "ct": "image/webp"
+ },
+ "raw/g-f7848afa-51e8-475a-b8e1-99657947f357/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/550/conversions/2560x2180-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-f7848afa-51e8-475a-b8e1-99657947f357/2.webp",
+  "bytes": 40346,
+  "ct": "image/webp"
+ },
+ "raw/g-f7848afa-51e8-475a-b8e1-99657947f357/3": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/7366/conversions/TRK-702X-with-Cases-Gray-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-f7848afa-51e8-475a-b8e1-99657947f357/3.webp",
+  "bytes": 44814,
+  "ct": "image/webp"
+ },
+ "raw/g-20826c56-04f9-4496-8692-77e251366ab8/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/NINJA500-SE-1-2048x1173.png",
+  "file": "raw/g-20826c56-04f9-4496-8692-77e251366ab8/0.png",
+  "bytes": 8774,
+  "ct": "image/png"
+ },
+ "raw/g-374f486a-186a-475b-aac8-e5dc409dca62/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__1_-1536x1075.jpeg",
+  "file": "raw/g-374f486a-186a-475b-aac8-e5dc409dca62/0.jpg",
+  "bytes": 260518,
+  "ct": "image/jpeg"
+ },
+ "raw/g-374f486a-186a-475b-aac8-e5dc409dca62/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__4_-1536x1074.jpeg",
+  "file": "raw/g-374f486a-186a-475b-aac8-e5dc409dca62/1.jpg",
+  "bytes": 320456,
+  "ct": "image/jpeg"
+ },
+ "raw/g-374f486a-186a-475b-aac8-e5dc409dca62/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__5_-1536x1075.jpeg",
+  "file": "raw/g-374f486a-186a-475b-aac8-e5dc409dca62/2.jpg",
+  "bytes": 164874,
+  "ct": "image/jpeg"
+ },
+ "raw/g-b7cd48e9-d6b2-4f5d-85d9-b3b76e03ec07/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SMASH_R_TUNING_GRIS.png",
+  "file": "raw/g-b7cd48e9-d6b2-4f5d-85d9-b3b76e03ec07/0.png",
+  "bytes": 468015,
+  "ct": "image/png"
+ },
+ "raw/g-b7cd48e9-d6b2-4f5d-85d9-b3b76e03ec07/1": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SMASH_R_TUNING_MARRON.png",
+  "file": "raw/g-b7cd48e9-d6b2-4f5d-85d9-b3b76e03ec07/1.png",
+  "bytes": 494375,
+  "ct": "image/png"
+ },
+ "raw/g-b7cd48e9-d6b2-4f5d-85d9-b3b76e03ec07/2": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SMASH_R_TUNING_AZUL.png",
+  "file": "raw/g-b7cd48e9-d6b2-4f5d-85d9-b3b76e03ec07/2.png",
+  "bytes": 498358,
+  "ct": "image/png"
+ },
+ "raw/g-b7cd48e9-d6b2-4f5d-85d9-b3b76e03ec07/3": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SMASR_R_TUNING_DETALLES_11.jpg",
+  "file": "raw/g-b7cd48e9-d6b2-4f5d-85d9-b3b76e03ec07/3.jpg",
+  "bytes": 127224,
+  "ct": "image/jpeg"
+ },
+ "raw/g-b7cd48e9-d6b2-4f5d-85d9-b3b76e03ec07/4": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SMASR_R_TUNING_DETALLES_10.jpg",
+  "file": "raw/g-b7cd48e9-d6b2-4f5d-85d9-b3b76e03ec07/4.jpg",
+  "bytes": 124708,
+  "ct": "image/jpeg"
+ },
+ "raw/g-66385bd7-307b-45e8-9d08-d97fc09c8696/0": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2025/09/MX250_slider_verde.png",
+  "file": "raw/g-66385bd7-307b-45e8-9d08-d97fc09c8696/0.png",
+  "bytes": 470404,
+  "ct": "image/png"
+ },
+ "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/04/2.webp",
+  "file": "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/0.webp",
+  "bytes": 166336,
+  "ct": "image/webp"
+ },
+ "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/04/3.webp",
+  "file": "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/1.webp",
+  "bytes": 159588,
+  "ct": "image/webp"
+ },
+ "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/04/cq5dam.web_.1280.1280-7-300x200.webp",
+  "file": "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/2.webp",
+  "bytes": 12638,
+  "ct": "image/webp"
+ },
+ "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/04/cq5dam.web_.1280.1280-5-300x197.webp",
+  "file": "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/3.webp",
+  "bytes": 9200,
+  "ct": "image/webp"
+ },
+ "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/04/cq5dam.web_.1280.1280-3-300x200.webp",
+  "file": "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/4.webp",
+  "bytes": 9562,
+  "ct": "image/webp"
+ },
+ "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/04/cq5dam.web_.1280.1280-4-300x200.webp",
+  "file": "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/5.webp",
+  "bytes": 8958,
+  "ct": "image/webp"
+ },
+ "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/04/cq5dam.web_.1280.1280-1-300x210.webp",
+  "file": "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/6.webp",
+  "bytes": 15208,
+  "ct": "image/webp"
+ },
+ "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/04/cq5dam.web_.1280.1280-6-300x196.webp",
+  "file": "raw/g-1e657421-89ec-427b-a261-4f71feae9f44/7.webp",
+  "bytes": 9334,
+  "ct": "image/webp"
+ },
+ "raw/g-538d919b-eff5-4e37-a36b-c5089b541a76/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/2021_KX85_GN1_ACT-5.001-1-1536x1074.jpg",
+  "file": "raw/g-538d919b-eff5-4e37-a36b-c5089b541a76/0.jpg",
+  "bytes": 363137,
+  "ct": "image/jpeg"
+ },
+ "raw/g-538d919b-eff5-4e37-a36b-c5089b541a76/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/1-1536x1074.jpg",
+  "file": "raw/g-538d919b-eff5-4e37-a36b-c5089b541a76/1.jpg",
+  "bytes": 354714,
+  "ct": "image/jpeg"
+ },
+ "raw/g-538d919b-eff5-4e37-a36b-c5089b541a76/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/3-1536x1074.jpg",
+  "file": "raw/g-538d919b-eff5-4e37-a36b-c5089b541a76/2.jpg",
+  "bytes": 484609,
+  "ct": "image/jpeg"
+ },
+ "raw/g-a2a64959-3702-47e4-a72b-6b9ef1a8d03b/0": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2025/07/525X_slider_gris.png",
+  "file": "raw/g-a2a64959-3702-47e4-a72b-6b9ef1a8d03b/0.png",
+  "bytes": 410370,
+  "ct": "image/png"
+ },
+ "raw/g-0daccc95-af9c-46ca-8158-0835fa2eac6d/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/08/Triax-200-Max-Negra.jpg",
+  "file": "raw/g-0daccc95-af9c-46ca-8158-0835fa2eac6d/0.jpg",
+  "bytes": 214976,
+  "ct": "image/jpeg"
+ },
+ "raw/g-0daccc95-af9c-46ca-8158-0835fa2eac6d/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/08/Triax-200-Max-Gris.jpg",
+  "file": "raw/g-0daccc95-af9c-46ca-8158-0835fa2eac6d/1.jpg",
+  "bytes": 216683,
+  "ct": "image/jpeg"
+ },
+ "raw/g-0daccc95-af9c-46ca-8158-0835fa2eac6d/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/08/Triax-200-Max-Roja.jpg",
+  "file": "raw/g-0daccc95-af9c-46ca-8158-0835fa2eac6d/2.jpg",
+  "bytes": 227868,
+  "ct": "image/jpeg"
+ },
+ "raw/g-0daccc95-af9c-46ca-8158-0835fa2eac6d/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/TRIAXMAX_OVI_7.jpg",
+  "file": "raw/g-0daccc95-af9c-46ca-8158-0835fa2eac6d/3.jpg",
+  "bytes": 401540,
+  "ct": "image/jpeg"
+ },
+ "raw/g-bf72527e-8fa5-44f5-b113-a73e6d422049/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SAHEL_180_NEGRA.png",
+  "file": "raw/g-bf72527e-8fa5-44f5-b113-a73e6d422049/0.png",
+  "bytes": 580027,
+  "ct": "image/png"
+ },
+ "raw/g-bf72527e-8fa5-44f5-b113-a73e6d422049/1": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SAHEL_180_BLANCA.png",
+  "file": "raw/g-bf72527e-8fa5-44f5-b113-a73e6d422049/1.png",
+  "bytes": 575065,
+  "ct": "image/png"
+ },
+ "raw/g-0bfac158-e74f-4e2b-94c4-61bfff00c89f/0": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2025/07/800X_slider_color-1.png",
+  "file": "raw/g-0bfac158-e74f-4e2b-94c4-61bfff00c89f/0.png",
+  "bytes": 494351,
+  "ct": "image/png"
+ },
+ "raw/g-0bfac158-e74f-4e2b-94c4-61bfff00c89f/1": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2026/02/800X_slider_color-negro.png",
+  "file": "raw/g-0bfac158-e74f-4e2b-94c4-61bfff00c89f/1.png",
+  "bytes": 396210,
+  "ct": "image/png"
+ },
+ "raw/g-21013072-ffb0-41e8-9b44-982205573b84/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/50/conversions/2560x2180-(2)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-21013072-ffb0-41e8-9b44-982205573b84/0.webp",
+  "bytes": 46668,
+  "ct": "image/webp"
+ },
+ "raw/g-21013072-ffb0-41e8-9b44-982205573b84/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/54/conversions/2560x2180-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-21013072-ffb0-41e8-9b44-982205573b84/1.webp",
+  "bytes": 49302,
+  "ct": "image/webp"
+ },
+ "raw/g-21013072-ffb0-41e8-9b44-982205573b84/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/73/conversions/Brown-45-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-21013072-ffb0-41e8-9b44-982205573b84/2.webp",
+  "bytes": 51278,
+  "ct": "image/webp"
+ },
+ "raw/g-21013072-ffb0-41e8-9b44-982205573b84/3": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/53/conversions/2560x2180-(1)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-21013072-ffb0-41e8-9b44-982205573b84/3.webp",
+  "bytes": 47436,
+  "ct": "image/webp"
+ },
+ "raw/g-6640e47a-b402-4f82-bd45-71751426bc17/0": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2025/07/800X_slider_color-1.png",
+  "file": "raw/g-6640e47a-b402-4f82-bd45-71751426bc17/0.png",
+  "bytes": 494351,
+  "ct": "image/png"
+ },
+ "raw/g-6640e47a-b402-4f82-bd45-71751426bc17/1": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2026/02/800X_slider_color-negro.png",
+  "file": "raw/g-6640e47a-b402-4f82-bd45-71751426bc17/1.png",
+  "bytes": 396210,
+  "ct": "image/png"
+ },
+ "raw/g-7ff57082-79cd-4e45-81b0-51d8d1f38146/0": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2025/08/NS400_3-blanca-1.png",
+  "file": "raw/g-7ff57082-79cd-4e45-81b0-51d8d1f38146/0.png",
+  "bytes": 181001,
+  "ct": "image/png"
+ },
+ "raw/g-7ff57082-79cd-4e45-81b0-51d8d1f38146/1": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2025/08/NS400_3-roja-1-e1778725722772.png",
+  "file": "raw/g-7ff57082-79cd-4e45-81b0-51d8d1f38146/1.png",
+  "bytes": 178511,
+  "ct": "image/png"
+ },
+ "raw/g-7ff57082-79cd-4e45-81b0-51d8d1f38146/2": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2025/08/NS400_3-gris-1.png",
+  "file": "raw/g-7ff57082-79cd-4e45-81b0-51d8d1f38146/2.png",
+  "bytes": 178580,
+  "ct": "image/png"
+ },
+ "raw/g-24182558-d943-4f3d-9537-78c9f9801525/0": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2025/11/MX250_slider_roja.png",
+  "file": "raw/g-24182558-d943-4f3d-9537-78c9f9801525/0.png",
+  "bytes": 547057,
+  "ct": "image/png"
+ },
+ "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/675sr-r-1.png",
+  "file": "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/0.webp",
+  "bytes": 81532,
+  "ct": "image/webp"
+ },
+ "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/0457_YM24_CFMoto_675SR-R_v3_2-scaled.jpeg",
+  "file": "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/1.webp",
+  "bytes": 405084,
+  "ct": "image/webp"
+ },
+ "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/0465_YM24_CFMoto_675SR-R_v3_2-scaled.jpeg",
+  "file": "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/2.webp",
+  "bytes": 246098,
+  "ct": "image/webp"
+ },
+ "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/0208_YM24_CFMoto_675SR-R_v3_2-scaled.jpeg",
+  "file": "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/3.webp",
+  "bytes": 310516,
+  "ct": "image/webp"
+ },
+ "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/O3A6915_STD_v1-scaled.jpg",
+  "file": "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/4.webp",
+  "bytes": 186618,
+  "ct": "image/webp"
+ },
+ "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/O3A8153_STD_v1-scaled.jpg",
+  "file": "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/5.webp",
+  "bytes": 212666,
+  "ct": "image/webp"
+ },
+ "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/O3A8384_STD_v1-scaled.jpg",
+  "file": "raw/g-5614c250-401e-4330-8f17-08eee81f20e4/6.webp",
+  "bytes": 149188,
+  "ct": "image/webp"
+ },
+ "raw/g-9b39b580-1d77-4f7c-9fc8-4d20241acf15/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26KLE500D_44TGY2DRS3CG_A.jpg",
+  "file": "raw/g-9b39b580-1d77-4f7c-9fc8-4d20241acf15/0.jpg",
+  "bytes": 561752,
+  "ct": "image/jpeg"
+ },
+ "raw/g-9b39b580-1d77-4f7c-9fc8-4d20241acf15/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26KLE500D_44TWT2DRS3CG_A.jpg",
+  "file": "raw/g-9b39b580-1d77-4f7c-9fc8-4d20241acf15/1.jpg",
+  "bytes": 555080,
+  "ct": "image/jpeg"
+ },
+ "raw/g-98a89464-87b8-4aa0-a452-bf72495904bc/0": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Keller_Quasar_250_2.png",
+  "file": "raw/g-98a89464-87b8-4aa0-a452-bf72495904bc/0.png",
+  "bytes": 2199416,
+  "ct": "image/png"
+ },
+ "raw/g-98a89464-87b8-4aa0-a452-bf72495904bc/1": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Keller_Quasar_250_3.png",
+  "file": "raw/g-98a89464-87b8-4aa0-a452-bf72495904bc/1.png",
+  "bytes": 1950578,
+  "ct": "image/png"
+ },
+ "raw/g-98a89464-87b8-4aa0-a452-bf72495904bc/2": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Keller_Quasar_250_4.png",
+  "file": "raw/g-98a89464-87b8-4aa0-a452-bf72495904bc/2.png",
+  "bytes": 1884543,
+  "ct": "image/png"
+ },
+ "raw/g-98a89464-87b8-4aa0-a452-bf72495904bc/3": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Keller_Quasar_250_5.png",
+  "file": "raw/g-98a89464-87b8-4aa0-a452-bf72495904bc/3.png",
+  "bytes": 2004148,
+  "ct": "image/png"
+ },
+ "raw/g-98a89464-87b8-4aa0-a452-bf72495904bc/4": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Keller_Quasar_250_6.png",
+  "file": "raw/g-98a89464-87b8-4aa0-a452-bf72495904bc/4.png",
+  "bytes": 2126879,
+  "ct": "image/png"
+ },
+ "raw/g-21f334f0-6caf-4f55-afb1-33fd254df65d/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/09/GILERA_AC4_180_AZUL.png",
+  "file": "raw/g-21f334f0-6caf-4f55-afb1-33fd254df65d/0.png",
+  "bytes": 494264,
+  "ct": "image/png"
+ },
+ "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/08/800NK-ADVANCED_Nebula-White_Right-png.webp",
+  "file": "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/0.webp",
+  "bytes": 1336392,
+  "ct": "image/webp"
+ },
+ "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/08/800NK-ADVANCED_Nebula-White_Left-45-png.webp",
+  "file": "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/1.webp",
+  "bytes": 1046670,
+  "ct": "image/webp"
+ },
+ "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/08/800NK-ADVANCED_Zircon-Black_Left-45-png.webp",
+  "file": "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/2.webp",
+  "bytes": 1081474,
+  "ct": "image/webp"
+ },
+ "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/09/800NK_STATIC_Outdoor_Day_BLACK-1-300x200.webp",
+  "file": "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/3.webp",
+  "bytes": 20024,
+  "ct": "image/webp"
+ },
+ "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/09/800NK_STATIC_Outdoor_Day_BLACK-3-300x200.webp",
+  "file": "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/4.webp",
+  "bytes": 30532,
+  "ct": "image/webp"
+ },
+ "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/09/800NK_STATIC_Outdoor_Day_BLACK-6-300x200.webp",
+  "file": "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/5.webp",
+  "bytes": 8986,
+  "ct": "image/webp"
+ },
+ "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/09/800NK_STATIC_Outdoor_Day_BLACK-2-300x200.webp",
+  "file": "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/6.webp",
+  "bytes": 51772,
+  "ct": "image/webp"
+ },
+ "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/09/800NK_STATIC_Outdoor_Day_BLACK-4-300x200.webp",
+  "file": "raw/g-15530e2c-829d-441c-861c-a517e77af2c4/7.webp",
+  "bytes": 15660,
+  "ct": "image/webp"
+ },
+ "raw/g-e648c4c3-e6d0-489d-b16d-c997e3910d44/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/mirage-110-rt-gris-plata.jpg",
+  "file": "raw/g-e648c4c3-e6d0-489d-b16d-c997e3910d44/0.jpg",
+  "bytes": 253481,
+  "ct": "image/jpeg"
+ },
+ "raw/g-e648c4c3-e6d0-489d-b16d-c997e3910d44/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/mirage-110-rt-negra.jpg",
+  "file": "raw/g-e648c4c3-e6d0-489d-b16d-c997e3910d44/1.jpg",
+  "bytes": 238719,
+  "ct": "image/jpeg"
+ },
+ "raw/g-e648c4c3-e6d0-489d-b16d-c997e3910d44/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/foto6.-min-scaled-1.jpg",
+  "file": "raw/g-e648c4c3-e6d0-489d-b16d-c997e3910d44/2.jpg",
+  "bytes": 807655,
+  "ct": "image/jpeg"
+ },
+ "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/JML01065-scaled.jpg",
+  "file": "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/0.webp",
+  "bytes": 198392,
+  "ct": "image/webp"
+ },
+ "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/JML01112-scaled.jpg",
+  "file": "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/1.webp",
+  "bytes": 210978,
+  "ct": "image/webp"
+ },
+ "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/JML01007-scaled.jpg",
+  "file": "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/2.webp",
+  "bytes": 383290,
+  "ct": "image/webp"
+ },
+ "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-HERITAGE_Action-34-scaled.jpg",
+  "file": "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/3.webp",
+  "bytes": 487204,
+  "ct": "image/webp"
+ },
+ "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/JML01080-scaled.jpg",
+  "file": "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/4.webp",
+  "bytes": 242864,
+  "ct": "image/webp"
+ },
+ "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-HERITAGE_Detail-7-scaled.jpg",
+  "file": "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/5.webp",
+  "bytes": 150596,
+  "ct": "image/webp"
+ },
+ "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-HERITAGE_Detail-21-scaled.jpg",
+  "file": "raw/g-8f2f9a40-4166-47c5-a39b-30419c3c4732/6.webp",
+  "bytes": 272640,
+  "ct": "image/webp"
+ },
+ "raw/g-d6a559a7-e5c1-4249-8f69-e4744c59e191/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/IMG_1328.jpg",
+  "file": "raw/g-d6a559a7-e5c1-4249-8f69-e4744c59e191/0.jpg",
+  "bytes": 198395,
+  "ct": "image/jpeg"
+ },
+ "raw/g-d6a559a7-e5c1-4249-8f69-e4744c59e191/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/05/Triax-150-One-Rojo.png",
+  "file": "raw/g-d6a559a7-e5c1-4249-8f69-e4744c59e191/1.png",
+  "bytes": 223285,
+  "ct": "image/png"
+ },
+ "raw/g-d6a559a7-e5c1-4249-8f69-e4744c59e191/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/05/Triax-150-One-Negro.png",
+  "file": "raw/g-d6a559a7-e5c1-4249-8f69-e4744c59e191/2.png",
+  "bytes": 232080,
+  "ct": "image/png"
+ },
+ "raw/g-d6a559a7-e5c1-4249-8f69-e4744c59e191/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/05/Triax-150-One-Gris-nardo.png",
+  "file": "raw/g-d6a559a7-e5c1-4249-8f69-e4744c59e191/3.png",
+  "bytes": 234287,
+  "ct": "image/png"
+ },
+ "raw/g-d6a559a7-e5c1-4249-8f69-e4744c59e191/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/05/TRIAXONE_OVI_1.jpg",
+  "file": "raw/g-d6a559a7-e5c1-4249-8f69-e4744c59e191/4.jpg",
+  "bytes": 379349,
+  "ct": "image/jpeg"
+ },
+ "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800NK_SPORT_Zircon_Black_Right__1_-removebg-preview.png",
+  "file": "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/0.webp",
+  "bytes": 37034,
+  "ct": "image/webp"
+ },
+ "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800NK_Extra-33-scaled.jpg",
+  "file": "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/1.webp",
+  "bytes": 261130,
+  "ct": "image/webp"
+ },
+ "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800NK_STATIC_Artistic_Night_BLACK-6-scaled.jpg",
+  "file": "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/2.webp",
+  "bytes": 236790,
+  "ct": "image/webp"
+ },
+ "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800NK_Extra-24-scaled.jpg",
+  "file": "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/3.webp",
+  "bytes": 141480,
+  "ct": "image/webp"
+ },
+ "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800NK_Extra-3-scaled.jpg",
+  "file": "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/4.webp",
+  "bytes": 229730,
+  "ct": "image/webp"
+ },
+ "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800NK_Extra-26-scaled.jpg",
+  "file": "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/5.webp",
+  "bytes": 118620,
+  "ct": "image/webp"
+ },
+ "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/800NK_Extra-10-scaled.jpg",
+  "file": "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/6.webp",
+  "bytes": 246430,
+  "ct": "image/webp"
+ },
+ "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/08/800NK-SPORT_Nebula-White_Left-451-scaled.jpg",
+  "file": "raw/g-560bbf3f-f3f6-4e12-9d3c-d54103970f32/7.webp",
+  "bytes": 169046,
+  "ct": "image/webp"
+ },
+ "raw/g-5b598e4b-8d11-4a7f-8def-9b415b3cad02/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/2134/conversions/2560x2180-(60)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-5b598e4b-8d11-4a7f-8def-9b415b3cad02/0.webp",
+  "bytes": 40262,
+  "ct": "image/webp"
+ },
+ "raw/g-5b598e4b-8d11-4a7f-8def-9b415b3cad02/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/2131/conversions/2560x2180-(59)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-5b598e4b-8d11-4a7f-8def-9b415b3cad02/1.webp",
+  "bytes": 38778,
+  "ct": "image/webp"
+ },
+ "raw/g-5b598e4b-8d11-4a7f-8def-9b415b3cad02/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/2137/conversions/2560x2180-(61)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-5b598e4b-8d11-4a7f-8def-9b415b3cad02/2.webp",
+  "bytes": 41112,
+  "ct": "image/webp"
+ },
+ "raw/g-5b598e4b-8d11-4a7f-8def-9b415b3cad02/3": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/2140/conversions/2560x2180-(62)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-5b598e4b-8d11-4a7f-8def-9b415b3cad02/3.webp",
+  "bytes": 42858,
+  "ct": "image/webp"
+ },
+ "raw/g-a74b0acb-999a-45b7-a155-c674ba606360/0": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Tunning_125_2-scaled-e1716843578238.jpg",
+  "file": "raw/g-a74b0acb-999a-45b7-a155-c674ba606360/0.jpg",
+  "bytes": 199816,
+  "ct": "image/jpeg"
+ },
+ "raw/g-a74b0acb-999a-45b7-a155-c674ba606360/1": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Tunning_125_3-scaled.jpg",
+  "file": "raw/g-a74b0acb-999a-45b7-a155-c674ba606360/1.jpg",
+  "bytes": 293687,
+  "ct": "image/jpeg"
+ },
+ "raw/g-a74b0acb-999a-45b7-a155-c674ba606360/2": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Tunning_125_4-scaled.jpg",
+  "file": "raw/g-a74b0acb-999a-45b7-a155-c674ba606360/2.jpg",
+  "bytes": 206529,
+  "ct": "image/jpeg"
+ },
+ "raw/g-a74b0acb-999a-45b7-a155-c674ba606360/3": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/05/Tunning_125_5-scaled.jpg",
+  "file": "raw/g-a74b0acb-999a-45b7-a155-c674ba606360/3.jpg",
+  "bytes": 439959,
+  "ct": "image/jpeg"
+ },
+ "raw/g-774d9711-0506-4c54-bd88-7908bec2dc91/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/08/Triax-250-Max-Roja.jpg",
+  "file": "raw/g-774d9711-0506-4c54-bd88-7908bec2dc91/0.jpg",
+  "bytes": 231100,
+  "ct": "image/jpeg"
+ },
+ "raw/g-774d9711-0506-4c54-bd88-7908bec2dc91/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/08/Triax-250-Max-Negro.jpg",
+  "file": "raw/g-774d9711-0506-4c54-bd88-7908bec2dc91/1.jpg",
+  "bytes": 218022,
+  "ct": "image/jpeg"
+ },
+ "raw/g-774d9711-0506-4c54-bd88-7908bec2dc91/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/08/Triax-250-Max-Gris.jpg",
+  "file": "raw/g-774d9711-0506-4c54-bd88-7908bec2dc91/2.jpg",
+  "bytes": 219679,
+  "ct": "image/jpeg"
+ },
+ "raw/g-774d9711-0506-4c54-bd88-7908bec2dc91/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/08/TRIAX250MAX_OVI_13.jpg",
+  "file": "raw/g-774d9711-0506-4c54-bd88-7908bec2dc91/3.jpg",
+  "bytes": 447135,
+  "ct": "image/jpeg"
+ },
+ "raw/g-774d9711-0506-4c54-bd88-7908bec2dc91/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/08/TRIAX250MAX_OVI_8.jpg",
+  "file": "raw/g-774d9711-0506-4c54-bd88-7908bec2dc91/4.jpg",
+  "bytes": 445545,
+  "ct": "image/jpeg"
+ },
+ "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700MT_Nebula-White_Right-1.png",
+  "file": "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/0.webp",
+  "bytes": 102308,
+  "ct": "image/webp"
+ },
+ "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/DSC02489-scaled.jpg",
+  "file": "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/1.webp",
+  "bytes": 330596,
+  "ct": "image/webp"
+ },
+ "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/DSC08314-scaled.jpg",
+  "file": "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/2.webp",
+  "bytes": 396276,
+  "ct": "image/webp"
+ },
+ "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/DSC08507-scaled.jpg",
+  "file": "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/3.webp",
+  "bytes": 308170,
+  "ct": "image/webp"
+ },
+ "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/DSC02878-scaled.jpg",
+  "file": "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/4.webp",
+  "bytes": 307306,
+  "ct": "image/webp"
+ },
+ "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/DSC07649-scaled.jpg",
+  "file": "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/5.webp",
+  "bytes": 297788,
+  "ct": "image/webp"
+ },
+ "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/DSC07244-scaled.jpg",
+  "file": "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/6.webp",
+  "bytes": 185724,
+  "ct": "image/webp"
+ },
+ "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/08/700MT_Nebula-White_Left-45-scaled.jpg",
+  "file": "raw/g-2aaac71c-0287-48ed-89e1-af656b3777fc/7.webp",
+  "bytes": 180860,
+  "ct": "image/webp"
+ },
+ "raw/g-4a5cef5d-9ff0-4663-aecf-0961192b5f6e/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/Expert150_1920x960_Corven.jpg",
+  "file": "raw/g-4a5cef5d-9ff0-4663-aecf-0961192b5f6e/0.jpg",
+  "bytes": 363861,
+  "ct": "image/jpeg"
+ },
+ "raw/g-4a5cef5d-9ff0-4663-aecf-0961192b5f6e/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/expert-150-Dorada.jpg",
+  "file": "raw/g-4a5cef5d-9ff0-4663-aecf-0961192b5f6e/1.jpg",
+  "bytes": 164330,
+  "ct": "image/jpeg"
+ },
+ "raw/g-4a5cef5d-9ff0-4663-aecf-0961192b5f6e/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/expert-150-Blanca.jpg",
+  "file": "raw/g-4a5cef5d-9ff0-4663-aecf-0961192b5f6e/2.jpg",
+  "bytes": 162085,
+  "ct": "image/jpeg"
+ },
+ "raw/g-4a5cef5d-9ff0-4663-aecf-0961192b5f6e/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/expert-150-gris.jpg",
+  "file": "raw/g-4a5cef5d-9ff0-4663-aecf-0961192b5f6e/3.jpg",
+  "bytes": 161453,
+  "ct": "image/jpeg"
+ },
+ "raw/g-4a5cef5d-9ff0-4663-aecf-0961192b5f6e/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/EXPERT150_OVI_6.png",
+  "file": "raw/g-4a5cef5d-9ff0-4663-aecf-0961192b5f6e/4.png",
+  "bytes": 679685,
+  "ct": "image/png"
+ },
+ "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/MY2023_650NK_Nebula_White_Right-removebg-preview.png",
+  "file": "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/0.webp",
+  "bytes": 32386,
+  "ct": "image/webp"
+ },
+ "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650NK_Nebula-White-9-scaled.jpg",
+  "file": "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/1.webp",
+  "bytes": 372772,
+  "ct": "image/webp"
+ },
+ "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650NK_Nebula-White-17-scaled.jpg",
+  "file": "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/2.webp",
+  "bytes": 168116,
+  "ct": "image/webp"
+ },
+ "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650NK_Nebula-White-12-scaled.jpg",
+  "file": "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/3.webp",
+  "bytes": 272058,
+  "ct": "image/webp"
+ },
+ "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650NK_Nebula-White-6-scaled.jpg",
+  "file": "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/4.webp",
+  "bytes": 553492,
+  "ct": "image/webp"
+ },
+ "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650NK_Nebula-Black-19-scaled.jpg",
+  "file": "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/5.webp",
+  "bytes": 222760,
+  "ct": "image/webp"
+ },
+ "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650NK_Nebula-White-13-scaled.jpg",
+  "file": "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/6.webp",
+  "bytes": 278552,
+  "ct": "image/webp"
+ },
+ "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650NK_Nebula-Black-21-scaled.jpg",
+  "file": "raw/g-86ae26fa-71ea-4923-a86f-7d34e6f00d97/7.webp",
+  "bytes": 146254,
+  "ct": "image/webp"
+ },
+ "raw/g-7b41cd0e-2167-4524-9794-dbdc3a66f7e6/0": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/04/Stratus_Plus_2-scaled.jpg",
+  "file": "raw/g-7b41cd0e-2167-4524-9794-dbdc3a66f7e6/0.jpg",
+  "bytes": 350877,
+  "ct": "image/jpeg"
+ },
+ "raw/g-7b41cd0e-2167-4524-9794-dbdc3a66f7e6/1": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/04/Stratus_Plus_1-scaled.jpg",
+  "file": "raw/g-7b41cd0e-2167-4524-9794-dbdc3a66f7e6/1.jpg",
+  "bytes": 321413,
+  "ct": "image/jpeg"
+ },
+ "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_152-2048x1365.jpg",
+  "file": "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/0.jpg",
+  "bytes": 418598,
+  "ct": "image/jpeg"
+ },
+ "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_118-2048x1365.jpg",
+  "file": "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/1.jpg",
+  "bytes": 586912,
+  "ct": "image/jpeg"
+ },
+ "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_047-2048x1365.jpg",
+  "file": "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/2.jpg",
+  "bytes": 450963,
+  "ct": "image/jpeg"
+ },
+ "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_088-2048x1365.jpg",
+  "file": "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/3.jpg",
+  "bytes": 294568,
+  "ct": "image/jpeg"
+ },
+ "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_037-2048x1365.jpg",
+  "file": "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/4.jpg",
+  "bytes": 472361,
+  "ct": "image/jpeg"
+ },
+ "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/5": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_087-2048x1365.jpg",
+  "file": "raw/g-98823911-4cf4-4b56-94d3-f60d988ec262/5.jpg",
+  "bytes": 277540,
+  "ct": "image/jpeg"
+ },
+ "raw/g-fc66c112-94d3-4ea9-8355-1a02fc461678/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/437/conversions/2560x2180-(1)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-fc66c112-94d3-4ea9-8355-1a02fc461678/0.webp",
+  "bytes": 49046,
+  "ct": "image/webp"
+ },
+ "raw/g-fc66c112-94d3-4ea9-8355-1a02fc461678/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/7081/conversions/2560x2180-(1)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-fc66c112-94d3-4ea9-8355-1a02fc461678/1.webp",
+  "bytes": 50290,
+  "ct": "image/webp"
+ },
+ "raw/g-fc66c112-94d3-4ea9-8355-1a02fc461678/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/6937/conversions/2560x2180-(1)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-fc66c112-94d3-4ea9-8355-1a02fc461678/2.webp",
+  "bytes": 42200,
+  "ct": "image/webp"
+ },
+ "raw/g-5d8f7335-56ba-4b62-af6b-e1b14166123a/0": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2025/07/450Rally_slider_color-1.png",
+  "file": "raw/g-5d8f7335-56ba-4b62-af6b-e1b14166123a/0.png",
+  "bytes": 536408,
+  "ct": "image/png"
+ },
+ "raw/g-5d8f7335-56ba-4b62-af6b-e1b14166123a/1": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2026/09/450RR_slider_negra.png",
+  "file": "raw/g-5d8f7335-56ba-4b62-af6b-e1b14166123a/1.png",
+  "bytes": 454036,
+  "ct": "image/png"
+ },
+ "raw/g-5e5d7788-f8b9-492f-932a-757d612908aa/0": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2025/07/P150_SD_5-copy-2.png",
+  "file": "raw/g-5e5d7788-f8b9-492f-932a-757d612908aa/0.png",
+  "bytes": 431186,
+  "ct": "image/png"
+ },
+ "raw/g-5e5d7788-f8b9-492f-932a-757d612908aa/1": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2025/07/P150_SD_5-copy-3-1.png",
+  "file": "raw/g-5e5d7788-f8b9-492f-932a-757d612908aa/1.png",
+  "bytes": 628736,
+  "ct": "image/png"
+ },
+ "raw/g-5e5d7788-f8b9-492f-932a-757d612908aa/2": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2025/07/P150_SD_5-copy-5-1.png",
+  "file": "raw/g-5e5d7788-f8b9-492f-932a-757d612908aa/2.png",
+  "bytes": 153912,
+  "ct": "image/png"
+ },
+ "raw/g-5e5d7788-f8b9-492f-932a-757d612908aa/3": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2025/07/P150_SD_3-copy-1.png",
+  "file": "raw/g-5e5d7788-f8b9-492f-932a-757d612908aa/3.png",
+  "bytes": 4809738,
+  "ct": "image/png"
+ },
+ "raw/g-8b4b990c-d332-417c-bc20-29685471a116/0": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2025/07/Rouser-N250-UG-Rojo-Lateral-3-1.png",
+  "file": "raw/g-8b4b990c-d332-417c-bc20-29685471a116/0.png",
+  "bytes": 14207512,
+  "ct": "image/png"
+ },
+ "raw/g-8b4b990c-d332-417c-bc20-29685471a116/1": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2025/07/Rouser-N250-Lateral-Blanco-1.png",
+  "file": "raw/g-8b4b990c-d332-417c-bc20-29685471a116/1.png",
+  "bytes": 5574744,
+  "ct": "image/png"
+ },
+ "raw/g-8b4b990c-d332-417c-bc20-29685471a116/2": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2025/07/rouser-N250.png",
+  "file": "raw/g-8b4b990c-d332-417c-bc20-29685471a116/2.png",
+  "bytes": 695585,
+  "ct": "image/png"
+ },
+ "raw/g-7dcd8679-e57c-401f-b227-2077254ac736/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/17126/conversions/2560x2180-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-7dcd8679-e57c-401f-b227-2077254ac736/0.webp",
+  "bytes": 46456,
+  "ct": "image/webp"
+ },
+ "raw/g-7dcd8679-e57c-401f-b227-2077254ac736/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/17129/conversions/2560x2180-1-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-7dcd8679-e57c-401f-b227-2077254ac736/1.webp",
+  "bytes": 45214,
+  "ct": "image/webp"
+ },
+ "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/08/450MT_Tundra-Grey_Low-Fender_Right-scaled.webp",
+  "file": "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/0.webp",
+  "bytes": 325626,
+  "ct": "image/webp"
+ },
+ "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/08/450MT_Zephyr-Blue_Low-Fender_Right-scaled.webp",
+  "file": "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/1.webp",
+  "bytes": 330050,
+  "ct": "image/webp"
+ },
+ "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/08/450MT_Nebula-Black_High-Fender_Right-scaled.webp",
+  "file": "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/2.webp",
+  "bytes": 340288,
+  "ct": "image/webp"
+ },
+ "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/08/450MT_Nebula-Black_Low-Fender_Right_Boxes-scaled.webp",
+  "file": "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/3.webp",
+  "bytes": 296310,
+  "ct": "image/webp"
+ },
+ "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/08/450MT_Zephyr-Blue_High-Fender_Right_Boxes-scaled.webp",
+  "file": "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/4.webp",
+  "bytes": 309572,
+  "ct": "image/webp"
+ },
+ "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/08/450MT_Zephyr-Blue_Low-Fender_Left-45_Boxes-scaled.webp",
+  "file": "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/5.webp",
+  "bytes": 275996,
+  "ct": "image/webp"
+ },
+ "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/08/450MT_Zephyr-Blue_High-Fender_Left-45-scaled.webp",
+  "file": "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/6.webp",
+  "bytes": 260052,
+  "ct": "image/webp"
+ },
+ "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/08/450MT_Tundra-Grey_High-Fender_Left-45-scaled.webp",
+  "file": "raw/g-39fe41dc-3c6e-487d-b58a-cb9079d9c835/7.webp",
+  "bytes": 258638,
+  "ct": "image/webp"
+ },
+ "raw/g-a4a48ccd-12dc-470f-8505-35aaafd493b8/0": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/04/Miracle_200.png",
+  "file": "raw/g-a4a48ccd-12dc-470f-8505-35aaafd493b8/0.png",
+  "bytes": 10303000,
+  "ct": "image/png"
+ },
+ "raw/g-a4a48ccd-12dc-470f-8505-35aaafd493b8/1": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/04/Miracle_200_2.png",
+  "file": "raw/g-a4a48ccd-12dc-470f-8505-35aaafd493b8/1.png",
+  "bytes": 7857636,
+  "ct": "image/png"
+ },
+ "raw/g-f403db64-b11f-47a6-9b20-a70a373a768c/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/14562/conversions/2560x2180-2-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-f403db64-b11f-47a6-9b20-a70a373a768c/0.webp",
+  "bytes": 51498,
+  "ct": "image/webp"
+ },
+ "raw/g-f403db64-b11f-47a6-9b20-a70a373a768c/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/14565/conversions/2560x2180-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-f403db64-b11f-47a6-9b20-a70a373a768c/1.webp",
+  "bytes": 50192,
+  "ct": "image/webp"
+ },
+ "raw/g-f403db64-b11f-47a6-9b20-a70a373a768c/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/14568/conversions/2560x2180-1-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-f403db64-b11f-47a6-9b20-a70a373a768c/2.webp",
+  "bytes": 50736,
+  "ct": "image/webp"
+ },
+ "raw/g-f403db64-b11f-47a6-9b20-a70a373a768c/3": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/14571/conversions/2560x2180-3-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-f403db64-b11f-47a6-9b20-a70a373a768c/3.webp",
+  "bytes": 51600,
+  "ct": "image/webp"
+ },
+ "raw/g-ef112325-9f49-49a3-83ce-592441c55290/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/07/Hunter-150r2-roja.png",
+  "file": "raw/g-ef112325-9f49-49a3-83ce-592441c55290/0.png",
+  "bytes": 267734,
+  "ct": "image/png"
+ },
+ "raw/g-ef112325-9f49-49a3-83ce-592441c55290/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/07/Hunter-150r2-negra.png",
+  "file": "raw/g-ef112325-9f49-49a3-83ce-592441c55290/1.png",
+  "bytes": 281318,
+  "ct": "image/png"
+ },
+ "raw/g-ef112325-9f49-49a3-83ce-592441c55290/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/07/Hunter-150r2-plata.png",
+  "file": "raw/g-ef112325-9f49-49a3-83ce-592441c55290/2.png",
+  "bytes": 287323,
+  "ct": "image/png"
+ },
+ "raw/g-ef112325-9f49-49a3-83ce-592441c55290/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/02/IMG_8364-scaled.jpg",
+  "file": "raw/g-ef112325-9f49-49a3-83ce-592441c55290/3.jpg",
+  "bytes": 553379,
+  "ct": "image/jpeg"
+ },
+ "raw/g-ef112325-9f49-49a3-83ce-592441c55290/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/02/IMG_8337-scaled.jpg",
+  "file": "raw/g-ef112325-9f49-49a3-83ce-592441c55290/4.jpg",
+  "bytes": 547774,
+  "ct": "image/jpeg"
+ },
+ "raw/g-d79ac89e-07cf-4035-8008-2f5b7826c6ed/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/134/conversions/2560x2180-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-d79ac89e-07cf-4035-8008-2f5b7826c6ed/0.webp",
+  "bytes": 35220,
+  "ct": "image/webp"
+ },
+ "raw/g-d79ac89e-07cf-4035-8008-2f5b7826c6ed/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/128/conversions/2560x2180-(1)-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-d79ac89e-07cf-4035-8008-2f5b7826c6ed/1.webp",
+  "bytes": 33892,
+  "ct": "image/webp"
+ },
+ "raw/g-d79ac89e-07cf-4035-8008-2f5b7826c6ed/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/131/conversions/2560x2180-(3)-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-d79ac89e-07cf-4035-8008-2f5b7826c6ed/2.webp",
+  "bytes": 34806,
+  "ct": "image/webp"
+ },
+ "raw/g-87894668-20a7-4dde-b0c2-c9237fc997bc/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/22MY_NINJA-H2-SX_GN1_ACT10.005-1536x1075.jpg",
+  "file": "raw/g-87894668-20a7-4dde-b0c2-c9237fc997bc/0.jpg",
+  "bytes": 170839,
+  "ct": "image/jpeg"
+ },
+ "raw/g-87894668-20a7-4dde-b0c2-c9237fc997bc/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/22MY_NINJA-H2-SX_GN1_ACT5.003-1536x1075.jpg",
+  "file": "raw/g-87894668-20a7-4dde-b0c2-c9237fc997bc/1.jpg",
+  "bytes": 209831,
+  "ct": "image/jpeg"
+ },
+ "raw/g-87894668-20a7-4dde-b0c2-c9237fc997bc/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/22MY_NINJA-H2-SX_GN1_ACT4.006-1536x1075.jpg",
+  "file": "raw/g-87894668-20a7-4dde-b0c2-c9237fc997bc/2.jpg",
+  "bytes": 198585,
+  "ct": "image/jpeg"
+ },
+ "raw/g-fe8631a0-8925-4a1b-af63-fc159fabdb0d/0": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/06/D400_16_14-copy_PNG-With-Shadow.png",
+  "file": "raw/g-fe8631a0-8925-4a1b-af63-fc159fabdb0d/0.png",
+  "bytes": 683476,
+  "ct": "image/png"
+ },
+ "raw/g-fe8631a0-8925-4a1b-af63-fc159fabdb0d/1": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/06/D400_verde.png",
+  "file": "raw/g-fe8631a0-8925-4a1b-af63-fc159fabdb0d/1.png",
+  "bytes": 1100357,
+  "ct": "image/png"
+ },
+ "raw/g-b3e4c568-cfc7-4e0a-9344-6bef1e8ee543/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/09/GILERA_SMX250_180_BLANCA.png",
+  "file": "raw/g-b3e4c568-cfc7-4e0a-9344-6bef1e8ee543/0.png",
+  "bytes": 552437,
+  "ct": "image/png"
+ },
+ "raw/g-b3e4c568-cfc7-4e0a-9344-6bef1e8ee543/1": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/09/GILERA_SMX250_180_NEGRA.png",
+  "file": "raw/g-b3e4c568-cfc7-4e0a-9344-6bef1e8ee543/1.png",
+  "bytes": 563469,
+  "ct": "image/png"
+ },
+ "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/800-MT-X.png",
+  "file": "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/0.webp",
+  "bytes": 168412,
+  "ct": "image/webp"
+ },
+ "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/outdoor5-300x200.png",
+  "file": "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/1.webp",
+  "bytes": 15056,
+  "ct": "image/webp"
+ },
+ "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/outdoor2-300x200.png",
+  "file": "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/2.webp",
+  "bytes": 8266,
+  "ct": "image/webp"
+ },
+ "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/outdoor4-300x200.png",
+  "file": "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/3.webp",
+  "bytes": 16100,
+  "ct": "image/webp"
+ },
+ "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/outdoor3-300x200.png",
+  "file": "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/4.webp",
+  "bytes": 9526,
+  "ct": "image/webp"
+ },
+ "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/outdoor1-300x200.png",
+  "file": "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/5.webp",
+  "bytes": 9760,
+  "ct": "image/webp"
+ },
+ "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/detail3-300x235.png",
+  "file": "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/6.webp",
+  "bytes": 13866,
+  "ct": "image/webp"
+ },
+ "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/7": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/detail4-300x235.png",
+  "file": "raw/g-66af779f-84ea-4f11-aa2f-6cbae4818526/7.webp",
+  "bytes": 12754,
+  "ct": "image/webp"
+ },
+ "raw/g-a76ff904-559b-4418-ba88-24f52761b1d3/0": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2025/07/450Rally_slider_color-1.png",
+  "file": "raw/g-a76ff904-559b-4418-ba88-24f52761b1d3/0.png",
+  "bytes": 536408,
+  "ct": "image/png"
+ },
+ "raw/g-a76ff904-559b-4418-ba88-24f52761b1d3/1": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2026/09/450RR_slider_negra.png",
+  "file": "raw/g-a76ff904-559b-4418-ba88-24f52761b1d3/1.png",
+  "bytes": 454036,
+  "ct": "image/png"
+ },
+ "raw/g-2fa5def3-1e35-417c-ab0d-dd30e5f483a0/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SMASH_R_FULL_GRIS.png",
+  "file": "raw/g-2fa5def3-1e35-417c-ab0d-dd30e5f483a0/0.png",
+  "bytes": 489295,
+  "ct": "image/png"
+ },
+ "raw/g-2fa5def3-1e35-417c-ab0d-dd30e5f483a0/1": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SMASH_R_FULL_MARRON.png",
+  "err": "HTTP Error 429: Too Many Requests"
+ },
+ "raw/g-2fa5def3-1e35-417c-ab0d-dd30e5f483a0/2": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SMASH_R_FULL_AZUL.png",
+  "err": "HTTP Error 429: Too Many Requests"
+ },
+ "raw/g-2fa5def3-1e35-417c-ab0d-dd30e5f483a0/3": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SMASR_R_FULL_DETALLES_10.jpg",
+  "err": "HTTP Error 429: Too Many Requests"
+ },
+ "raw/g-2fa5def3-1e35-417c-ab0d-dd30e5f483a0/4": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2026/10/GILERA_SMASR_R_FULL_DETALLES_09.jpg",
+  "err": "HTTP Error 429: Too Many Requests"
+ },
+ "raw/g-0f05c802-9e3e-414f-939d-b9e590e2bad4/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/1858/conversions/2560x2180-(35)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-0f05c802-9e3e-414f-939d-b9e590e2bad4/0.webp",
+  "bytes": 40258,
+  "ct": "image/webp"
+ },
+ "raw/g-0f05c802-9e3e-414f-939d-b9e590e2bad4/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/1861/conversions/2560x2180-(36)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-0f05c802-9e3e-414f-939d-b9e590e2bad4/1.webp",
+  "bytes": 40228,
+  "ct": "image/webp"
+ },
+ "raw/g-0f05c802-9e3e-414f-939d-b9e590e2bad4/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/1864/conversions/2560x2180-(37)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-0f05c802-9e3e-414f-939d-b9e590e2bad4/2.webp",
+  "bytes": 40982,
+  "ct": "image/webp"
+ },
+ "raw/g-0f05c802-9e3e-414f-939d-b9e590e2bad4/3": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/1867/conversions/2560x2180-(38)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-0f05c802-9e3e-414f-939d-b9e590e2bad4/3.webp",
+  "bytes": 45020,
+  "ct": "image/webp"
+ },
+ "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/675NK-black.png",
+  "file": "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/0.webp",
+  "bytes": 102410,
+  "ct": "image/webp"
+ },
+ "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/imgi_46_cbeda3_b241678d7d764446bf8ce731a52005b8mv2.jpg",
+  "file": "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/1.webp",
+  "bytes": 122152,
+  "ct": "image/webp"
+ },
+ "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/imgi_70_cbeda3_4d4d45e6cfa9438d88dbfed9143d54abmv2-scaled.jpg",
+  "file": "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/2.webp",
+  "bytes": 196078,
+  "ct": "image/webp"
+ },
+ "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/imgi_50_cbeda3_179cd7fae0e648e18deed921a4ae7ec6mv2.jpg",
+  "file": "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/3.webp",
+  "bytes": 197082,
+  "ct": "image/webp"
+ },
+ "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/imgi_43_cbeda3_84389f925fcf453e89d21d8b4561b08bmv2.jpg",
+  "file": "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/4.webp",
+  "bytes": 165520,
+  "ct": "image/webp"
+ },
+ "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/imgi_48_cbeda3_13171bfb58db4db4bea5cf97cfeb8733mv2.jpg",
+  "file": "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/5.webp",
+  "bytes": 124718,
+  "ct": "image/webp"
+ },
+ "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/11/imgi_45_cbeda3_3fabd6cbbe3747d8a4ec2463a190b7a1mv2.jpg",
+  "file": "raw/g-e3c5ea84-64fd-45ca-8202-4e6d9bb32bf7/6.webp",
+  "bytes": 120994,
+  "ct": "image/webp"
+ },
+ "raw/g-23f2ecd6-f712-437e-b8cf-e2f4fc5dcb73/0": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/1139/conversions/2560x2180-(6)-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-23f2ecd6-f712-437e-b8cf-e2f4fc5dcb73/0.webp",
+  "bytes": 58614,
+  "ct": "image/webp"
+ },
+ "raw/g-23f2ecd6-f712-437e-b8cf-e2f4fc5dcb73/1": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/1142/conversions/Imperiale-400-[Before-2020]-Red-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-23f2ecd6-f712-437e-b8cf-e2f4fc5dcb73/1.webp",
+  "bytes": 62452,
+  "ct": "image/webp"
+ },
+ "raw/g-23f2ecd6-f712-437e-b8cf-e2f4fc5dcb73/2": {
+  "url": "https://cdn.keeway.com/benelli-3-0/media/1123/conversions/2560x2180-(1)-copy-md.png?x-oss-process=image/resize,w_1200,limit_1/quality,q_80/format,webp",
+  "file": "raw/g-23f2ecd6-f712-437e-b8cf-e2f4fc5dcb73/2.webp",
+  "bytes": 59066,
+  "ct": "image/webp"
+ },
+ "raw/g-3e79a285-3079-410d-bf99-96394f1da197/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650GT_01.png",
+  "file": "raw/g-3e79a285-3079-410d-bf99-96394f1da197/0.webp",
+  "bytes": 182124,
+  "ct": "image/webp"
+ },
+ "raw/g-3e79a285-3079-410d-bf99-96394f1da197/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650GT_02.png",
+  "file": "raw/g-3e79a285-3079-410d-bf99-96394f1da197/1.webp",
+  "bytes": 79566,
+  "ct": "image/webp"
+ },
+ "raw/g-3e79a285-3079-410d-bf99-96394f1da197/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/baner_650GT.png",
+  "file": "raw/g-3e79a285-3079-410d-bf99-96394f1da197/2.webp",
+  "bytes": 205024,
+  "ct": "image/webp"
+ },
+ "raw/g-3e79a285-3079-410d-bf99-96394f1da197/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650GT_05.png",
+  "file": "raw/g-3e79a285-3079-410d-bf99-96394f1da197/3.webp",
+  "bytes": 37214,
+  "ct": "image/webp"
+ },
+ "raw/g-3e79a285-3079-410d-bf99-96394f1da197/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/650GT_04.png",
+  "file": "raw/g-3e79a285-3079-410d-bf99-96394f1da197/4.webp",
+  "bytes": 34386,
+  "ct": "image/webp"
+ },
+ "raw/g-3e79a285-3079-410d-bf99-96394f1da197/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/08/650GT_Midnight-Black_Left-scaled.jpg",
+  "file": "raw/g-3e79a285-3079-410d-bf99-96394f1da197/5.webp",
+  "bytes": 223528,
+  "ct": "image/webp"
+ },
+ "raw/g-3e79a285-3079-410d-bf99-96394f1da197/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/08/650GT_Nebula_Left-scaled.jpg",
+  "file": "raw/g-3e79a285-3079-410d-bf99-96394f1da197/6.webp",
+  "bytes": 241530,
+  "ct": "image/webp"
+ },
+ "raw/g-5ee6f95f-a3de-46ce-806c-a19ffb851efd/0": {
+  "url": "https://kovemotor.com.ar/wp-content/uploads/2025/11/MX450_slider_blanca.png",
+  "file": "raw/g-5ee6f95f-a3de-46ce-806c-a19ffb851efd/0.png",
+  "bytes": 517516,
+  "ct": "image/png"
+ },
+ "raw/g-15dfe27c-7a7c-4858-bed8-f480ecd8e915/0": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/06/NS-160-blanca.png",
+  "file": "raw/g-15dfe27c-7a7c-4858-bed8-f480ecd8e915/0.png",
+  "bytes": 1659343,
+  "ct": "image/png"
+ },
+ "raw/g-15dfe27c-7a7c-4858-bed8-f480ecd8e915/1": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/06/NS-160-gris.png",
+  "file": "raw/g-15dfe27c-7a7c-4858-bed8-f480ecd8e915/1.png",
+  "bytes": 1974859,
+  "ct": "image/png"
+ },
+ "raw/g-96df2f8c-02f1-470d-8f21-9ceca3415938/0": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2025/08/FOTO-8-scaled.png",
+  "file": "raw/g-96df2f8c-02f1-470d-8f21-9ceca3415938/0.png",
+  "bytes": 201345,
+  "ct": "image/png"
+ },
+ "raw/g-96df2f8c-02f1-470d-8f21-9ceca3415938/1": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2025/08/FOTO-7-scaled.png",
+  "file": "raw/g-96df2f8c-02f1-470d-8f21-9ceca3415938/1.png",
+  "bytes": 746942,
+  "ct": "image/png"
+ },
+ "raw/g-96df2f8c-02f1-470d-8f21-9ceca3415938/2": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2025/08/FOTO-2-scaled.png",
+  "file": "raw/g-96df2f8c-02f1-470d-8f21-9ceca3415938/2.png",
+  "bytes": 930640,
+  "ct": "image/png"
+ },
+ "raw/g-96df2f8c-02f1-470d-8f21-9ceca3415938/3": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2025/08/FOTO-22-scaled.png",
+  "file": "raw/g-96df2f8c-02f1-470d-8f21-9ceca3415938/3.png",
+  "bytes": 1201867,
+  "ct": "image/png"
+ },
+ "raw/g-96df2f8c-02f1-470d-8f21-9ceca3415938/4": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2025/08/FOTO-26-scaled.png",
+  "file": "raw/g-96df2f8c-02f1-470d-8f21-9ceca3415938/4.png",
+  "bytes": 759857,
+  "ct": "image/png"
+ },
+ "raw/g-d19035e3-7e2c-4773-9733-c154c4f5bb24/0": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/01/Boxer-CT100-Negro_Rojo-perfil.png",
+  "file": "raw/g-d19035e3-7e2c-4773-9733-c154c4f5bb24/0.png",
+  "bytes": 1048264,
+  "ct": "image/png"
+ },
+ "raw/g-d19035e3-7e2c-4773-9733-c154c4f5bb24/1": {
+  "url": "https://bajaj.com.ar/wp-content/uploads/2026/01/Boxer-CT100-Negro_azul-perfil.png",
+  "file": "raw/g-d19035e3-7e2c-4773-9733-c154c4f5bb24/1.png",
+  "bytes": 1059556,
+  "ct": "image/png"
+ },
+ "raw/g-c5cbb74e-51c0-42fc-b4e4-a3fdc361e905/0": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2024/12/GILERA_SMASH_X125_180_GRIS.png",
+  "err": "HTTP Error 429: Too Many Requests"
+ },
+ "raw/g-c5cbb74e-51c0-42fc-b4e4-a3fdc361e905/1": {
+  "url": "https://gilera.com.ar/wp-content/uploads/2024/12/GILERA_SMASH_X125_180_BLANCA.png",
+  "err": "HTTP Error 429: Too Many Requests"
+ },
+ "raw/g-bc19a69d-a227-460d-ae54-e730722431dd/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/25ZX1100H-4-1536x1074.jpg",
+  "file": "raw/g-bc19a69d-a227-460d-ae54-e730722431dd/0.jpg",
+  "bytes": 210499,
+  "ct": "image/jpeg"
+ },
+ "raw/g-bc19a69d-a227-460d-ae54-e730722431dd/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/20MY_Ninja-1000SX_Angle-13a-2048x1365.jpg",
+  "file": "raw/g-bc19a69d-a227-460d-ae54-e730722431dd/1.jpg",
+  "bytes": 247037,
+  "ct": "image/jpeg"
+ },
+ "raw/g-bc19a69d-a227-460d-ae54-e730722431dd/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/20MY_Ninja-1000SX_Angle-9d-2048x1365.jpg",
+  "file": "raw/g-bc19a69d-a227-460d-ae54-e730722431dd/2.jpg",
+  "bytes": 546449,
+  "ct": "image/jpeg"
+ },
+ "raw/g-9970eb72-5068-4d27-8018-83aab42456a4/0": {
+  "url": "https://motoskeller.com.ar/wp-content/uploads/2024/04/Stratus_Eco-scaled.jpg",
+  "file": "raw/g-9970eb72-5068-4d27-8018-83aab42456a4/0.jpg",
+  "bytes": 319194,
+  "ct": "image/jpeg"
+ },
+ "raw/g-80f03f12-6632-460a-a97d-759414d5216e/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-SPORT_Detail-35-scaled.jpg",
+  "file": "raw/g-80f03f12-6632-460a-a97d-759414d5216e/0.webp",
+  "bytes": 219656,
+  "ct": "image/webp"
+ },
+ "raw/g-80f03f12-6632-460a-a97d-759414d5216e/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-SPORT_Detail-36-scaled.jpg",
+  "file": "raw/g-80f03f12-6632-460a-a97d-759414d5216e/1.webp",
+  "bytes": 95074,
+  "ct": "image/webp"
+ },
+ "raw/g-80f03f12-6632-460a-a97d-759414d5216e/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-HERITAGE_Detail-9-scaled.jpg",
+  "file": "raw/g-80f03f12-6632-460a-a97d-759414d5216e/2.webp",
+  "bytes": 151142,
+  "ct": "image/webp"
+ },
+ "raw/g-80f03f12-6632-460a-a97d-759414d5216e/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-HERITAGE_Action-34-scaled.jpg",
+  "file": "raw/g-80f03f12-6632-460a-a97d-759414d5216e/3.webp",
+  "bytes": 487204,
+  "ct": "image/webp"
+ },
+ "raw/g-80f03f12-6632-460a-a97d-759414d5216e/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-SPORT_Detail-7-scaled.jpg",
+  "file": "raw/g-80f03f12-6632-460a-a97d-759414d5216e/4.webp",
+  "bytes": 252850,
+  "ct": "image/webp"
+ },
+ "raw/g-80f03f12-6632-460a-a97d-759414d5216e/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-SPORT_Action-8-scaled.jpg",
+  "file": "raw/g-80f03f12-6632-460a-a97d-759414d5216e/5.webp",
+  "bytes": 303654,
+  "ct": "image/webp"
+ },
+ "raw/g-80f03f12-6632-460a-a97d-759414d5216e/6": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2024/07/700CL-X-SPORT_Detail-25-scaled.jpg",
+  "file": "raw/g-80f03f12-6632-460a-a97d-759414d5216e/6.webp",
+  "bytes": 257046,
+  "ct": "image/webp"
+ },
+ "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/0": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/5.png",
+  "file": "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/0.webp",
+  "bytes": 108890,
+  "ct": "image/webp"
+ },
+ "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/1": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/imgi_26_ff08fe_0a72569e24c94defa54083520d743b34mv2-300x128.jpg",
+  "file": "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/1.webp",
+  "bytes": 4180,
+  "ct": "image/webp"
+ },
+ "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/2": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/imgi_31_ff08fe_af9a4b0e06234f4face529d1d14080d5mv2-300x190.jpg",
+  "file": "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/2.webp",
+  "bytes": 9516,
+  "ct": "image/webp"
+ },
+ "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/3": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/imgi_33_ff08fe_807a30e9b07d4ed2a1d4c5985b68c3dbmv2-300x194.jpg",
+  "file": "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/3.webp",
+  "bytes": 8058,
+  "ct": "image/webp"
+ },
+ "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/4": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/imgi_30_ff08fe_eedd3b488d814d789f41b815b72ba39dmv2-300x200.jpg",
+  "file": "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/4.webp",
+  "bytes": 13730,
+  "ct": "image/webp"
+ },
+ "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/5": {
+  "url": "https://cfmotoargentina.com.ar/wp-content/uploads/2025/10/imgi_32_ff08fe_e2c6261b31be499cb0b2d9ea8f496a04mv2.jpg",
+  "file": "raw/g-88123cf5-1ffa-45f6-81df-0ef142cba019/5.webp",
+  "bytes": 10348,
+  "ct": "image/webp"
+ },
+ "raw/g-5105ca5d-9622-4a2f-ab9a-87771f542b73/0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__1_-1536x1075.jpeg",
+  "file": "raw/g-5105ca5d-9622-4a2f-ab9a-87771f542b73/0.jpg",
+  "bytes": 260518,
+  "ct": "image/jpeg"
+ },
+ "raw/g-5105ca5d-9622-4a2f-ab9a-87771f542b73/1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__4_-1536x1074.jpeg",
+  "file": "raw/g-5105ca5d-9622-4a2f-ab9a-87771f542b73/1.jpg",
+  "bytes": 320456,
+  "ct": "image/jpeg"
+ },
+ "raw/g-5105ca5d-9622-4a2f-ab9a-87771f542b73/2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__5_-1536x1075.jpeg",
+  "file": "raw/g-5105ca5d-9622-4a2f-ab9a-87771f542b73/2.jpg",
+  "bytes": 164874,
+  "ct": "image/jpeg"
+ },
+ "raw/g-21248ab0-88f8-48b1-81de-e85466453ec0/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/10/Energy-Max-110-gris.png",
+  "file": "raw/g-21248ab0-88f8-48b1-81de-e85466453ec0/0.png",
+  "bytes": 123360,
+  "ct": "image/png"
+ },
+ "raw/g-21248ab0-88f8-48b1-81de-e85466453ec0/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/10/Energy-Max-110-celeste.png",
+  "file": "raw/g-21248ab0-88f8-48b1-81de-e85466453ec0/1.png",
+  "bytes": 134771,
+  "ct": "image/png"
+ },
+ "raw/g-21248ab0-88f8-48b1-81de-e85466453ec0/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/10/Energy-Max-110-rojo.png",
+  "file": "raw/g-21248ab0-88f8-48b1-81de-e85466453ec0/2.png",
+  "bytes": 121960,
+  "ct": "image/png"
+ },
+ "raw/g-21248ab0-88f8-48b1-81de-e85466453ec0/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/10/Energy110_OVI_2.png",
+  "file": "raw/g-21248ab0-88f8-48b1-81de-e85466453ec0/3.png",
+  "bytes": 826019,
+  "ct": "image/png"
+ },
+ "raw/g-21248ab0-88f8-48b1-81de-e85466453ec0/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/10/Energy110_OVI_1.png",
+  "file": "raw/g-21248ab0-88f8-48b1-81de-e85466453ec0/4.png",
+  "bytes": 748064,
+  "ct": "image/png"
+ },
+ "raw/g-4fa3195d-a6c9-4433-8c3f-dd0df555e4fe/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/mirage-110-ad-gris-plata.jpg",
+  "file": "raw/g-4fa3195d-a6c9-4433-8c3f-dd0df555e4fe/0.jpg",
+  "bytes": 220442,
+  "ct": "image/jpeg"
+ },
+ "raw/g-4fa3195d-a6c9-4433-8c3f-dd0df555e4fe/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/12/mirage-110-ad-negra.jpg",
+  "file": "raw/g-4fa3195d-a6c9-4433-8c3f-dd0df555e4fe/1.jpg",
+  "bytes": 220163,
+  "ct": "image/jpeg"
+ },
+ "raw/g-4fa3195d-a6c9-4433-8c3f-dd0df555e4fe/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/Corven_27.09-125-scaled.jpg",
+  "file": "raw/g-4fa3195d-a6c9-4433-8c3f-dd0df555e4fe/2.jpg",
+  "bytes": 900288,
+  "ct": "image/jpeg"
+ },
+ "raw/g-4fa3195d-a6c9-4433-8c3f-dd0df555e4fe/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/Corven_27.09-127-scaled.jpg",
+  "file": "raw/g-4fa3195d-a6c9-4433-8c3f-dd0df555e4fe/3.jpg",
+  "bytes": 611175,
+  "ct": "image/jpeg"
+ },
+ "raw/g-4fa3195d-a6c9-4433-8c3f-dd0df555e4fe/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/05/Corven_27.09-130-scaled.jpg",
+  "file": "raw/g-4fa3195d-a6c9-4433-8c3f-dd0df555e4fe/4.jpg",
+  "bytes": 365248,
+  "ct": "image/jpeg"
+ },
+ "raw/g-1ca329b1-b71a-49aa-981f-f17ec030e4d5/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/Expert80_1920x960_Corven.jpg",
+  "file": "raw/g-1ca329b1-b71a-49aa-981f-f17ec030e4d5/0.jpg",
+  "bytes": 334456,
+  "ct": "image/jpeg"
+ },
+ "raw/g-1ca329b1-b71a-49aa-981f-f17ec030e4d5/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/Expert-80-gris.jpg",
+  "file": "raw/g-1ca329b1-b71a-49aa-981f-f17ec030e4d5/1.jpg",
+  "bytes": 203421,
+  "ct": "image/jpeg"
+ },
+ "raw/g-1ca329b1-b71a-49aa-981f-f17ec030e4d5/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/Expert-80-blanca.jpg",
+  "file": "raw/g-1ca329b1-b71a-49aa-981f-f17ec030e4d5/2.jpg",
+  "bytes": 200766,
+  "ct": "image/jpeg"
+ },
+ "raw/g-1ca329b1-b71a-49aa-981f-f17ec030e4d5/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/Expert-80-roja.jpg",
+  "file": "raw/g-1ca329b1-b71a-49aa-981f-f17ec030e4d5/3.jpg",
+  "bytes": 215782,
+  "ct": "image/jpeg"
+ },
+ "raw/g-1ca329b1-b71a-49aa-981f-f17ec030e4d5/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/06/Expert-80-azul.jpg",
+  "file": "raw/g-1ca329b1-b71a-49aa-981f-f17ec030e4d5/4.jpg",
+  "bytes": 208618,
+  "ct": "image/jpeg"
+ },
+ "raw/g-4b266c2a-e0d2-4845-b222-a60f1b71c3c8/0": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/08/Triax-250-adv-base-negra.png",
+  "file": "raw/g-4b266c2a-e0d2-4845-b222-a60f1b71c3c8/0.png",
+  "bytes": 611680,
+  "ct": "image/png"
+ },
+ "raw/g-4b266c2a-e0d2-4845-b222-a60f1b71c3c8/1": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/08/Triax-250-adv-gris-nardo-lateral.png",
+  "file": "raw/g-4b266c2a-e0d2-4845-b222-a60f1b71c3c8/1.png",
+  "bytes": 600814,
+  "ct": "image/png"
+ },
+ "raw/g-4b266c2a-e0d2-4845-b222-a60f1b71c3c8/2": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/08/Corven-MDP-31-scaled.jpg",
+  "file": "raw/g-4b266c2a-e0d2-4845-b222-a60f1b71c3c8/2.jpg",
+  "bytes": 584783,
+  "ct": "image/jpeg"
+ },
+ "raw/g-4b266c2a-e0d2-4845-b222-a60f1b71c3c8/3": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/08/Corven-MDP-65-scaled.jpg",
+  "file": "raw/g-4b266c2a-e0d2-4845-b222-a60f1b71c3c8/3.jpg",
+  "bytes": 858049,
+  "ct": "image/jpeg"
+ },
+ "raw/g-4b266c2a-e0d2-4845-b222-a60f1b71c3c8/4": {
+  "url": "https://corvenmotos.com.ar/wp-content/uploads/2025/08/Corven-MDP-8-scaled.jpg",
+  "file": "raw/g-4b266c2a-e0d2-4845-b222-a60f1b71c3c8/4.jpg",
+  "bytes": 343746,
   "ct": "image/jpeg"
  }
 }
