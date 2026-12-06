@@ -1,1 +1,840 @@
-{}
+{
+ "raw/kw-538d919b/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/1.jpg",
+  "file": "raw/kw-538d919b/alt0.jpg",
+  "bytes": 457678,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-538d919b/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/2021_KX85_GN1_ACT-5.001-1.jpg",
+  "file": "raw/kw-538d919b/alt1.jpg",
+  "bytes": 360617,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-538d919b/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/3.jpg",
+  "file": "raw/kw-538d919b/alt2.jpg",
+  "bytes": 629068,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-538d919b/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx85-qkn7cjr58bgzmemq7pz85c4geyoc8ts33jc6830qlu.png",
+  "file": "raw/kw-538d919b/alt3.png",
+  "bytes": 10881,
+  "ct": "image/png"
+ },
+ "raw/kw-538d919b/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx85.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-eeeb563d/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/ninja650-qkn79c4zvp2q5qgwple1ex225iafnpr0hdjttdnb98.png",
+  "file": "raw/kw-eeeb563d/alt0.png",
+  "bytes": 4474,
+  "ct": "image/png"
+ },
+ "raw/kw-eeeb563d/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/ninja650.png",
+  "file": "raw/kw-eeeb563d/alt1.png",
+  "bytes": 60957,
+  "ct": "image/png"
+ },
+ "raw/kw-eeeb563d/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Ninja-650-1080x800px-1.jpg",
+  "file": "raw/kw-eeeb563d/alt2.jpg",
+  "bytes": 263952,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-eeeb563d/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Ninja-650-1080x800px-3.jpg",
+  "file": "raw/kw-eeeb563d/alt3.jpg",
+  "bytes": 266951,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-eeeb563d/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Ninja-650-1080x800px-4.jpg",
+  "file": "raw/kw-eeeb563d/alt4.jpg",
+  "bytes": 376464,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9b39b580/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26KLE500D_242WT2AFA00D_A.jpg",
+  "file": "raw/kw-9b39b580/alt0.jpg",
+  "bytes": 725250,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9b39b580/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26KLE500D_242WT2ALFA00D_A.jpg",
+  "file": "raw/kw-9b39b580/alt1.jpg",
+  "bytes": 717888,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9b39b580/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26KLE500D_242WT2ARFA00D_A.jpg",
+  "file": "raw/kw-9b39b580/alt2.jpg",
+  "bytes": 890043,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9b39b580/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26KLE500D_242WT2ARFB00D_A.jpg",
+  "file": "raw/kw-9b39b580/alt3.jpg",
+  "bytes": 676419,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9b39b580/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26KLE500D_242WT2ARFC00D_A.jpg",
+  "file": "raw/kw-9b39b580/alt4.jpg",
+  "bytes": 785693,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9b39b580/alt5": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26KLE500D_242WT2ARSB00D_A.jpg",
+  "file": "raw/kw-9b39b580/alt5.jpg",
+  "bytes": 794589,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9b39b580/alt6": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26KLE500D_44TGN1DRS3CG_A.jpg",
+  "file": "raw/kw-9b39b580/alt6.jpg",
+  "bytes": 546789,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9b39b580/alt7": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26KLE500D_44TGY2DRS3CG_A.jpg",
+  "file": "raw/kw-9b39b580/alt7.jpg",
+  "bytes": 561752,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9b39b580/alt8": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26KLE500D_44TWT2DRS3CG_A.jpg",
+  "file": "raw/kw-9b39b580/alt8.jpg",
+  "bytes": 555080,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9b39b580/alt9": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/06/kle-500-se.png",
+  "file": "raw/kw-9b39b580/alt9.png",
+  "bytes": 174066,
+  "ct": "image/png"
+ },
+ "raw/kw-61eef630/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/1.jpg",
+  "file": "raw/kw-61eef630/alt0.jpg",
+  "bytes": 457678,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-61eef630/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/2021_KX85_GN1_ACT-5.001-1.jpg",
+  "file": "raw/kw-61eef630/alt1.jpg",
+  "bytes": 360617,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-61eef630/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/3.jpg",
+  "file": "raw/kw-61eef630/alt2.jpg",
+  "bytes": 629068,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-61eef630/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx85-qkn7cjr58bgzmemq7pz85c4geyoc8ts33jc6830qlu.png",
+  "file": "raw/kw-61eef630/alt3.png",
+  "bytes": 10881,
+  "ct": "image/png"
+ },
+ "raw/kw-61eef630/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx85.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-e9333b93/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/21-ZX1400J-F1.jpg",
+  "file": "raw/kw-e9333b93/alt0.jpg",
+  "bytes": 189778,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-e9333b93/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/21-ZX1400J-F2.jpg",
+  "file": "raw/kw-e9333b93/alt1.jpg",
+  "bytes": 114096,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-e9333b93/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/21-ZX1400J-G01.jpg",
+  "file": "raw/kw-e9333b93/alt2.jpg",
+  "bytes": 90507,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-374f486a/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__1_.jpeg",
+  "file": "raw/kw-374f486a/alt0.jpg",
+  "bytes": 247939,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-374f486a/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__4_.jpeg",
+  "file": "raw/kw-374f486a/alt1.jpg",
+  "bytes": 314763,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-374f486a/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__5_.jpeg",
+  "file": "raw/kw-374f486a/alt2.jpg",
+  "bytes": 160375,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-374f486a/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx250-qkn7clmtlzjk9mjzwqshabndlqf2o7zjrsn56mxy9e.png",
+  "file": "raw/kw-374f486a/alt3.png",
+  "bytes": 12108,
+  "ct": "image/png"
+ },
+ "raw/kw-374f486a/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx250.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-727e523c/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/22-ZR1000K-G012-GN1.jpg",
+  "file": "raw/kw-727e523c/alt0.jpg",
+  "bytes": 203909,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-727e523c/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/22-ZR1000K-G013-GN1.jpg",
+  "file": "raw/kw-727e523c/alt1.jpg",
+  "bytes": 131133,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-727e523c/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/22-ZR1000K-G018-GN1.jpg",
+  "file": "raw/kw-727e523c/alt2.jpg",
+  "bytes": 267741,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-727e523c/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/h2sxse-qkn79e0n8izhp27ud8fcpy4dep4hea0xg7htnapf58.png",
+  "file": "raw/kw-727e523c/alt3.png",
+  "bytes": 14845,
+  "ct": "image/png"
+ },
+ "raw/kw-727e523c/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/h2sxse.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-cd30bab9/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/24ER500E_44SBK1ARSB00C_F-1-scaled.jpg",
+  "file": "raw/kw-cd30bab9/alt0.jpg",
+  "bytes": 760637,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-cd30bab9/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/24ER500E_44SBK1SRF3CG_A-scaled.jpg",
+  "file": "raw/kw-cd30bab9/alt1.jpg",
+  "bytes": 313451,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-cd30bab9/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/sdadadadasd-removebg-preview-qyb3udhga8vurf2q1y7jxmi79l1wy27a4nloccxlw2.png",
+  "file": "raw/kw-cd30bab9/alt2.png",
+  "bytes": 16332,
+  "ct": "image/png"
+ },
+ "raw/kw-cd30bab9/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/sdadadadasd-removebg-preview.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-cd30bab9/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/U24ER500E_44SBK1ALFA00C_F-1-scaled.jpg",
+  "file": "raw/kw-cd30bab9/alt4.jpg",
+  "bytes": 575847,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-cd30bab9/alt5": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/U24ER500F_44SRD1ARSB00C_F-scaled.jpg",
+  "file": "raw/kw-cd30bab9/alt5.jpg",
+  "bytes": 626763,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-50a33f5b/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/21-ZX1002J-G10.jpg",
+  "file": "raw/kw-50a33f5b/alt0.jpg",
+  "bytes": 350998,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-50a33f5b/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/21-ZX1002J-G12.jpg",
+  "file": "raw/kw-50a33f5b/alt1.jpg",
+  "bytes": 381105,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-50a33f5b/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/21-ZX1002J-G15.jpg",
+  "file": "raw/kw-50a33f5b/alt2.jpg",
+  "bytes": 360336,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-50a33f5b/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/21-ZX1002J-G17.jpg",
+  "file": "raw/kw-50a33f5b/alt3.jpg",
+  "bytes": 493680,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-50a33f5b/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/ninjah2-qkn79c4yuuwx1uako7m3kylg7xdqyvtgry6uoqs7ho.png",
+  "file": "raw/kw-50a33f5b/alt4.png",
+  "bytes": 9747,
+  "ct": "image/png"
+ },
+ "raw/kw-50a33f5b/alt5": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/ninjah2.png",
+  "file": "raw/kw-50a33f5b/alt5.png",
+  "bytes": 60907,
+  "ct": "image/png"
+ },
+ "raw/kw-531c4b5b/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_Vulcan-S_-GY1_ACT-4.001.jpg",
+  "file": "raw/kw-531c4b5b/alt0.jpg",
+  "bytes": 216712,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-531c4b5b/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_Vulcan_S__GY1_ACT__10_.jpeg",
+  "file": "raw/kw-531c4b5b/alt1.jpg",
+  "bytes": 189467,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-531c4b5b/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_Vulcan_S__GY1_ACT__12_.jpeg",
+  "file": "raw/kw-531c4b5b/alt2.jpg",
+  "bytes": 266201,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-531c4b5b/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/vulcans-qkn799bhb6yuzjerfas8f60dkew3aypwn94zr7wcdu.png",
+  "file": "raw/kw-531c4b5b/alt3.png",
+  "bytes": 13157,
+  "ct": "image/png"
+ },
+ "raw/kw-531c4b5b/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/vulcans.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-5ab54c8d/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/image-1024x576-1.png",
+  "file": "raw/kw-5ab54c8d/alt0.png",
+  "bytes": 613792,
+  "ct": "image/png"
+ },
+ "raw/kw-5ab54c8d/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/image-3-1024x576-1.png",
+  "file": "raw/kw-5ab54c8d/alt1.png",
+  "bytes": 459233,
+  "ct": "image/png"
+ },
+ "raw/kw-9af90726/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/20MY_Ninja-1000SX_Angle-13a-scaled.jpg",
+  "file": "raw/kw-9af90726/alt0.jpg",
+  "bytes": 345052,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9af90726/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/20MY_Ninja-1000SX_Angle-9d-scaled.jpg",
+  "file": "raw/kw-9af90726/alt1.jpg",
+  "bytes": 806715,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-9af90726/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/25ZX1100H-4.jpg",
+  "file": "raw/kw-9af90726/alt2.jpg",
+  "bytes": 1060910,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-87894668/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/22MY_NINJA-H2-SX_GN1_ACT10.005.jpg",
+  "file": "raw/kw-87894668/alt0.jpg",
+  "bytes": 161331,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-87894668/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/22MY_NINJA-H2-SX_GN1_ACT4.006.jpg",
+  "file": "raw/kw-87894668/alt1.jpg",
+  "bytes": 191416,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-87894668/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/22MY_NINJA-H2-SX_GN1_ACT5.003.jpg",
+  "file": "raw/kw-87894668/alt2.jpg",
+  "bytes": 199722,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-87894668/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/h2sxse-qkn79e0n8izhp27ud8fcpy4dep4hea0xg7htnapf58.png",
+  "file": "raw/kw-87894668/alt3.png",
+  "bytes": 14845,
+  "ct": "image/png"
+ },
+ "raw/kw-87894668/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/h2sxse.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-4c516c04/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/21MY-Ninja-ZX-10R_studio-lifestyle-2.003.jpg",
+  "file": "raw/kw-4c516c04/alt0.jpg",
+  "bytes": 186848,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-4c516c04/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/21MY_Ninja_ZX-10R_GN1_action_2-1.jpeg",
+  "file": "raw/kw-4c516c04/alt1.jpg",
+  "bytes": 245730,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-4c516c04/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/Ninja-10r-qkn79c4zvp2rsnuunohfp34gl0kdczib396us0kido.png",
+  "file": "raw/kw-4c516c04/alt2.png",
+  "bytes": 4797,
+  "ct": "image/png"
+ },
+ "raw/kw-4c516c04/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/Ninja-10r.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-43787072/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/2020_Ninja-ZX-6R_GN1_ACT-5.001.jpg",
+  "file": "raw/kw-43787072/alt0.jpg",
+  "bytes": 228063,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-43787072/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/2020_Ninja_ZX-6R_GN1_ACT__1_.jpeg",
+  "file": "raw/kw-43787072/alt1.jpg",
+  "bytes": 204652,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-43787072/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/2020_Ninja_ZX-6R_GN1_ACT__9_.jpeg",
+  "file": "raw/kw-43787072/alt2.jpg",
+  "bytes": 198778,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-43787072/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/Ninja-6r-1-qkn79c4zvp2rsnuunohfp34gl0kdczib396us0kido.png",
+  "file": "raw/kw-43787072/alt3.png",
+  "bytes": 4645,
+  "ct": "image/png"
+ },
+ "raw/kw-43787072/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/Ninja-6r-1.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-c873d8ad/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX450_GN1_ACT__1_.jpeg",
+  "file": "raw/kw-c873d8ad/alt0.jpg",
+  "bytes": 179977,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-c873d8ad/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX450_GN1_ACT__3_.jpeg",
+  "file": "raw/kw-c873d8ad/alt1.jpg",
+  "bytes": 311100,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-c873d8ad/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX450_GN1_ACT__4_.jpeg",
+  "file": "raw/kw-c873d8ad/alt2.jpg",
+  "bytes": 239055,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-c873d8ad/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx450-qkn79e0o9d5all7xnutd9mtojc8xdg8kbwef5lpdiq.png",
+  "file": "raw/kw-c873d8ad/alt3.png",
+  "bytes": 12113,
+  "ct": "image/png"
+ },
+ "raw/kw-c873d8ad/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx450.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-5105ca5d/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__1_.jpeg",
+  "file": "raw/kw-5105ca5d/alt0.jpg",
+  "bytes": 247939,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-5105ca5d/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__4_.jpeg",
+  "file": "raw/kw-5105ca5d/alt1.jpg",
+  "bytes": 314763,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-5105ca5d/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX250_GN1_ACT__5_.jpeg",
+  "file": "raw/kw-5105ca5d/alt2.jpg",
+  "bytes": 160375,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-5105ca5d/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx250-qkn7clmtlzjk9mjzwqshabndlqf2o7zjrsn56mxy9e.png",
+  "file": "raw/kw-5105ca5d/alt3.png",
+  "bytes": 12108,
+  "ct": "image/png"
+ },
+ "raw/kw-5105ca5d/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx250.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-20826c56/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Ninja-500se-1080x800px-1.jpg",
+  "file": "raw/kw-20826c56/alt0.jpg",
+  "bytes": 202031,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-20826c56/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Ninja-500se-1080x800px-2.jpg",
+  "file": "raw/kw-20826c56/alt1.jpg",
+  "bytes": 368805,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-20826c56/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Ninja-500se-1080x800px-3.jpg",
+  "file": "raw/kw-20826c56/alt2.jpg",
+  "bytes": 421896,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-20826c56/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Ninja-500se-1080x800px-4.jpg",
+  "file": "raw/kw-20826c56/alt3.jpg",
+  "bytes": 265950,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-98823911/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_037-scaled.jpg",
+  "file": "raw/kw-98823911/alt0.jpg",
+  "bytes": 656841,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-98823911/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_047-scaled.jpg",
+  "file": "raw/kw-98823911/alt1.jpg",
+  "bytes": 633306,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-98823911/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_087-scaled.jpg",
+  "file": "raw/kw-98823911/alt2.jpg",
+  "bytes": 392130,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-98823911/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_088-scaled.jpg",
+  "file": "raw/kw-98823911/alt3.jpg",
+  "bytes": 408256,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-98823911/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_118-scaled.jpg",
+  "file": "raw/kw-98823911/alt4.jpg",
+  "bytes": 842332,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-98823911/alt5": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/Z900_152-scaled.jpg",
+  "file": "raw/kw-98823911/alt5.jpg",
+  "bytes": 569836,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-983a374b/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-KLX300R-1080x800px-2.jpg",
+  "file": "raw/kw-983a374b/alt0.jpg",
+  "bytes": 589583,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-983a374b/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-KLX300R-1080x800px-3.jpg",
+  "file": "raw/kw-983a374b/alt1.jpg",
+  "bytes": 622153,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-983a374b/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-KLX300R-1080x800px-4.jpg",
+  "file": "raw/kw-983a374b/alt2.jpg",
+  "bytes": 618645,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-32933a0f/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX450_GN1_ACT__1_.jpeg",
+  "file": "raw/kw-32933a0f/alt0.jpg",
+  "bytes": 179977,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-32933a0f/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX450_GN1_ACT__3_.jpeg",
+  "file": "raw/kw-32933a0f/alt1.jpg",
+  "bytes": 311100,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-32933a0f/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/22MY_KX450_GN1_ACT__4_.jpeg",
+  "file": "raw/kw-32933a0f/alt2.jpg",
+  "bytes": 239055,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-32933a0f/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx450-qkn79e0o9d5all7xnutd9mtojc8xdg8kbwef5lpdiq.png",
+  "file": "raw/kw-32933a0f/alt3.png",
+  "bytes": 12113,
+  "ct": "image/png"
+ },
+ "raw/kw-32933a0f/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx450.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-bc19a69d/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/20MY_Ninja-1000SX_Angle-13a-scaled.jpg",
+  "file": "raw/kw-bc19a69d/alt0.jpg",
+  "bytes": 345052,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-bc19a69d/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/20MY_Ninja-1000SX_Angle-9d-scaled.jpg",
+  "file": "raw/kw-bc19a69d/alt1.jpg",
+  "bytes": 806715,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-bc19a69d/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/09/25ZX1100H-4.jpg",
+  "file": "raw/kw-bc19a69d/alt2.jpg",
+  "bytes": 1060910,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-469ea2e4/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/versys650-qkn799bhb6yuzjerfas8f60dkew3aypwn94zr7wcdu.png",
+  "file": "raw/kw-469ea2e4/alt0.png",
+  "bytes": 5289,
+  "ct": "image/png"
+ },
+ "raw/kw-469ea2e4/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/versys650.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-469ea2e4/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Versys650-1080x800px-1.jpg",
+  "file": "raw/kw-469ea2e4/alt2.jpg",
+  "bytes": 306697,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-469ea2e4/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Versys650-1080x800px-2.jpg",
+  "file": "raw/kw-469ea2e4/alt3.jpg",
+  "bytes": 261968,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-469ea2e4/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Versys650-1080x800px-3.jpg",
+  "file": "raw/kw-469ea2e4/alt4.jpg",
+  "bytes": 304206,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-1dfce1e7/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/klr-2-qkn7clmtlzjk9mjzwqshabndlqf2o7zjrsn56mxy9e.png",
+  "file": "raw/kw-1dfce1e7/alt0.png",
+  "bytes": 11096,
+  "ct": "image/png"
+ },
+ "raw/kw-1dfce1e7/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/klr-2.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-1dfce1e7/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-KLR650-1080x800px-1.jpg",
+  "file": "raw/kw-1dfce1e7/alt2.jpg",
+  "bytes": 602772,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-1dfce1e7/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-KLR650-1080x800px-2.jpg",
+  "file": "raw/kw-1dfce1e7/alt3.jpg",
+  "bytes": 662441,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-1dfce1e7/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-KLR650-1080x800px-3.jpg",
+  "file": "raw/kw-1dfce1e7/alt4.jpg",
+  "bytes": 794065,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-8b0a8e70/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/04/klx.png",
+  "file": "raw/kw-8b0a8e70/alt0.png",
+  "bytes": 4262307,
+  "ct": "image/png"
+ },
+ "raw/kw-8b0a8e70/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/04/klx2.png",
+  "file": "raw/kw-8b0a8e70/alt1.png",
+  "bytes": 3427848,
+  "ct": "image/png"
+ },
+ "raw/kw-8b0a8e70/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-KLX300F-1080x800px-3.jpg",
+  "file": "raw/kw-8b0a8e70/alt2.jpg",
+  "bytes": 358463,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-8b0a8e70/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-KLX300F-1080x800px-4.jpg",
+  "file": "raw/kw-8b0a8e70/alt3.jpg",
+  "bytes": 367686,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-8b0a8e70/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-KLX300F-1080x800px-5.jpg",
+  "file": "raw/kw-8b0a8e70/alt4.jpg",
+  "bytes": 294573,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-6cb1117d/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/x300-qkn7cf1ya5ado0g0xkyfggsuiy002wy5t3z0lhe2d8.png",
+  "file": "raw/kw-6cb1117d/alt0.png",
+  "bytes": 5429,
+  "ct": "image/png"
+ },
+ "raw/kw-6cb1117d/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/x300.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-6cb1117d/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Versys300-1080x800px-1.jpg",
+  "file": "raw/kw-6cb1117d/alt2.jpg",
+  "bytes": 416691,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-6cb1117d/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Versys300-1080x800px-3.jpg",
+  "file": "raw/kw-6cb1117d/alt3.jpg",
+  "bytes": 402624,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-6cb1117d/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-Versys300-1080x800px-4-1.jpg",
+  "file": "raw/kw-6cb1117d/alt4.jpg",
+  "bytes": 418355,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-f6f93295/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/2a01d7a4-33bc-4617-92f5-57fcffb3c47d.jpeg",
+  "file": "raw/kw-f6f93295/alt0.jpg",
+  "bytes": 457363,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-f6f93295/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/42be7ec3-09b8-4e42-94eb-41f98d207e6e.jpeg",
+  "file": "raw/kw-f6f93295/alt1.jpg",
+  "bytes": 428590,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-f6f93295/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/f66f27ce-a24b-4aab-a913-8cba7006fbfc.jpeg",
+  "file": "raw/kw-f6f93295/alt2.jpg",
+  "bytes": 204270,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-f6f93295/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx65-qkn7cjr58bgzmemq7pz85c4geyoc8ts33jc6830qlu.png",
+  "file": "raw/kw-f6f93295/alt3.png",
+  "bytes": 10815,
+  "ct": "image/png"
+ },
+ "raw/kw-f6f93295/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2025/10/kx65.png",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "raw/kw-59ef4fc0/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-z650-1080x800px-1.jpg",
+  "file": "raw/kw-59ef4fc0/alt0.jpg",
+  "bytes": 492470,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-59ef4fc0/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-z650-1080x800px-2.jpg",
+  "file": "raw/kw-59ef4fc0/alt1.jpg",
+  "bytes": 325995,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-59ef4fc0/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-z650-1080x800px-4.jpg",
+  "file": "raw/kw-59ef4fc0/alt2.jpg",
+  "bytes": 593602,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-b98c9bb4/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-05.jpg",
+  "file": "raw/kw-b98c9bb4/alt0.jpg",
+  "bytes": 461686,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-b98c9bb4/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-06.jpg",
+  "file": "raw/kw-b98c9bb4/alt1.jpg",
+  "bytes": 411835,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-b98c9bb4/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-07.jpg",
+  "file": "raw/kw-b98c9bb4/alt2.jpg",
+  "bytes": 612647,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-b98c9bb4/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-09.jpg",
+  "file": "raw/kw-b98c9bb4/alt3.jpg",
+  "bytes": 435950,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-b98c9bb4/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-10.jpg",
+  "file": "raw/kw-b98c9bb4/alt4.jpg",
+  "bytes": 384415,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-b98c9bb4/alt5": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-11.jpg",
+  "file": "raw/kw-b98c9bb4/alt5.jpg",
+  "bytes": 386468,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-2145fa04/alt0": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26ZR1100H_201GY1AFA2CG_A.jpg",
+  "file": "raw/kw-2145fa04/alt0.jpg",
+  "bytes": 474131,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-2145fa04/alt1": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26ZR1100H_201GY1ARFB2CG_A.jpg",
+  "file": "raw/kw-2145fa04/alt1.jpg",
+  "bytes": 577432,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-2145fa04/alt2": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26ZR1100H_201GY1ARFC2CG_A.jpg",
+  "file": "raw/kw-2145fa04/alt2.jpg",
+  "bytes": 661053,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-2145fa04/alt3": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26ZR1100H_201GY1ARFD2CG_A.jpg",
+  "file": "raw/kw-2145fa04/alt3.jpg",
+  "bytes": 491393,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-2145fa04/alt4": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26ZR1100H_201GY1ARSA2CG_A.jpg",
+  "file": "raw/kw-2145fa04/alt4.jpg",
+  "bytes": 716131,
+  "ct": "image/jpeg"
+ },
+ "raw/kw-2145fa04/alt5": {
+  "url": "https://kawasaki.ar/wp-content/uploads/2026/05/26ZR1100H_201GY1ARSB2CG_A.jpg",
+  "file": "raw/kw-2145fa04/alt5.jpg",
+  "bytes": 469134,
+  "ct": "image/jpeg"
+ }
+}
