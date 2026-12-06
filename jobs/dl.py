@@ -17,6 +17,11 @@ if cfg.get("todas"):
     for r in json.load(urllib.request.urlopen(req, timeout=60)):
         if r.get("imagen_url"):
             tasks.append((f"raw/{r['id']}/main", r["imagen_url"]))
+if cfg.get("galeria"):
+    req = urllib.request.Request(S + "/rest/v1/inventario_motos?select=id,imagenes&visible_web=eq.true", headers={"apikey": K, "Authorization": "Bearer " + K})
+    for r in json.load(urllib.request.urlopen(req, timeout=60)):
+        for i, u in enumerate((r.get("imagenes") or [])[1:]):
+            tasks.append((f"raw/g-{r['id']}/{i}", u))
 for key, urls in cfg.get("extra", {}).items():
     for i, u in enumerate(urls):
         tasks.append((f"raw/{key}/alt{i}", u))
