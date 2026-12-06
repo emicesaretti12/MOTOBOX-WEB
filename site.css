@@ -368,7 +368,7 @@ body.s :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
   transition: transform 420ms var(--ease-out), background-color 260ms ease;
 }
 .s-card-media img:not(.s-card-logo) {
-  position: absolute; left: 3%; top: 13%; width: 94%; height: 80%;
+  position: absolute; left: 4%; top: 21%; width: 92%; height: 73%;
   object-fit: contain; mix-blend-mode: multiply;
   transition: transform 520ms var(--ease-out);
 }

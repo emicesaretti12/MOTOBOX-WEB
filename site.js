@@ -620,7 +620,11 @@
     if (marca) hero.appendChild(logoImg(marca, "s-mhero-logo"));
     const img = $("[data-m-img]");
     img.alt = n;
-    img.onload = () => hero.classList.add("is-ready");
+    img.onload = () => {
+      // Fotos oficiales chicas (p. ej. Kawasaki publica 300 px): no estirarlas más de 1,8x para que no se vean pixeladas
+      if (img.naturalWidth && img.naturalWidth < 700) img.style.maxWidth = Math.round(img.naturalWidth * 1.8) + "px";
+      hero.classList.add("is-ready");
+    };
     img.onerror = () => hero.classList.add("is-ready");
     img.src = m.imagen;
 
