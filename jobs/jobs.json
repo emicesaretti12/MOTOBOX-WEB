@@ -1,26 +1,35 @@
 {
  "todas": false,
- "extra": {
-  "kawasaki-z900rs": [
-   "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-05.jpg",
-   "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-06.jpg",
-   "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-07.jpg",
-   "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-09.jpg",
-   "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-10.jpg",
-   "https://kawasaki.ar/wp-content/uploads/2026/03/z-900rs-11.jpg",
-   "https://kawasaki.ar/wp-content/uploads/2025/09/z-900rs-menu.jpg"
-  ],
-  "kawasaki-z650": [
-   "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-z650-1080x800px-1.jpg",
-   "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-z650-1080x800px-2.jpg",
-   "https://kawasaki.ar/wp-content/uploads/2026/08/web-Kawasaki-z650-1080x800px-4.jpg",
-   "https://kawasaki.ar/wp-content/uploads/2025/09/z650.jpg"
-  ],
-  "kawasaki-z1100-se": [
-   "https://kawasaki.ar/wp-content/uploads/2026/05/26ZR1100H_201GY1ARSA2CG_A.jpg",
-   "https://kawasaki.ar/wp-content/uploads/2026/05/26ZR1100H_201GY1AFA2CG_A.jpg",
-   "https://kawasaki.ar/wp-content/uploads/2026/05/26ZR1100H_201GY1ARSB2CG_A.jpg"
-  ]
- },
- "pages": {}
+ "extra": {},
+ "pages": {
+  "kw-43787072": "https://kawasaki.ar/ninja-zx-6r/",
+  "kw-87894668": "https://kawasaki.ar/ninja-h2-sx-se/",
+  "kw-98823911": "https://kawasaki.ar/z-900/",
+  "kw-8b0a8e70": "https://kawasaki.ar/klx300f/",
+  "kw-538d919b": "https://kawasaki.ar/kx85wl/",
+  "kw-c873d8ad": "https://kawasaki.ar/kx450/",
+  "kw-4c516c04": "https://kawasaki.ar/ninja-zx-10-r/",
+  "kw-32933a0f": "https://kawasaki.ar/kx450x/",
+  "kw-f6f93295": "https://kawasaki.ar/kx65/",
+  "kw-61eef630": "https://kawasaki.ar/kx85/",
+  "kw-9b39b580": "https://kawasaki.ar/kle-500/",
+  "kw-e9333b93": "https://kawasaki.ar/ninja-zx-14-r/",
+  "kw-5ab54c8d": "https://kawasaki.ar/ninja-zx4-krt-abs/",
+  "kw-983a374b": "https://kawasaki.ar/klx300r/",
+  "kw-1dfce1e7": "https://kawasaki.ar/klr650/",
+  "kw-469ea2e4": "https://kawasaki.ar/versys-650/",
+  "kw-6cb1117d": "https://kawasaki.ar/versys-300/",
+  "kw-bc19a69d": "https://kawasaki.ar/ninja-1100-sx-zx1100/",
+  "kw-531c4b5b": "https://kawasaki.ar/vulcan-s/",
+  "kw-eeeb563d": "https://kawasaki.ar/ninja-650-abs/",
+  "kw-cd30bab9": "https://kawasaki.ar/z-500/",
+  "kw-9af90726": "https://kawasaki.ar/ninja-1000-sx-abs/",
+  "kw-20826c56": "https://kawasaki.ar/ninja-500/",
+  "kw-374f486a": "https://kawasaki.ar/kx250/",
+  "kw-50a33f5b": "https://kawasaki.ar/ninja-h2/",
+  "kw-727e523c": "https://kawasaki.ar/zh2/",
+  "kw-5105ca5d": "https://kawasaki.ar/kx250x/",
+  "honda-home": "https://motos.honda.com.ar/",
+  "honda-modelos": "https://motos.honda.com.ar/modelos"
+ }
 }
