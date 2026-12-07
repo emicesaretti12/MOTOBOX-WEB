@@ -674,7 +674,7 @@
     });
     hlBox.hidden = !hl.length;
 
-    $("[data-m-st-img]").src = cat.img;
+    $("[data-m-st-img]").src = "img/local-interior.jpg"; // foto real del showroom, no de otra moto
     const big = $("[data-m-st-big]");
     big.textContent = "";
     const sb = document.createElement("b");

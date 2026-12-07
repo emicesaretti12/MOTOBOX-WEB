@@ -823,3 +823,10 @@ body.s[data-page="usados"] { background: #fff; }
   .s-band--right .s-band-img { width: 64%; right: auto; object-position: center 62%; }
   .s-band--right::before { background: linear-gradient(270deg, #080809 0%, #080809 36%, rgba(8, 8, 9, 0.6) 46%, rgba(8, 8, 9, 0) 64%); }
 }
+
+/* Celular: en tarjetas destacadas el logo de marca chocaba con "Destacada" (la marca ya figura abajo) */
+@media (max-width: 760px) {
+  .s-card-badge + .s-card-logo { display: none; }
+  .s-mhero-logo { top: auto; bottom: 18px; height: 30px; }
+  .s-mhero-logo[data-sq] { height: 38px; }
+}
