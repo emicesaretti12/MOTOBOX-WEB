@@ -1,218 +1,80 @@
 {
- "raw/ig/alt0": {
-  "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/947923874_17919316836554202_4949646928606682723_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Njk0NzgyNTk2NjUyMzI0MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=IR3fkFXpedcQ7kNvwH8m6Va&_nc_oc=AdrLhXFh4veziDWBXZZO5lbj7fatxe8D-x7kivtcwsFv3j-qI21UcVQKP1SvcXK6Ho0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUxUwWquY27XtCGbhmI5YauFbcqFDxQqAWJXRXQYoZ5Vw&oe=6B1CC3EA",
-  "file": "raw/ig/alt0.jpg",
-  "bytes": 492000,
-  "ct": "image/jpeg"
+ "raw/logos/alt0": {
+  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/marcas/honda.svg",
+  "file": "raw/logos/alt0.svg",
+  "bytes": 4030,
+  "ct": "image/svg+xml"
  },
- "raw/ig/alt1": {
-  "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/937543459_17918294568554202_4483072887379866238_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTE1NDI0NTM2MTEzMDY4MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=rGlMaMAQ7kYQ7kNvwHfMmtP&_nc_oc=AdoV1jHdUhkkr0lHz0F1hc0tpUmgKTpZRrnjN0gbvDjDiHdTqTuiThnhYGRGQjU1DMw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU7ji7X7a3NwMwlC49VbejG_9BAOLsSRI7XpXTdKXcBUg&oe=6B1CA3B0",
-  "file": "raw/ig/alt1.jpg",
-  "bytes": 265287,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt2": {
-  "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/914352773_17917018914554202_3032206799503253831_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDEwMjM2NDIxODM3NzY2Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=-vzV9VpAOxsQ7kNvwHDhBx_&_nc_oc=Adry3OJkZO_JcYalush8jfTJRqHbwPgED1uxMvLRz9GoLkC3ZBDMKORGFhFVS181wH8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVXdKqaDH3R_6bv96TJwipYPZebGhGk5mzZPIGxsPYLbQ&oe=6B1CB468",
-  "file": "raw/ig/alt2.jpg",
-  "bytes": 232208,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt3": {
-  "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/912150111_17916562164554202_3535148284484804933_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTgwMTI1MzQxNTYwNjU4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=B84B4-Ju_ksQ7kNvwFxnv7Z&_nc_oc=Adr2mf70ygxqiVmqt0O0_UmlN8TnDC4SvdK1YY6XWhkGJhfOTPIt2WWvl7mZ2HQsdXk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUPpDJpGe--84caxloQVxaX3O3vYD7eOvT-Z5GOwVnDtw&oe=6B1CB33B",
-  "file": "raw/ig/alt3.jpg",
-  "bytes": 286544,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt4": {
-  "url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/833083322_17909255565554202_8463527935600911232_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMjMyNTExMjU1MjIyMDQ5NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=IGBT0Iv5IVEQ7kNvwFEaf8t&_nc_oc=AdoIxpyhezKP6ZEXCdee5dhMI90_3MvwnA_wk0jmqT_B7anZLZrjuBn02jh4nAFzIl4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVntgHzhdxt5ScPkxy5mQn6Ay5JobvTv_eIddQnevQbDQ&oe=6B1CA95C",
-  "file": "raw/ig/alt4.jpg",
-  "bytes": 435675,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt5": {
-  "url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/825323713_17908037604554202_6714283931158443287_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5Njk1ODM3MDg0NjAwMjkzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=bJ2Lt4yUBVkQ7kNvwHpliQu&_nc_oc=AdrS4guHU235WbVj22Qwo15OGbHphsg7-LdgbBC3W0MgFU7WZPgYFyGNEVCEvFoIGNk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUOVSq9fFnqnTKx4cJ3HZwSuESWytK9nvSxLDWFfc11og&oe=6B1C93D0",
-  "file": "raw/ig/alt5.jpg",
-  "bytes": 177778,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt6": {
-  "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/825323219_17907412653554202_1310505111225107092_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5NDIxNzcyNjk0ODExNjg3Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=OLyZnpaNqqgQ7kNvwE7QZlB&_nc_oc=Adq8wSv5qEAkr26ixvCdvp3gu7riDabDgyzZ88rDPO8LVUGZfJZDhOF2zcnyv8YBj44&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWMyAkgS6lwEYGrPD5pSErwVuqj91An8QFSwt2vX7Aniw&oe=6B1C9001",
-  "file": "raw/ig/alt6.jpg",
-  "bytes": 384762,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt7": {
-  "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/819897573_17906795061554202_5148219555205382934_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5MTQ0NzU1NDIwMTg2MjkzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=o-k5shtnmeEQ7kNvwGshjFa&_nc_oc=Adp19vju9Nvup-nbUxCJzmT_hd4T0CLPHD5J9YkTFWdeZKjhIGimy_3PBWVu_qUeOOk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW77IlLKzTeyZRlzI2GY5SZXJXD98zUaIPoFlslcITgMw&oe=6B1CBF66",
-  "file": "raw/ig/alt7.jpg",
-  "bytes": 160537,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt8": {
-  "url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/803465537_17904955596554202_2624094993972221661_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4MzI5MjQ0OTg0MTcwMDAzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=nJ1AIjbaE-cQ7kNvwHKvkI6&_nc_oc=Ado4HEKwr4DMm5FSesAGiYQ0m3pP2bcsUuOLG4lMXk7Qr4SdZFPG1pDHokazW0h0zaY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUFPkW2C8ZfmcqWnLM1QR3MWsEEXXVpWpADUPeZjfdHkg&oe=6B1CAB46",
-  "file": "raw/ig/alt8.jpg",
-  "bytes": 310106,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt9": {
-  "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/632542139_17870133834554202_3617356716349904922_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=MzgzNjc5NTM2NjU3NDg0MzM3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=FJAmT7e4nD0Q7kNvwFDIqNa&_nc_oc=Adqb6QjrTU0mmXmxzKXLhKG8pXD3F1GHhtvgJNzZ_SrVjNIsAtyErGsF5fRmyPJ5zqg&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU50m_TQ20ff7_Ptt37fZoY8JXPtdAfYXcjBzXom2KuOg&oe=6B1C9824",
-  "file": "raw/ig/alt9.jpg",
-  "bytes": 275149,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt10": {
-  "url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/637271308_17870133768554202_4324675682520783481_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=MzgzNjc5NTE4NzE1OTI4OTQ3NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=WXO90AL4dv8Q7kNvwF-kWxw&_nc_oc=AdphQqq9Pyg7a647PQejZXTcyQwCqDE9AvpKwkdNxrBS_Pv2O9qU_ZRwscWXLhUVQJI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVa9xH-Oruh_EpJaKqntekNk7mlzPOiyXukMIbNVuhITQ&oe=6B1CB5D8",
-  "file": "raw/ig/alt10.jpg",
-  "bytes": 223567,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt11": {
-  "url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/638289695_17870133720554202_3703001920358310549_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzgzNjc5NTA4MjA1MDAyNzg1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=qX_Eq6NljrsQ7kNvwFlINam&_nc_oc=AdrMIPnHZTRh8fRXsEqODGeUjYOHdGrTUl1mf50l5JGw3o5AYX8f3FTNCrVlT_uZ5dE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWXizPUU-gDnN_X_I0ueunbWfJXl9xTHdorhk7pCOxX2A&oe=6B1CBB63",
-  "file": "raw/ig/alt11.jpg",
-  "bytes": 176090,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt12": {
-  "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/632829645_17870133642554202_3050467069002542330_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=MzgzNjc5NDk1MjQwNDA2MjE1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=vxTbaJr750wQ7kNvwG9i7TP&_nc_oc=AdrD7Ev6rfJAaQG-BnHWPRyStlKtg7QPKnwaeOuczM0AgvaqXNXXxL31cBfJmPP0Wk8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXD8jrPMvOXanN6XC1dNNY_VPjS2ZeCVCCKakhLagIpdw&oe=6B1CA80F",
-  "file": "raw/ig/alt12.jpg",
-  "bytes": 270071,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt13": {
-  "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/637214262_17870133585554202_8133927362251508377_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=MzgzNjc5NDcyNTU5MjkwNjA2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=E8tvD1eGuUkQ7kNvwHg6smW&_nc_oc=Ado8vSqJo5iWbS8Gx7z__FGOw81PS8ASSzSaHiqcS_aqfaXJHWNer37eM8LSjForri8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUjQ4EKQOYU4lDbMwA12DsmkAP298Wah6c01cn9C673Rg&oe=6B1CC25B",
-  "file": "raw/ig/alt13.jpg",
-  "bytes": 268833,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt14": {
-  "url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/633756221_17870115201554202_4707378853319728004_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=MzgzNjcyNTgzOTA5MDU2MDI2OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=D_ip81T6zzUQ7kNvwHVa1bS&_nc_oc=Adou_wNpa9jbM91zV6c2F18mTBSI7U4yhUR35FXpBmlqhWJoUJAjtNZOinLBJ7OlOAc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWgwYNM2_DULzzAXvP_f-YnqjTknTuy4sd3il8YwnHcDA&oe=6B1CA10A",
-  "file": "raw/ig/alt14.jpg",
-  "bytes": 258203,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt15": {
-  "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/625177446_17867218530554202_2286383266661949872_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=MzgyMTU3MjY0MzMwNTE4MzM2OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=UKdnEkhk92YQ7kNvwFZBJPb&_nc_oc=Ado_fpB9vWlUMkH0FBRNwQ9kE8rgjoLts50YvzhXTUcs1bF-qQnV2L4Ky_oTf5lVsN0&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVgIqHcyf0fwzLck7HVN8TMX-hcieeZYWHCRGF9qwJmvQ&oe=6B1CB977",
-  "file": "raw/ig/alt15.jpg",
-  "bytes": 266175,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt16": {
-  "url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/615570238_17865142773554202_517019160353802249_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=MzgxMDE3MTU4MDY2MDQ3MzI5NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=WhjBiP3FN10Q7kNvwF1B4qX&_nc_oc=AdoWV0Gs8nFkW2nzV0iAAQHxX-6rJ623uzPjdxIsypQuHItp1WNeMUIQ6LNJh5xVTjs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=opr5lLJH8I2JKmWkjuC9eA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVOV8ClQFFdtYBYgl-jqmH5MfpZZy5tu4F33zXwof0KBA&oe=6B1CAE1D",
-  "file": "raw/ig/alt16.jpg",
-  "bytes": 264145,
-  "ct": "image/jpeg"
- },
- "raw/ig/alt17": {
-  "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/601439693_17861768346554202_514751429308278145_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzc5MTA5NDE0NzU3MTQ0MTY5NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=ugclltD1Xu0Q7kNvwHkvo03&_nc_oc=AdpVAiIXjsTf4ZYjE13IcMfXwhlZL6KPQZlogrpXvcej5xw4NNZuYpb8D8le5IVk-yk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AEZPnVgEAAAA&_nc_gid=6Nzkv69_oKontimyoWSO2g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWZXFlFCr5uhI8tZ3_UIqod7LYV11Z2rkNenj3Xa4PNAA&oe=6B1CC280",
-  "file": "raw/ig/alt17.jpg",
-  "bytes": 254725,
-  "ct": "image/jpeg"
- },
- "raw/st/alt0": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/motos/1787875586959_WhatsApp_Image_2026-08-13_at_12_.webp",
-  "file": "raw/st/alt0.webp",
-  "bytes": 123528,
+ "raw/logos/alt1": {
+  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/marcas/cfmoto.webp",
+  "file": "raw/logos/alt1.webp",
+  "bytes": 14476,
   "ct": "image/webp"
  },
- "raw/st/alt1": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/motos/1787875592346_WhatsApp_Image_2026-07-05_at_5_1.webp",
-  "file": "raw/st/alt1.webp",
-  "bytes": 111586,
-  "ct": "image/webp"
+ "raw/logos/alt2": {
+  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/marcas/kove.svg",
+  "file": "raw/logos/alt2.svg",
+  "bytes": 2560,
+  "ct": "image/svg+xml"
  },
- "raw/st/alt2": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/motos/1787946738803_WhatsApp_Image_2026-04-20_at_11_.webp",
-  "file": "raw/st/alt2.webp",
-  "bytes": 151560,
-  "ct": "image/webp"
- },
- "raw/st/alt3": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/motos/1787948852996_WhatsApp_Image_2026-08-28_at_17_.webp",
-  "file": "raw/st/alt3.webp",
-  "bytes": 273412,
-  "ct": "image/webp"
- },
- "raw/st/alt4": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/motos/1787948863617_WhatsApp_Image_2026-08-28_at_17_.webp",
-  "file": "raw/st/alt4.webp",
-  "bytes": 271648,
-  "ct": "image/webp"
- },
- "raw/st/alt5": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/motos/1789080600516_WhatsApp_Image_2026-09-09_at_11_.webp",
-  "file": "raw/st/alt5.webp",
-  "bytes": 185872,
-  "ct": "image/webp"
- },
- "raw/st/alt6": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/motos/1789080645080_WhatsApp_Image_2026-09-09_at_11_.webp",
-  "file": "raw/st/alt6.webp",
-  "bytes": 185872,
-  "ct": "image/webp"
- },
- "raw/st/alt7": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/posters/1788810521491_WhatsApp_Image_2026-09-07_at_1_2.webp",
-  "file": "raw/st/alt7.webp",
-  "bytes": 40968,
-  "ct": "image/webp"
- },
- "raw/st/alt8": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/posters/1789082327556_WhatsApp_Image_2026-09-09_at_11_.webp",
-  "file": "raw/st/alt8.webp",
-  "bytes": 202898,
-  "ct": "image/webp"
- },
- "raw/st/alt9": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/posters/1789082354686_WhatsApp_Image_2026-09-09_at_11_.webp",
-  "file": "raw/st/alt9.webp",
-  "bytes": 178456,
-  "ct": "image/webp"
- },
- "raw/st/alt10": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/usados/1792619138888_1.webp",
-  "file": "raw/st/alt10.webp",
-  "bytes": 141006,
-  "ct": "image/webp"
- },
- "raw/st/alt11": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/usados/1792614238361_3.webp",
-  "file": "raw/st/alt11.webp",
-  "bytes": 188288,
-  "ct": "image/webp"
- },
- "raw/st/alt12": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/usados/1792613527718_8.webp",
-  "file": "raw/st/alt12.webp",
-  "bytes": 153398,
-  "ct": "image/webp"
- },
- "raw/st/alt13": {
-  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/usados/1792611627894_WhatsApp_Image_2026-10-21_at_16_.webp",
-  "file": "raw/st/alt13.webp",
-  "bytes": 170304,
-  "ct": "image/webp"
- },
- "raw/st/alt14": {
-  "url": "https://res.cloudinary.com/di9j6zwyz/image/upload/w_1600/v1789083192/WhatsApp_Image_2026-09-10_at_8.31.32_PM_d0pzl7.jpg",
-  "file": "raw/st/alt14.jpg",
-  "bytes": 228690,
+ "raw/logos/alt3": {
+  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/marcas/kawasaki.jpg",
+  "file": "raw/logos/alt3.jpg",
+  "bytes": 757187,
   "ct": "image/jpeg"
  },
- "raw/st/alt15": {
-  "url": "https://res.cloudinary.com/di9j6zwyz/image/upload/w_1600/v1789083273/WhatsApp_Image_2026-09-10_at_8.34.08_PM_ygfs6g.jpg",
-  "file": "raw/st/alt15.jpg",
-  "bytes": 489025,
-  "ct": "image/jpeg"
+ "raw/logos/alt4": {
+  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/marcas/bajaj-mark.svg",
+  "file": "raw/logos/alt4.svg",
+  "bytes": 14640,
+  "ct": "image/svg+xml"
  },
- "raw/st/alt16": {
-  "url": "https://res.cloudinary.com/di9j6zwyz/image/upload/w_1600/v1791326578/WhatsApp_Image_2026-10-06_at_7.37.04_PM_kvumvg.jpg",
-  "file": "raw/st/alt16.jpg",
-  "bytes": 286583,
-  "ct": "image/jpeg"
+ "raw/logos/alt5": {
+  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/marcas/benelli.svg",
+  "file": "raw/logos/alt5.svg",
+  "bytes": 81157,
+  "ct": "image/svg+xml"
  },
- "raw/st/alt17": {
-  "url": "https://res.cloudinary.com/di9j6zwyz/image/upload/w_1600/v1791326558/WhatsApp_Image_2026-10-06_at_7.37.05_PM_ih5jsw.jpg",
-  "file": "raw/st/alt17.jpg",
-  "bytes": 313133,
-  "ct": "image/jpeg"
+ "raw/logos/alt6": {
+  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/marcas/motomel.png",
+  "file": "raw/logos/alt6.png",
+  "bytes": 13722,
+  "ct": "image/png"
+ },
+ "raw/logos/alt7": {
+  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/marcas/keller.png",
+  "file": "raw/logos/alt7.png",
+  "bytes": 52498,
+  "ct": "image/png"
+ },
+ "raw/logos/alt8": {
+  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/marcas/gilera.png",
+  "file": "raw/logos/alt8.png",
+  "bytes": 11843,
+  "ct": "image/png"
+ },
+ "raw/logos/alt9": {
+  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/marcas/corven-logo.png",
+  "file": "raw/logos/alt9.png",
+  "bytes": 52919,
+  "ct": "image/png"
+ },
+ "raw/logos/alt10": {
+  "url": "https://szgencxcwhhjwonubika.supabase.co/storage/v1/object/public/motobox-public/marcas/kymco.png",
+  "file": "raw/logos/alt10.png",
+  "bytes": 31165,
+  "ct": "image/png"
+ },
+ "raw/logos/alt11": {
+  "url": "https://www.royalenfield.com/content/dam/royal-enfield/argentina/logos/logo.svg",
+  "file": "raw/logos/alt11.svg",
+  "bytes": 3533,
+  "ct": "image/svg+xml"
+ },
+ "raw/logos/alt12": {
+  "url": "https://res.cloudinary.com/di9j6zwyz/image/upload/f_auto,q_auto,h_120/v1788812911/MotoBox_horizontal_hcbbcy.jpg",
+  "file": "raw/logos/alt12.webp",
+  "bytes": 4852,
+  "ct": "image/webp"
  }
 }
