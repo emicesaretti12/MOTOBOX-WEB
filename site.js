@@ -65,9 +65,9 @@
   }
   const conUnidad = (v, u) => (/^\d+([.,]\d+)?$/.test(String(v || "").trim()) ? String(v).trim().replace(".", ",") + " " + u : oracion(v));
   const CATS = {
-    economica: { nombre: "Urbanas", uno: "Urbana", img: "img/cat-economicas.jpg", frase: "Ágil, económica y lista para el día a día." },
-    diario: { nombre: "Calle y ruta", uno: "Calle y ruta", img: "img/cat-diario.jpg", frase: "Más motor para ir más lejos, con estilo." },
-    viajar: { nombre: "On-Off", uno: "On-Off", img: "img/cat-viajar.jpg", frase: "Hecha para la ciudad y para el camino de tierra." },
+    economica: { nombre: "Urbanas", uno: "Urbana", img: "img/local-urbanas.jpg", frase: "Ágil, económica y lista para el día a día." },
+    diario: { nombre: "Calle y ruta", uno: "Calle y ruta", img: "img/local-calle.jpg", frase: "Más motor para ir más lejos, con estilo." },
+    viajar: { nombre: "On-Off", uno: "On-Off", img: "img/local-onoff.jpg", frase: "Hecha para la ciudad y para el camino de tierra." },
   };
   const precioTxt = (p) => { const n = Number(p); return n > 0 ? "$" + n.toLocaleString("es-AR", { maximumFractionDigits: 0 }) : ""; };
   const nombre = (m) => (m.marca + " " + m.modelo).trim();
@@ -485,7 +485,7 @@
         $("[data-promo-desc]", promo).textContent = P.subtitulo || "";
         $("[data-promo-btn-text]", promo).textContent = P.textoBoton || "Consultar por WhatsApp";
         $("[data-promo-btn]", promo).href = waUrl(P.mensajeWhatsApp || "Hola MotoBox! Vi la promo en la web.");
-        if (P.imagen && P.imagen !== "img/hero.jpg") {
+        if (P.imagen && P.imagen !== "img/local-financiala.jpg") {
           const prueba = new Image();
           prueba.onload = () => { if (prueba.naturalWidth >= 900) $("[data-promo-img]", promo).src = P.imagen; };
           prueba.src = P.imagen;

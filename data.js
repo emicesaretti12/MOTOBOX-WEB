@@ -142,7 +142,7 @@ async function fetchPromoFromCRM() {
     badge: c.poster_badge || '',
     titulo: c.poster_titulo || '',
     subtitulo: c.poster_subtitulo || '',
-    imagen: cleanUrl(c.poster_imagen_url) || 'img/hero.jpg',
+    imagen: cleanUrl(c.poster_imagen_url) || 'img/local-financiala.jpg',
     textoBoton: c.poster_boton_texto || 'Consultar por WhatsApp',
     mensajeWhatsApp: c.poster_whatsapp_msg || 'Hola Motobox!'
   };
@@ -184,7 +184,7 @@ const STATIC_PROMO = {
   badge: "Oportunidad Exclusiva 0KM",
   titulo: "Subite a tu moto 0km hoy con Casco y Patente 100% Bonificados",
   subtitulo: "Válido en nuestro Showroom de Santa Rosa 4227 para todas las marcas oficiales en stock físico.",
-  imagen: "img/hero.jpg",
+  imagen: "img/local-financiala.jpg",
   textoBoton: "Aprovechar Promo por WhatsApp",
   mensajeWhatsApp: "Hola Motobox! Quiero aprovechar la promoción de Casco y Patente Bonificados que vi en la web."
 };
@@ -228,9 +228,9 @@ const SORTEO_CONFIG = {
 
 // --- Categorías ---
 const categoriasInfo = [
-  { slug: "economica", nombre: "Urbana", descripcion: "Bajo consumo, agilidad y repuestos económicos.", imagen: "img/cat-economicas.jpg", badge: "Consumo 2L/100km" },
-  { slug: "diario", nombre: "Touring", descripcion: "Potencia superior, refrigeración líquida y diseño deportivo.", imagen: "img/cat-diario.jpg", badge: "Hasta 24.5 HP" },
-  { slug: "viajar", nombre: "On-Off", descripcion: "Suspensión de largo recorrido y robustez off-road.", imagen: "img/cat-viajar.jpg", badge: "Todo Terreno" }
+  { slug: "economica", nombre: "Urbana", descripcion: "Bajo consumo, agilidad y repuestos económicos.", imagen: "img/local-urbanas.jpg", badge: "Consumo 2L/100km" },
+  { slug: "diario", nombre: "Touring", descripcion: "Potencia superior, refrigeración líquida y diseño deportivo.", imagen: "img/local-calle.jpg", badge: "Hasta 24.5 HP" },
+  { slug: "viajar", nombre: "On-Off", descripcion: "Suspensión de largo recorrido y robustez off-road.", imagen: "img/local-onoff.jpg", badge: "Todo Terreno" }
 ];
 
 // --- Global variables (populated async) ---
