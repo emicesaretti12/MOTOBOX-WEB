@@ -633,12 +633,19 @@
   // =========================================================================
   function initMoto() {
     const id = new URLSearchParams(location.search).get("id");
-    cargarDatos().then(() => {
+    let pintada = false;
+    const intentar = () => {
+      if (pintada) return true;
       const lista = listaMotos();
       const m = lista.find((x) => String(x.id) === String(id));
-      if (!m) { $("[data-moto-missing]").hidden = false; $("[data-moto]").hidden = true; return; }
+      if (!m) return false;
+      pintada = true;
       pintarFicha(m, lista);
-    });
+      return true;
+    };
+    const listo = cargarDatos();
+    // Con el catálogo en caché la ficha se pinta en el acto (antes del primer cuadro), sin esperar al CRM.
+    if (!intentar()) listo.then(() => { if (!intentar()) { $("[data-moto-missing]").hidden = false; $("[data-moto]").hidden = true; } });
   }
 
   function pintarFicha(m, lista) {
