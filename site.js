@@ -217,7 +217,7 @@
   let datosListos = null;
   function cargarDatos() {
     if (datosListos) return datosListos;
-    const espera = new Promise((r) => setTimeout(r, 7000));
+    const espera = new Promise((r) => setTimeout(r, 12000));
     const crm = typeof initDataFromCRM === "function" ? initDataFromCRM().catch(() => {}) : Promise.resolve();
     datosListos = Promise.race([crm, espera]).then(() => listaMotos());
     return datosListos;

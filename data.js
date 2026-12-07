@@ -149,35 +149,8 @@ async function fetchPromoFromCRM() {
 }
 
 // --- Fallback static data ---
-const STATIC_MOTOS = [
-  {
-    id: 1, marca: "Keller", modelo: "Crono Classic 110", categoria: "economica",
-    categoriaLabel: "Urbana", estado: "0km Nueva", imagen: "img/motos/keller-110.jpg",
-    imagenes: ["img/motos/keller-110.jpg"], disponible: true, cilindrada: "110 cc",
-    consumo: "2.1 L / 100km", potencia: "7.0 HP", frenos: "Disco delantero / Tambor",
-    tanque: "4.0 Litros", arranque: "Eléctrico y a pedal", destacada: true,
-    badge: "Más Vendida", tagline: "La reina del ahorro urbano, agilidad y mínimo costo operativo.",
-    usosRecomendados: ["trabajo", "ciudad"], perfilComprador: "Ideal para delivery y movilidad diaria."
-  },
-  {
-    id: 4, marca: "Bajaj", modelo: "Rouser NS 200", categoria: "diario",
-    categoriaLabel: "Naked Sport & Ciudad", estado: "0km Nueva", imagen: "img/motos/bajaj-ns200.jpg",
-    imagenes: ["img/motos/bajaj-ns200.jpg"], disponible: true, cilindrada: "199.5 cc",
-    consumo: "3.2 L / 100km", potencia: "24.5 HP", frenos: "Disco lobulado del/tras",
-    tanque: "12 Litros", arranque: "Eléctrico", destacada: true,
-    badge: "Líder Deportiva", tagline: "Potencia pura de 24.5 HP y diseño agresivo.",
-    usosRecomendados: ["ciudad", "estilo"], perfilComprador: "Aceleración deportiva y presencia."
-  },
-  {
-    id: 5, marca: "Honda", modelo: "XR 250 Tornado", categoria: "viajar",
-    categoriaLabel: "On-Off", estado: "0km Nueva", imagen: "img/motos/honda-tornado.jpg",
-    imagenes: ["img/motos/honda-tornado.jpg"], disponible: true, cilindrada: "249 cc",
-    consumo: "3.4 L / 100km", potencia: "23.3 HP DOHC", frenos: "Disco delantero / Tambor",
-    tanque: "11.5 Litros", arranque: "Eléctrico", destacada: true,
-    badge: "Mito de la Ruta", tagline: "Indestructible. Las sierras de Córdoba son tuyas.",
-    usosRecomendados: ["viajar", "aventura"], perfilComprador: "Confiabilidad legendaria."
-  }
-];
+// Sin catálogo de respaldo: nunca mostramos motos ni fotos que no sean del CRM.
+const STATIC_MOTOS = [];
 
 const STATIC_PROMO = {
   activo: true,
@@ -250,6 +223,8 @@ async function initDataFromCRM() {
   if (crmMotos && crmMotos.length > 0) {
     motos = crmMotos;
     console.log(`[MotoBox] ✅ ${crmMotos.length} motos cargadas desde CRM`);
+    // Si la página ya se pintó (CRM lento), avisamos para que se vuelva a pintar con los datos reales.
+    document.dispatchEvent(new CustomEvent('motobox:motos-updated', { detail: motos }));
   } else {
     console.log('[MotoBox] ⚠️ Usando catálogo estático (fallback)');
   }
