@@ -227,6 +227,10 @@
   // =========================================================================
   // TARJETA DE MODELO
   // =========================================================================
+  function miniatura(url) {
+    return typeof url === "string" ? url.replace(/(\/motos\/png\/[0-9a-f-]{36})-p1\.png$/, "$1-t1.png") : url;
+  }
+
   function tarjeta(m, i) {
     const card = document.createElement("article");
     card.className = "s-card";
@@ -249,11 +253,17 @@
     const marca = marcaDe(m.marca);
     if (marca) media.appendChild(logoImg(marca, "s-card-logo"));
     const img = document.createElement("img");
-    img.src = m.imagen;
+    // Tarjetas: versión liviana de 640 px (la ficha usa la foto completa). Si no existe, cae a la original.
+    const mini = miniatura(m.imagen);
+    img.src = mini;
     img.alt = nombre(m);
     img.loading = "lazy";
     img.decoding = "async";
-    img.addEventListener("error", () => { img.style.visibility = "hidden"; }, { once: true });
+    img.addEventListener("error", function fallo() {
+      if (img.src !== m.imagen && mini !== m.imagen) { img.src = m.imagen; return; }
+      img.style.visibility = "hidden";
+      img.removeEventListener("error", fallo);
+    });
     media.appendChild(img);
 
     const label = document.createElement("span");

@@ -816,3 +816,10 @@ body.s[data-page="usados"] { background: #fff; }
   .s-logos img[data-sq] { max-height: 50px; }
   .s-card-media .s-card-logo[data-sq] { height: 20px; }
 }
+
+/* Franja Financiala con foto propia (4:3): en escritorio la foto ocupa la mitad izquierda para que se vea la moto entera */
+@media (min-width: 761px) {
+  .s-band--right { background: #080809; }
+  .s-band--right .s-band-img { width: 64%; right: auto; object-position: center 62%; }
+  .s-band--right::before { background: linear-gradient(270deg, #080809 0%, #080809 36%, rgba(8, 8, 9, 0.6) 46%, rgba(8, 8, 9, 0) 64%); }
+}
