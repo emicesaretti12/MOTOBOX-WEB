@@ -14,6 +14,6 @@ jobs:
       - run: |
           git config user.name "motobox-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add -A raw pages || true
+          git add -A raw pages rest || true
           git commit -m "descarga $(date -u +%FT%TZ)" || echo "sin cambios"
           git push
