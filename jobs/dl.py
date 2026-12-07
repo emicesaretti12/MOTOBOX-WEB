@@ -42,7 +42,10 @@ with cf.ThreadPoolExecutor(12) as ex:
 os.makedirs("rest", exist_ok=True)
 for name, path in cfg.get("rest", {}).items():
     req = urllib.request.Request(S + "/rest/v1/" + path, headers={"apikey": K, "Authorization": "Bearer " + K})
-    open(f"rest/{name}.json", "wb").write(urllib.request.urlopen(req, timeout=60).read())
+    try:
+        open(f"rest/{name}.json", "wb").write(urllib.request.urlopen(req, timeout=60).read())
+    except Exception as e:
+        open(f"rest/{name}.err", "w").write(str(e))
 os.makedirs("pages", exist_ok=True)
 for name, url in cfg.get("pages", {}).items():
     try:
