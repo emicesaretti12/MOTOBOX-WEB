@@ -885,3 +885,6 @@ body.s[data-page="usados"] { background: #fff; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
   .s-card-media img:not(.s-card-logo) { transition: none; }
 }
+
+/* El atributo hidden siempre gana (había botones con display propio que lo ignoraban) */
+[hidden] { display: none !important; }

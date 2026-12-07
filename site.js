@@ -622,9 +622,30 @@
       more.hidden = lista.length <= estado.n;
       reveal(grid);
     });
+    // Carga infinita: al acercarse al final se suma la siguiente tanda sola (el botón queda por accesibilidad)
+    if (more) {
+      let pendiente = false;
+      const revisar = () => {
+        pendiente = false;
+        if (!more.hidden && more.getBoundingClientRect().top < innerHeight + 700) more.click();
+      };
+      addEventListener("scroll", () => { if (!pendiente) { pendiente = true; requestAnimationFrame(revisar); } }, { passive: true });
+    }
     let timer = 0;
     if (q) q.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => { estado.q = q.value.trim(); estado.n = PASO; syncUrl(); pintar(); }, 160); });
-    cargarDatos().then(() => { pintarChips(); pintar(); });
+    // Volver desde una ficha: se recupera cuántas motos había cargadas y dónde estabas, como en una app
+    const CLAVE = "mb:cat:" + location.search;
+    let volver = null;
+    try { volver = JSON.parse(sessionStorage.getItem(CLAVE) || "null"); } catch (e) { /* sin storage */ }
+    if (volver && volver.n > estado.n) estado.n = volver.n;
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    addEventListener("pagehide", () => {
+      try { sessionStorage.setItem("mb:cat:" + location.search, JSON.stringify({ n: estado.n, y: Math.round(scrollY) })); } catch (e) { /* sin storage */ }
+    });
+    cargarDatos().then(() => {
+      pintarChips(); pintar();
+      if (volver && volver.y) requestAnimationFrame(() => scrollTo(0, volver.y));
+    });
     document.addEventListener("motobox:motos-updated", () => { pintarChips(); pintar(); });
   }
 
