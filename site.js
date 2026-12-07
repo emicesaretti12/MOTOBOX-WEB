@@ -227,6 +227,24 @@
   // =========================================================================
   // TARJETA DE MODELO
   // =========================================================================
+  // Transiciones entre páginas: al mostrar una página, se limpian nombres de una navegación anterior
+  // (volver con el botón atrás) y, si la foto de destino no está lista, se usa el fundido simple.
+  window.addEventListener("pagereveal", (e) => {
+    const h = document.querySelector(".s-mhero img:not(.s-mhero-logo)");
+    if (e.viewTransition && h && h.style.viewTransitionName && !(h.complete && h.naturalWidth)) h.style.viewTransitionName = "";
+    const limpiar = () => document.querySelectorAll("[data-vt-foto]").forEach((el) => { el.style.viewTransitionName = ""; el.removeAttribute("data-vt-foto"); });
+    if (e.viewTransition) {
+      e.viewTransition.ready.catch(() => {});
+      e.viewTransition.finished.then(limpiar, limpiar);
+    } else limpiar();
+  });
+  window.addEventListener("pageswap", (e) => {
+    // Si se navega a otra cosa que no es la ficha tocada, que no quede una foto con nombre
+    if (!e.viewTransition) return;
+    const destino = e.activation && e.activation.entry && e.activation.entry.url;
+    if (destino && !/moto\.html/.test(destino)) document.querySelectorAll("[data-vt-foto]").forEach((el) => { el.style.viewTransitionName = ""; });
+  });
+
   function miniatura(url) {
     return typeof url === "string" ? url.replace(/(\/motos\/png\/[0-9a-f-]{36})-p1\.png$/, "$1-t1.png") : url;
   }
@@ -259,10 +277,18 @@
     img.alt = nombre(m);
     img.loading = "lazy";
     img.decoding = "async";
+    img.addEventListener("load", () => img.classList.add("is-loaded"));
     img.addEventListener("error", function fallo() {
       if (img.src !== m.imagen && mini !== m.imagen) { img.src = m.imagen; return; }
       img.style.visibility = "hidden";
       img.removeEventListener("error", fallo);
+    });
+    // Al tocar la tarjeta, la foto "viaja" hasta la ficha (transición entre páginas)
+    link.addEventListener("click", () => {
+      document.querySelectorAll("img").forEach((el) => { if (el.style.viewTransitionName) el.style.viewTransitionName = ""; el.removeAttribute("data-vt-foto"); });
+      img.style.viewTransitionName = "moto-foto";
+      img.setAttribute("data-vt-foto", "");
+      try { sessionStorage.setItem("mb:vt", JSON.stringify({ id: String(m.id), src: img.currentSrc || img.src })); } catch (e) { /* sin storage */ }
     });
     media.appendChild(img);
 
@@ -636,7 +662,22 @@
       hero.classList.add("is-ready");
     };
     img.onerror = () => hero.classList.add("is-ready");
-    img.src = m.imagen;
+    // Primero la versión liviana (ya está en caché si venís del catálogo) y después la completa.
+    let vt = null;
+    try { vt = JSON.parse(sessionStorage.getItem("mb:vt") || "null"); sessionStorage.removeItem("mb:vt"); } catch (e) { /* sin storage */ }
+    if (vt && vt.id === String(m.id)) {
+      img.style.viewTransitionName = "moto-foto";
+      hero.classList.add("is-vt", "is-ready");
+    }
+    const mini = miniatura(m.imagen);
+    if (mini !== m.imagen) {
+      img.src = mini;
+      const full = new Image();
+      full.src = m.imagen;
+      (full.decode ? full.decode() : Promise.resolve()).then(() => { img.src = m.imagen; }).catch(() => {});
+    } else {
+      img.src = m.imagen;
+    }
 
     $("[data-m-crumb]").textContent = n;
     const cl = $("[data-m-cat-link]");

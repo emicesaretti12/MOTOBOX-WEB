@@ -89,10 +89,17 @@ const fmtConsumo = (v) => {
 };
 
 // --- Fetch motos from CRM ---
+// Solo las columnas que usa la web (antes se bajaba todo, ~250 KB, en cada página).
+const MOTO_COLS = 'id,marca,modelo,anio,precio,estado,imagen_url,imagenes,cilindrada,potencia,consumo,frenos,tanque,arranque,tagline,categoria,destacada,visible_web,color,created_at';
+async function fetchRawMotos() {
+  const data = await supabaseFetch('inventario_motos', `select=${MOTO_COLS}&visible_web=eq.true&order=created_at.desc`);
+  return data && data.length ? data : null;
+}
 async function fetchMotosFromCRM() {
-  // Direct select with order, filtering performed in JS for 100% resilience across all schema versions
-  let data = await supabaseFetch('inventario_motos', 'select=*&order=created_at.desc');
-  if (!data || data.length === 0) return null;
+  const data = await fetchRawMotos();
+  return data ? mapMotos(data) : null;
+}
+function mapMotos(data) {
 
   // Filter visible & available motos, sort featured first
   const visibleList = data
@@ -214,29 +221,42 @@ let PROMO_CRM = STATIC_PROMO;
  * Initialize data from CRM and activate Realtime sync.
  * Called by app.js before rendering.
  */
+// Caché local del catálogo (stale-while-revalidate): la página se pinta al instante con lo último
+// que vio este navegador y, en paralelo, se pide al CRM lo actual; si cambió, se repinta.
+const CACHE_KEY = 'mb:catalogo:v2';
+function leerCache() {
+  try {
+    const c = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
+    if (c && Array.isArray(c.rows) && c.rows.length && Date.now() - c.t < 7 * 864e5) return c;
+  } catch (e) { /* sin storage */ }
+  return null;
+}
+function guardarCache(rows, promo) {
+  try { localStorage.setItem(CACHE_KEY, JSON.stringify({ t: Date.now(), rows, promo })); } catch (e) { /* lleno o bloqueado */ }
+}
+
 async function initDataFromCRM() {
-  const [crmMotos, crmPromo] = await Promise.all([
-    fetchMotosFromCRM(),
-    fetchPromoFromCRM()
-  ]);
-
-  if (crmMotos && crmMotos.length > 0) {
-    motos = crmMotos;
-    console.log(`[MotoBox] ✅ ${crmMotos.length} motos cargadas desde CRM`);
-    // Si la página ya se pintó (CRM lento), avisamos para que se vuelva a pintar con los datos reales.
-    document.dispatchEvent(new CustomEvent('motobox:motos-updated', { detail: motos }));
-  } else {
-    console.log('[MotoBox] ⚠️ Usando catálogo estático (fallback)');
+  const cache = leerCache();
+  if (cache) {
+    motos = mapMotos(cache.rows);
+    if (cache.promo) PROMO_CRM = cache.promo;
   }
-
-  if (crmPromo) {
-    PROMO_CRM = crmPromo;
-    console.log('[MotoBox] ✅ Poster cargado desde CRM');
-  } else {
-    console.log('[MotoBox] ⚠️ Usando poster estático (fallback)');
-  }
-
-  setupRealtimeSubscriptions();
+  const fresco = Promise.all([fetchRawMotos(), fetchPromoFromCRM()]).then(([rows, crmPromo]) => {
+    const cambioMotos = rows && (!cache || JSON.stringify(rows) !== JSON.stringify(cache.rows));
+    const cambioPromo = crmPromo && (!cache || JSON.stringify(crmPromo) !== JSON.stringify(cache.promo));
+    if (rows) {
+      motos = mapMotos(rows);
+      console.log(`[MotoBox] ✅ ${rows.length} motos cargadas desde CRM`);
+    }
+    if (crmPromo) PROMO_CRM = crmPromo;
+    if (rows) guardarCache(rows, crmPromo || (cache && cache.promo) || null);
+    // Si la página ya se pintó (con caché o porque el CRM tardó), se vuelve a pintar con lo real.
+    if (cambioMotos) document.dispatchEvent(new CustomEvent('motobox:motos-updated', { detail: motos }));
+    if (cambioPromo && cache) document.dispatchEvent(new CustomEvent('motobox:promo-updated', { detail: PROMO_CRM }));
+    setupRealtimeSubscriptions();
+  });
+  if (cache) { fresco.catch(() => {}); return; }
+  await fresco;
 }
 
 /**

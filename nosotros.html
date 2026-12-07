@@ -18,6 +18,11 @@
   <link rel="preload" href="vendor/fonts/gantari-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="rifa.css">
   <link rel="stylesheet" href="site.css">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="MotoBox">
+  <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/sorteo*","/mis-numeros*"]}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="s" data-page="nosotros">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -35,6 +40,8 @@
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
   <symbol id="i-grid" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.5 12.6V4.5a1 1 0 0 1 1-1h8.1l7.9 7.9a1.4 1.4 0 0 1 0 2l-6.1 6.1a1.4 1.4 0 0 1-2 0z"/><circle cx="8.3" cy="8.3" r="1.6" fill="currentColor"/></symbol>
 </svg>
   <a class="s-skip" href="#contenido">Saltar al contenido</a>
   <div class="s-top">
@@ -192,10 +199,13 @@
   </footer>
   <a class="s-fab" href="https://wa.me/5493516312930?text=Hola%20MotoBox%21%20Quiero%20consultar%20por%20una%20moto." target="_blank" rel="noopener" aria-label="Consultar por WhatsApp"><svg width="24" height="24" aria-hidden="true"><use href="#i-wa"/></svg>Consultanos</a>
 
-  <div class="s-bar">
-    <a class="s-btn s-btn--dark" href="catalogo.html"><svg width="18" height="18" aria-hidden="true"><use href="#i-grid"/></svg>Ver modelos</a>
-    <a class="s-btn s-btn--wa" href="https://wa.me/5493516312930?text=Hola%20MotoBox%21%20Quiero%20consultar%20por%20una%20moto." target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
-  </div>
+  <nav class="s-bar s-tabbar" aria-label="Accesos rápidos">
+    <a href="index.html"><svg width="24" height="24" aria-hidden="true"><use href="#i-home"/></svg><span>Inicio</span></a>
+    <a href="catalogo.html"><svg width="24" height="24" aria-hidden="true"><use href="#i-grid"/></svg><span>Modelos</span></a>
+    <a href="usados.html"><svg width="24" height="24" aria-hidden="true"><use href="#i-tag"/></svg><span>Usados</span></a>
+    <a href="contacto.html"><svg width="24" height="24" aria-hidden="true"><use href="#i-pin"/></svg><span>Visitanos</span></a>
+    <a class="s-tab-wa" href="https://wa.me/5493516312930?text=Hola%20MotoBox%21%20Quiero%20consultar%20por%20una%20moto." target="_blank" rel="noopener"><svg width="24" height="24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+  </nav>
 
   <script src="vendor/supabase.min.js"></script>
   <script src="data.js"></script>
