@@ -830,3 +830,4 @@ body.s[data-page="usados"] { background: #fff; }
   .s-mhero-logo { top: auto; bottom: 18px; height: 30px; }
   .s-mhero-logo[data-sq] { height: 38px; }
 }
+.s-section-head + .s-why { margin-top: clamp(28px, 4vw, 48px); }
