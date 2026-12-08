@@ -25,6 +25,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="MotoBox">
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/sorteo*","/mis-numeros*"]}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
+  <script src="carga.js"></script>
 </head>
 <body class="s" data-page="home">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -104,13 +105,22 @@
   </div>
 
   <main id="contenido">
+    <!-- Pantalla de carga (solo con html.con-carga, ver carga.js) -->
+    <div class="s-carga" data-carga role="status">
+      <span class="s-sr">Cargando MotoBox</span>
+      <img src="https://res.cloudinary.com/di9j6zwyz/image/upload/f_auto,q_auto,h_120/v1788812911/MotoBox_horizontal_hcbbcy.jpg" alt="" width="186" height="62">
+      <div class="s-carga-num" aria-hidden="true"><span data-carga-num>0</span><small>%</small></div>
+      <div class="s-carga-barra" aria-hidden="true"><i data-carga-barra></i></div>
+      <p aria-hidden="true">Preparando el showroom</p>
+    </div>
+
     <!-- Video principal -->
     <section class="s-hero is-paused" data-hero aria-labelledby="hero-t">
-      <video class="s-hero-media" autoplay muted loop playsinline preload="metadata" poster="img/hero-video.jpg">
-        <source src="video/hero.mp4" type="video/mp4" media="(min-width: 701px), (orientation: landscape)">
+      <video class="s-hero-media" autoplay muted loop playsinline preload="auto" poster="img/hero-video.jpg">
+        <source src="video/hero.mp4" type="video/mp4" media="(orientation: landscape)">
         <source src="video/hero-movil.mp4" type="video/mp4">
       </video>
-      <div class="s-wrap s-hero-body">
+      <div class="s-wrap s-hero-body"><div class="s-hero-card">
         <span class="s-hero-chip"><span class="s-dot" aria-hidden="true"></span>Multimarca · Córdoba</span>
         <h1 id="hero-t"><span class="s-line"><span style="--d:120ms">Tu próxima moto,</span></span><span class="s-line"><span style="--d:210ms"><b>más cerca.</b></span></span></h1>
         <p data-enter style="--d:380ms">12 marcas oficiales, stock real en el showroom y financiación con Tarjeta Naranja, todas las tarjetas o tu DNI.</p>
@@ -118,7 +128,7 @@
           <a class="s-btn s-btn--red" href="catalogo.html">Ver modelos<svg width="18" height="18" class="s-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="s-btn s-btn--glass" href="https://wa.me/5493516312930?text=Hola%20MotoBox%21%20Quiero%20financiar%20mi%20moto%200km." target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg>Financiala</a>
         </div>
-      </div>
+      </div></div>
       <div class="s-vctl">
         <button type="button" class="s-vbtn" data-v-play aria-label="Pausar o reproducir el video"><svg width="18" height="18" class="i-pause" aria-hidden="true"><use href="#i-pause"/></svg><svg width="18" height="18" class="i-play" aria-hidden="true"><use href="#i-play"/></svg></button>
         <button type="button" class="s-vbtn" data-v-sound aria-label="Activar sonido"><svg width="18" height="18" class="i-mute" aria-hidden="true"><use href="#i-mute"/></svg><svg width="18" height="18" class="i-sound" aria-hidden="true"><use href="#i-sound"/></svg></button>

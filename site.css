@@ -888,3 +888,56 @@ body.s[data-page="usados"] { background: #fff; }
 
 /* El atributo hidden siempre gana (había botones con display propio que lo ignoraban) */
 [hidden] { display: none !important; }
+
+/* =========================================================================
+   PORTADA CON EL VIDEO COMPLETO
+   El video trae sus propios textos: no se recorta y el título de la web va en una
+   tarjeta arriba a la derecha (compu) o debajo del video (celular, versión vertical).
+   ========================================================================= */
+@media (orientation: landscape) and (min-width: 761px) {
+  .s-hero::before { background: linear-gradient(180deg, rgba(8, 8, 9, 0) 74%, rgba(8, 8, 9, 0.45) 100%); }
+  /* La tarjeta queda entre el logo del video (arriba a la derecha) y sus textos (abajo a la izquierda). */
+  .s-hero-body { position: absolute; left: 0; right: 0; top: 21%; bottom: 36%; display: flex; align-items: center; justify-content: flex-end; padding-bottom: 0; }
+  .s-hero-card {
+    width: min(480px, 40vw); padding: 24px 26px 26px; border-radius: 22px;
+    background: rgba(10, 10, 12, 0.6); -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12), 0 24px 60px rgba(0, 0, 0, 0.35);
+  }
+  .s-hero-card .s-hero-chip { font-size: 11px; padding: 6px 12px; }
+  .s-hero-card h1 { margin-top: 16px; font-size: clamp(34px, min(3.3vw, 6.2vh), 50px); line-height: 0.95; }
+  .s-hero-card p { margin-top: 14px; font-size: 15px; max-width: none; }
+  .s-hero-card .s-hero-cta { margin-top: 20px; }
+}
+@media (orientation: landscape) and (min-width: 761px) and (max-height: 860px) {
+  .s-hero-card p { display: none; }
+}
+/* Vertical: el video ocupa la parte de arriba; el texto va abajo, sobre el fondo oscuro del mismo video. */
+@media (orientation: portrait) {
+  /* El video vertical va arriba a su tamaño (sin recorte) y el texto empieza siempre debajo de la franja del video. */
+  .s-hero { height: auto; max-height: none; min-height: calc(100svh - var(--header-h) - var(--bar-h, 0px)); }
+  .s-hero-media { inset: 0 0 auto 0; height: auto; aspect-ratio: 720 / 1280; object-position: 50% 0%; }
+  .s-hero-body { padding-top: calc(72.7vw + 18px); }
+  .s-hero::before { background: linear-gradient(180deg, rgba(8, 8, 9, 0) 0, rgba(8, 8, 9, 0) 72.7vw, rgba(8, 8, 9, 0.6) calc(72.7vw + 120px), rgba(8, 8, 9, 0.92) 100%); }
+}
+
+/* =========================================================================
+   PANTALLA DE CARGA (solo la primera vez por visita, ver carga.js)
+   ========================================================================= */
+.s-carga { display: none; }
+.con-carga:not(.carga-lista), .con-carga:not(.carga-lista) body { overflow: hidden; }
+.con-carga .s-carga {
+  position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+  background: #fff; color: var(--ink);
+  /* Respaldo: si algo falla, a los 12 s se va sola y la página queda usable. */
+  animation: s-carga-fuera 400ms ease 12s forwards;
+}
+.s-carga img { width: 186px; height: auto; }
+.s-carga-num { margin-top: 10px; font-size: clamp(64px, 13vw, 128px); font-weight: 900; line-height: 1; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
+.s-carga-num small { font-size: 0.36em; font-weight: 800; letter-spacing: 0; margin-left: 4px; color: var(--red); }
+.s-carga-barra { width: min(320px, 72vw); height: 3px; border-radius: 3px; background: #eceef1; overflow: hidden; }
+.s-carga-barra i { display: block; height: 100%; background: var(--red); transform-origin: left; transform: scaleX(0); }
+.s-carga p { font-size: 12px; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; color: #8b8f98; }
+.carga-lista .s-carga { opacity: 0; visibility: hidden; transition: opacity 500ms var(--ease-out), visibility 0s linear 500ms; }
+@keyframes s-carga-fuera { to { opacity: 0; visibility: hidden; } }
+/* Mientras carga, las animaciones de entrada de la portada esperan. */
+.con-carga:not(.carga-lista) .s-hero *, .con-carga:not(.carga-lista) .s-hero-media { animation-play-state: paused !important; }

@@ -473,6 +473,64 @@
     return dest.concat(resto).slice(0, 12);
   }
 
+  // =========================================================================
+  // PANTALLA DE CARGA DE LA PORTADA
+  // Espera a que el video pueda reproducirse de corrido (no hace falta bajarlo entero) y a las fuentes,
+  // muestra el porcentaje real y recién ahí entra: el video arranca de cero y las animaciones juntas.
+  // =========================================================================
+  function initCarga() {
+    const html = document.documentElement;
+    const caja = $("[data-carga]");
+    // Con movimiento reducido el video no arranca solo: no hay nada que esperar.
+    if (!html.classList.contains("con-carga") || !caja || reduceMotion.matches) { html.classList.remove("con-carga"); return; }
+    const num = $("[data-carga-num]", caja);
+    const barra = $("[data-carga-barra]", caja);
+    const video = $("[data-hero] video");
+    const inicio = performance.now();
+    const MINIMO = 700, MAXIMO = 7000; // ms: no parpadea en conexiones rápidas ni deja esperando en las lentas
+    let fuentes = 0, cargaVideo = video ? 0 : 1, mostrado = 0, saliendo = false;
+
+    (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => { fuentes = 1; });
+    const medir = () => {
+      if (!video || cargaVideo >= 1) return;
+      if (video.readyState >= 4) { cargaVideo = 1; return; } // el navegador calcula que llega sin cortes
+      const d = video.duration;
+      if (d && video.buffered.length) cargaVideo = Math.max(cargaVideo, Math.min(0.97, video.buffered.end(video.buffered.length - 1) / d));
+    };
+    if (video) {
+      ["progress", "loadeddata", "canplay", "canplaythrough"].forEach((ev) => video.addEventListener(ev, medir));
+      video.addEventListener("error", () => { cargaVideo = 1; }, true);
+    }
+
+    const entrar = () => {
+      if (saliendo) return;
+      saliendo = true;
+      if (video) {
+        try { if (video.duration > 1) video.currentTime = 0.5; } catch (e) { /* sin datos todavía */ }
+        video.play().catch(() => {});
+      }
+      html.classList.add("carga-lista");
+      try { sessionStorage.setItem("mb:entro", "1"); } catch (e) { /* modo privado */ }
+      setTimeout(() => { html.classList.remove("con-carga", "carga-lista"); caja.remove(); }, 600);
+    };
+
+    const paso = () => {
+      medir();
+      const t = performance.now() - inicio;
+      const real = 0.12 * fuentes + 0.88 * cargaVideo;
+      // Mientras el navegador no informa avance, el número igual se mueve despacio (hasta 60 %).
+      const objetivo = Math.max(real, Math.min(0.6, t / MAXIMO));
+      const listo = (real >= 1 && t >= MINIMO) || t >= MAXIMO;
+      mostrado += ((listo ? 1 : objetivo) - mostrado) * (listo ? 0.25 : 0.08);
+      const pct = Math.min(100, Math.round(mostrado * 100));
+      num.textContent = pct;
+      barra.style.transform = "scaleX(" + mostrado.toFixed(3) + ")";
+      if (listo && pct >= 100) { setTimeout(entrar, 160); return; }
+      requestAnimationFrame(paso);
+    };
+    requestAnimationFrame(paso);
+  }
+
   function initHome() {
     initHeroVideo();
     const sec = $("[data-home-models]");
@@ -841,6 +899,7 @@
 
   // ---------- Arranque ----------
   function init() {
+    if (PAGE === "home") initCarga();
     initHeader();
     initMarquee();
     if (PAGE === "home") initHome();
